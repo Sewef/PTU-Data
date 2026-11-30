@@ -1999,7 +1999,8 @@
           {
             "Name": "Stat Ace",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "[[feature:Ace Trainer]] or [[feature:Style Expert]] (Cool), 1 Pokémon with the Attack stat of 15 or more, Novice Command or Focus OR 3 Pokémon with the Attack stat of 20 or higher, Novice Command or Focus",
+            "Prerequisites": "[[feature:Ace Trainer]] or [[feature:Style Expert]] (Cool), 1 Pokémon with the Attack stat of 15 or more, Novice Command or Focus",
+            "Prerequisites (alternative)": "3 Pokémon with the Attack stat of 20 or higher, Novice Command or Focus",
             "Frequency": "Static",
             "Effect": "Your Pokémon have their Base Attack increased by +1, and by +1 more for every 10 Levels they have. Additionally, your Pokémon may ignore Base Relations, as long as they are adding to Attack."
           },
@@ -2057,7 +2058,8 @@
           {
             "Name": "Stat Ace",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "[[feature:Ace Trainer]] or [[feature:Style Expert]] (Tough), 1 Pokémon with the Defense stat of 15 or more, Novice Command or Focus OR 3 Pokémon with the Defense stat of 20 or higher, Novice Command or Focus",
+            "Prerequisites": "[[feature:Ace Trainer]] or [[feature:Style Expert]] (Tough), 1 Pokémon with the Defense stat of 15 or more, Novice Command or Focus",
+            "Prerequisites (alternative)": "3 Pokémon with the Defense stat of 20 or higher, Novice Command or Focus",
             "Frequency": "Static",
             "Effect": "Your Pokémon have their Base Defense increased by +1, and by +1 more for every 10 Levels they have. Additionally, your Pokémon may ignore Base Relations, as long as they are adding to Defense."
           },
@@ -2115,7 +2117,8 @@
           {
             "Name": "Stat Ace",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "[[feature:Ace Trainer]] or [[feature:Style Expert]] (Beauty), 1 Pokémon with the Special Attack stat of 15 or more, Novice Command or Focus OR 3 Pokémon with the Special Attack stat of 20 or higher, Novice Command or Focus",
+            "Prerequisites": "[[feature:Ace Trainer]] or [[feature:Style Expert]] (Beauty), 1 Pokémon with the Special Attack stat of 15 or more, Novice Command or Focus",
+            "Prerequisites (alternative)": "3 Pokémon with the Special Attack stat of 20 or higher, Novice Command or Focus",
             "Frequency": "Static",
             "Effect": "Your Pokémon have their Base Special Attack increased by +1, and by +1 more for every 10 Levels they have. Additionally, they may ignore Base Relations when adding to Special Attack."
           },
@@ -2173,7 +2176,8 @@
           {
             "Name": "Stat Ace",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "[[feature:Ace Trainer]] or [[feature:Style Expert]] (Smart), 1 Pokémon with the Special Defense stat of 15 or more, Novice Command or Focus OR 3 Pokémon with the Special Defense stat of 20 or higher, Novice Command or Focus",
+            "Prerequisites": "[[feature:Ace Trainer]] or [[feature:Style Expert]] (Smart), 1 Pokémon with the Special Defense stat of 15 or more, Novice Command or Focus",
+            "Prerequisites (alternative)": "3 Pokémon with the Special Defense stat of 20 or higher, Novice Command or Focus",
             "Frequency": "Static",
             "Effect": "Your Pokémon have their Base Special Defense increased by +1, and by +1 more for every 10 Levels. They may ignore Base Relations when adding to Special Defense."
           },
@@ -2231,7 +2235,8 @@
           {
             "Name": "Stat Ace",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "[[feature:Ace Trainer]] or [[feature:Style Expert]] (Cute), 1 Pokémon with the Speed stat of 15 or more, Novice Command or Focus OR 3 Pokémon with the Speed stat of 20 or higher, Novice Command or Focus",
+            "Prerequisites": "[[feature:Ace Trainer]] or [[feature:Style Expert]] (Cute), 1 Pokémon with the Speed stat of 15 or more, Novice Command or Focus",
+            "Prerequisites (alternative)": "3 Pokémon with the Speed stat of 20 or higher, Novice Command or Focus",
             "Frequency": "Static",
             "Effect": "Your Pokémon have their Base Speed increased by +1, and by +1 more for every 10 Levels. They may ignore Base Relations when adding to Speed."
           },
@@ -2300,7 +2305,8 @@
           {
             "Name": "Style Expert",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "3 Pokémon with 3d6 in their Beauty Stat from Poffins OR [[feature:Coordinator]], 1 Pokémon with 3d6 in their Beauty Stat from Poffins",
+            "Prerequisites": "3 Pokémon with 3d6 in their Beauty Stat from Poffins",
+            "Prerequisites (alternative)": "[[feature:Coordinator]], 1 Pokémon with 3d6 in their Beauty Stat from Poffins",
             "Frequency": "Static",
             "Effect": "Your Pokémon gain +2d6 to their Beauty Stat. These dice are counted as if coming from Poffins."
           },
@@ -2354,7 +2360,8 @@
           {
             "Name": "Style Expert",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "3 Pokémon with 3d6 in their Cool Stat from Poffins OR [[feature:Coordinator]], 1 Pokémon with 3d6 in their Cool Stat from Poffins",
+            "Prerequisites": "3 Pokémon with 3d6 in their Cool Stat from Poffins",
+            "Prerequisites (alternative)": "[[feature:Coordinator]], 1 Pokémon with 3d6 in their Cool Stat from Poffins",
             "Frequency": "Static",
             "Effect": "Your Pokémon gain +2d6 to their Cool Stat. These dice are counted as if coming from Poffins."
           },
@@ -2408,7 +2415,8 @@
           {
             "Name": "Style Expert",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "3 Pokémon with 3d6 in their Cute Stat from Poffins OR [[feature:Coordinator]], 1 Pokémon with 3d6 in their Cute Stat from Poffins",
+            "Prerequisites": "3 Pokémon with 3d6 in their Cute Stat from Poffins",
+            "Prerequisites (alternative)": "[[feature:Coordinator]], 1 Pokémon with 3d6 in their Cute Stat from Poffins",
             "Frequency": "Static",
             "Effect": "Your Pokémon gain +2d6 to their Cute Stat. These dice are counted as if coming from Poffins."
           },
@@ -2462,7 +2470,8 @@
           {
             "Name": "Style Expert",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "3 Pokémon with 3d6 in their Smart Stat from Poffins OR [[feature:Coordinator]], 1 Pokémon with 3d6 in their Smart Stat from Poffins",
+            "Prerequisites": "3 Pokémon with 3d6 in their Smart Stat from Poffins",
+            "Prerequisites (alternative)": "[[feature:Coordinator]], 1 Pokémon with 3d6 in their Smart Stat from Poffins",
             "Frequency": "Static",
             "Effect": "Your Pokémon gain +2d6 to their Smart Stat. These dice are counted as if coming from Poffins."
           },
@@ -2516,7 +2525,8 @@
           {
             "Name": "Style Expert",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "3 Pokémon with 3d6 in their Tough Stat from Poffins OR [[feature:Coordinator]], 1 Pokémon with 3d6 in their Tough Stat from Poffins",
+            "Prerequisites": "3 Pokémon with 3d6 in their Tough Stat from Poffins",
+            "Prerequisites (alternative)": "[[feature:Coordinator]], 1 Pokémon with 3d6 in their Tough Stat from Poffins",
             "Frequency": "Static",
             "Effect": "Your Pokémon gain +2d6 to their Tough Stat. These dice are counted as if coming from Poffins."
           },
@@ -2581,7 +2591,8 @@
           {
             "Name": "Type Ace",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "2 Different Bug-Type Pokémon, Novice Command or Survival OR [[edge:Elemental Connection]] (Bug), 1 Bug-Type Pokémon, Novice Command or Survival",
+            "Prerequisites": "2 Different Bug-Type Pokémon, Novice Command or Survival",
+            "Prerequisites (alternative)": "[[edge:Elemental Connection]] (Bug), 1 Bug-Type Pokémon, Novice Command or Survival",
             "Frequency": "At-Will — Extended Action",
             "Target": "Your Pokémon with at least 2 Tutor Points remaining.",
             "Effect": "The target loses 2 Tutor Points and learns [[ability:Last Chance]] (Bug) or [[ability:Type Strategist]] (Bug). You may target a Pokémon only once with [[feature:Type Ace]]."
@@ -2644,7 +2655,8 @@
           {
             "Name": "Type Ace",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "2 Different Dark-Type Pokémon, Novice Guile or Stealth OR [[edge:Elemental Connection]] (Dark), 1 Dark-Type Pokémon, Novice Guile or Stealth",
+            "Prerequisites": "2 Different Dark-Type Pokémon, Novice Guile or Stealth",
+            "Prerequisites (alternative)": "[[edge:Elemental Connection]] (Dark), 1 Dark-Type Pokémon, Novice Guile or Stealth",
             "Frequency": "At-Will — Extended Action",
             "Target": "Your Pokémon with at least 2 Tutor Points remaining.",
             "Effect": "The target loses 2 Tutor Points and learns [[ability:Last Chance]] (Dark) or [[ability:Type Strategist]] (Dark). You may target a Pokémon only once with [[feature:Type Ace]]."
@@ -2708,7 +2720,8 @@
           {
             "Name": "Type Ace",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "2 Different Dragon-Type Pokémon, Novice Command or Intimidate OR [[edge:Elemental Connection]] (Dragon), 1 Dragon-Type Pokémon, Novice Command or Intimidate",
+            "Prerequisites": "2 Different Dragon-Type Pokémon, Novice Command or Intimidate",
+            "Prerequisites (alternative)": "[[edge:Elemental Connection]] (Dragon), 1 Dragon-Type Pokémon, Novice Command or Intimidate",
             "Frequency": "At-Will — Extended Action",
             "Target": "Your Pokémon with at least 2 Tutor Points remaining.",
             "Effect": "The target loses 2 Tutor Points and learns [[ability:Last Chance]] (Dragon) or [[ability:Type Strategist]] (Dragon). You may target a Pokémon only once with [[feature:Type Ace]]."
@@ -2772,7 +2785,8 @@
           {
             "Name": "Type Ace",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "2 Different Electric-Type Pokémon, Novice Focus or Technology Education OR [[edge:Elemental Connection]] (Electric), 1 Electric-Type Pokémon, Novice Focus or Technology Education",
+            "Prerequisites": "2 Different Electric-Type Pokémon, Novice Focus or Technology Education",
+            "Prerequisites (alternative)": "[[edge:Elemental Connection]] (Electric), 1 Electric-Type Pokémon, Novice Focus or Technology Education",
             "Frequency": "At-Will — Extended Action",
             "Target": "Your Pokémon with at least 2 Tutor Points remaining.",
             "Effect": "The target loses 2 Tutor Points and learns [[ability:Last Chance]] (Electric) or [[ability:Type Strategist]] (Electric). You may target a Pokémon only once with [[feature:Type Ace]]."
@@ -2835,7 +2849,8 @@
           {
             "Name": "Type Ace",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "2 Different Fairy-Type Pokémon, Novice Charme or Guile OR [[edge:Elemental Connection]] (Fairy), 1 Fairy-Type Pokémon, Novice Charme or Guile",
+            "Prerequisites": "2 Different Fairy-Type Pokémon, Novice Charme or Guile",
+            "Prerequisites (alternative)": "[[edge:Elemental Connection]] (Fairy), 1 Fairy-Type Pokémon, Novice Charme or Guile",
             "Frequency": "At-Will — Extended Action",
             "Target": "Your Pokémon with at least 2 Tutor Points remaining.",
             "Effect": "The target loses 2 Tutor Points and learns [[ability:Last Chance]] (Fairy) or [[ability:Type Strategist]] (Fairy). You may target a Pokémon only once with [[feature:Type Ace]]."
@@ -2898,7 +2913,8 @@
           {
             "Name": "Type Ace",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "2 Different Fighting-Type Pokémon, Novice Combat or Intuition OR [[edge:Elemental Connection]] (Fighting), 1 Fighting-Type Pokémon, Novice Combat or Intuition",
+            "Prerequisites": "2 Different Fighting-Type Pokémon, Novice Combat or Intuition",
+            "Prerequisites (alternative)": "[[edge:Elemental Connection]] (Fighting), 1 Fighting-Type Pokémon, Novice Combat or Intuition",
             "Frequency": "At-Will — Extended Action",
             "Target": "Your Pokémon with at least 2 Tutor Points remaining.",
             "Effect": "The target loses 2 Tutor Points and learns [[ability:Last Chance]] (Fighting) or [[ability:Type Strategist]] (Fighting). You may target a Pokémon only once with [[feature:Type Ace]]."
@@ -2961,7 +2977,8 @@
           {
             "Name": "Type Ace",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "2 Different Flying-Type Pokémon, Novice Combat or Intuition OR [[edge:Elemental Connection]] (Flying), 1 Flying-Type Pokémon, Novice Combat or Intuition",
+            "Prerequisites": "2 Different Flying-Type Pokémon, Novice Combat or Intuition",
+            "Prerequisites (alternative)": "[[edge:Elemental Connection]] (Flying), 1 Flying-Type Pokémon, Novice Combat or Intuition",
             "Frequency": "At-Will — Extended Action",
             "Target": "Your Pokémon with at least 2 Tutor Points remaining.",
             "Effect": "The target loses 2 Tutor Points and learns [[ability:Last Chance]] (Flying) or [[ability:Type Strategist]] (Flying). You may target a Pokémon only once with [[feature:Type Ace]]."
@@ -3024,7 +3041,8 @@
           {
             "Name": "Type Ace",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "2 Different Flying-Type Pokémon, Novice Acrobatics or Perception OR [[edge:Elemental Connection]] (Flying), 1 Flying-Type Pokémon, Novice Acrobatics or Perception",
+            "Prerequisites": "2 Different Flying-Type Pokémon, Novice Acrobatics or Perception",
+            "Prerequisites (alternative)": "[[edge:Elemental Connection]] (Flying), 1 Flying-Type Pokémon, Novice Acrobatics or Perception",
             "Frequency": "At-Will — Extended Action",
             "Target": "Your Pokémon with at least 2 Tutor Points remaining.",
             "Effect": "The target loses 2 Tutor Points and learns [[ability:Last Chance]] (Flying) or [[ability:Type Strategist]] (Flying). You may target a Pokémon only once with [[feature:Type Ace]]."
@@ -3087,7 +3105,8 @@
           {
             "Name": "Type Ace",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "2 Different Ghost-Type Pokémon, Novice Intimidate or Occult Education OR [[edge:Elemental Connection]] (Ghost), 1 Ghost-Type Pokémon, Novice Intimidate or Occult Education",
+            "Prerequisites": "2 Different Ghost-Type Pokémon, Novice Intimidate or Occult Education",
+            "Prerequisites (alternative)": "[[edge:Elemental Connection]] (Ghost), 1 Ghost-Type Pokémon, Novice Intimidate or Occult Education",
             "Frequency": "At-Will — Extended Action",
             "Target": "Your Pokémon with at least 2 Tutor Points remaining.",
             "Effect": "The target loses 2 Tutor Points and learns [[ability:Last Chance]] (Ghost) or [[ability:Type Strategist]] (Ghost). You may target a Pokémon only once with [[feature:Type Ace]]."
@@ -3150,7 +3169,8 @@
           {
             "Name": "Type Ace",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "2 Different Grass-Type Pokémon, Novice Survival or General Education OR [[edge:Elemental Connection]] (Grass), 1 Grass-Type Pokémon, Novice Survival or General Education",
+            "Prerequisites": "2 Different Grass-Type Pokémon, Novice Survival or General Education",
+            "Prerequisites (alternative)": "[[edge:Elemental Connection]] (Grass), 1 Grass-Type Pokémon, Novice Survival or General Education",
             "Frequency": "At-Will — Extended Action",
             "Target": "Your Pokémon with at least 2 Tutor Points remaining.",
             "Effect": "The target loses 2 Tutor Points and learns [[ability:Last Chance]] (Grass) or [[ability:Type Strategist]] (Grass). You may target a Pokémon only once with [[feature:Type Ace]]."
@@ -3214,7 +3234,8 @@
           {
             "Name": "Type Ace",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "2 Different Ground-Type Pokémon, Novice Athletics or Survival OR [[edge:Elemental Connection]] (Ground), 1 Ground-Type Pokémon, Novice Athletics or Survival",
+            "Prerequisites": "2 Different Ground-Type Pokémon, Novice Athletics or Survival",
+            "Prerequisites (alternative)": "[[edge:Elemental Connection]] (Ground), 1 Ground-Type Pokémon, Novice Athletics or Survival",
             "Frequency": "At-Will — Extended Action",
             "Target": "Your Pokémon with at least 2 Tutor Points remaining.",
             "Effect": "The target loses 2 Tutor Points and learns [[ability:Last Chance]] (Ground) or [[ability:Type Strategist]] (Ground). You may target a Pokémon only once with [[feature:Type Ace]]."
@@ -3277,7 +3298,8 @@
           {
             "Name": "Type Ace",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "2 Different Ice-Type Pokémon, Novice Athletics or Survival OR [[edge:Elemental Connection]] (Ice), 1 Ice-Type Pokémon, Novice Athletics or Survival",
+            "Prerequisites": "2 Different Ice-Type Pokémon, Novice Athletics or Survival",
+            "Prerequisites (alternative)": "[[edge:Elemental Connection]] (Ice), 1 Ice-Type Pokémon, Novice Athletics or Survival",
             "Frequency": "At-Will — Extended Action",
             "Target": "Your Pokémon with at least 2 Tutor Points remaining.",
             "Effect": "The target loses 2 Tutor Points and learns [[ability:Last Chance]] (Ice) or [[ability:Type Strategist]] (Ice). You may target a Pokémon only once with [[feature:Type Ace]]."
@@ -3340,7 +3362,8 @@
           {
             "Name": "Type Ace",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "2 Different Normal-Type Pokémon, Novice Charm or Intuition OR [[edge:Elemental Connection]] (Normal), 1 Normal-Type Pokémon, Novice Charm or Intuition",
+            "Prerequisites": "2 Different Normal-Type Pokémon, Novice Charm or Intuition",
+            "Prerequisites (alternative)": "[[edge:Elemental Connection]] (Normal), 1 Normal-Type Pokémon, Novice Charm or Intuition",
             "Frequency": "At-Will — Extended Action",
             "Target": "Your Pokémon with at least 2 Tutor Points remaining.",
             "Effect": "The target loses 2 Tutor Points and learns [[ability:Last Chance]] (Normal) or [[ability:Type Strategist]] (Normal). You may target a Pokémon only once with [[feature:Type Ace]]."
@@ -3367,8 +3390,8 @@
             "Name": "Extra Ordinary",
             "Prerequisites": "[[feature:Type Ace]] (Normal)",
             "Frequency": "At-Will — Extended Action",
-            "Target": "Your Normal-Type Pokémon with [[ability:Last Chance]] or Normal Strategist.",
-            "Effect": "Your Pokémon gains the [[ability:Last Chance]] or Normal Strategist Ability, whichever one they do not already have. [[feature:Extra Ordinary]] can target a Pokémon only once.",
+            "Target": "Your Normal-Type Pokémon with [[ability:Last Chance]] or [[ability:Type Strategist]].",
+            "Effect": "Your Pokémon gains the [[ability:Last Chance]] or [[ability:Type Strategist]] Ability, whichever one they do not already have. [[feature:Extra Ordinary]] can target a Pokémon only once.",
             "Source": "Core"
           },
           {
@@ -3404,7 +3427,8 @@
           {
             "Name": "Type Ace",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "2 Different Poison-Type Pokémon, Novice Charm or Intuition OR [[edge:Elemental Connection]] (Poison), 1 Poison-Type Pokémon, Novice Charm or Intuition",
+            "Prerequisites": "2 Different Poison-Type Pokémon, Novice Charm or Intuition",
+            "Prerequisites (alternative)": "[[edge:Elemental Connection]] (Poison), 1 Poison-Type Pokémon, Novice Charm or Intuition",
             "Frequency": "At-Will — Extended Action",
             "Target": "Your Pokémon with at least 2 Tutor Points remaining.",
             "Effect": "The target loses 2 Tutor Points and learns [[ability:Last Chance]] (Poison) or [[ability:Type Strategist]] (Poison). You may target a Pokémon only once with [[feature:Type Ace]]."
@@ -3468,7 +3492,8 @@
           {
             "Name": "Type Ace",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "2 Different Psychic-Type Pokémon, Novice Focus or Occult Education OR [[edge:Elemental Connection]] (Psychic), 1 Psychic-Type Pokémon, Novice Focus or Occult Education",
+            "Prerequisites": "2 Different Psychic-Type Pokémon, Novice Focus or Occult Education",
+            "Prerequisites (alternative)": "[[edge:Elemental Connection]] (Psychic), 1 Psychic-Type Pokémon, Novice Focus or Occult Education",
             "Frequency": "At-Will — Extended Action",
             "Target": "Your Pokémon with at least 2 Tutor Points remaining.",
             "Effect": "The target loses 2 Tutor Points and learns [[ability:Last Chance]] (Psychic) or [[ability:Type Strategist]] (Psychic). You may target a Pokémon only once with [[feature:Type Ace]]."
@@ -3531,7 +3556,8 @@
           {
             "Name": "Type Ace",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "2 Different Rock-Type Pokémon, Novice Combat or Survival OR [[edge:Elemental Connection]] (Rock), 1 Rock-Type Pokémon, Novice Combat or Survival",
+            "Prerequisites": "2 Different Rock-Type Pokémon, Novice Combat or Survival",
+            "Prerequisites (alternative)": "[[edge:Elemental Connection]] (Rock), 1 Rock-Type Pokémon, Novice Combat or Survival",
             "Frequency": "At-Will — Extended Action",
             "Target": "Your Pokémon with at least 2 Tutor Points remaining.",
             "Effect": "The target loses 2 Tutor Points and learns [[ability:Last Chance]] (Rock) or [[ability:Type Strategist]] (Rock). You may target a Pokémon only once with [[feature:Type Ace]]."
@@ -3595,7 +3621,8 @@
           {
             "Name": "Type Ace",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "2 Different Steel-Type Pokémon, Novice Athletics or Intimidate OR [[edge:Elemental Connection]] (Steel), 1 Steel-Type Pokémon, Novice Athletics or Intimidate",
+            "Prerequisites": "2 Different Steel-Type Pokémon, Novice Athletics or Intimidate",
+            "Prerequisites (alternative)": "[[edge:Elemental Connection]] (Steel), 1 Steel-Type Pokémon, Novice Athletics or Intimidate",
             "Frequency": "At-Will — Extended Action",
             "Target": "Your Pokémon with at least 2 Tutor Points remaining.",
             "Effect": "The target loses 2 Tutor Points and learns [[ability:Last Chance]] (Steel) or [[ability:Type Strategist]] (Steel). You may target a Pokémon only once with [[feature:Type Ace]]."
@@ -3658,7 +3685,8 @@
           {
             "Name": "Type Ace",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "2 Different Water-Type Pokémon, Novice Athletics or Intuition OR [[edge:Elemental Connection]] (Water), 1 Water-Type Pokémon, Novice Athletics or Intuition",
+            "Prerequisites": "2 Different Water-Type Pokémon, Novice Athletics or Intuition",
+            "Prerequisites (alternative)": "[[edge:Elemental Connection]] (Water), 1 Water-Type Pokémon, Novice Athletics or Intuition",
             "Frequency": "At-Will — Extended Action",
             "Target": "Your Pokémon with at least 2 Tutor Points remaining.",
             "Effect": "The target loses 2 Tutor Points and learns [[ability:Last Chance]] (Water) or [[ability:Type Strategist]] (Water). You may target a Pokémon only once with [[feature:Type Ace]]."
