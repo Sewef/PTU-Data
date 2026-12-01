@@ -49,11 +49,12 @@
   <script type="module">
     import { includeHTML, setActive, showPageWhenLoaded } from "/ptu/js/helpers.min.js";
     import { loadJsonAsCard_2 } from "/ptu/js/json_utils.min.js";
+    import { statusIconUrl } from "/ptu/js/reference_icons.js";
 
     includeHTML(() => {
       setActive();
       showPageWhenLoaded();
-      loadJsonAsCard_2("/ptu/data/statuses/statuses_homebrew.min.json", document.getElementById("card-container"), "dex-search");
+      loadJsonAsCard_2("/ptu/data/statuses/statuses_homebrew.min.json", document.getElementById("card-container"), "dex-search", statusIconUrl);
     });
   </script>
 </body>

@@ -11,6 +11,7 @@ import {
     renderShowHideBlock,
     renderSimpleTable
 } from "/ptu/js/helpers.js";
+import { addReferenceIcon } from "/ptu/js/reference_icons.js";
 
 /* =======================
    0.   Utils généraux
@@ -162,7 +163,7 @@ function renderPTUCard(item, depth = 0, showRootTitle = true) {
     return html;
 }
 
-function renderPTUCards(list, container, cols = 3) {
+function renderPTUCards(list, container, cols = 3, getIcon = null) {
     container.innerHTML = "";
     const colSize = Math.floor(12 / cols);
 
@@ -182,6 +183,7 @@ function renderPTUCards(list, container, cols = 3) {
         card.appendChild(body);
         col.appendChild(card);
         container.appendChild(col);
+        if (getIcon) addReferenceIcon(body.querySelector(".card-title"), getIcon(item.Name, item));
     });
 }
 
@@ -213,7 +215,7 @@ function renderPTUCardWithBadges(item) {
    2.   Loader standard
    ======================= */
 
-export function loadJsonAsCard(file, container, cols = 3) {
+export function loadJsonAsCard(file, container, cols = 3, getIcon = null) {
     $.getJSON(file, data => {
         if (!data || typeof data !== "object") {
             alert(`Error: no data found in ${file}`);
@@ -226,14 +228,14 @@ export function loadJsonAsCard(file, container, cols = 3) {
         renderPTUCards(
             searchInput ? ptuFilter(allItems, searchInput.value) : allItems,
             container,
-            cols
+            cols, getIcon
         );
 
         if (!searchInput) return;
 
         searchInput.oninput = () => {
             const filtered = ptuFilter(allItems, searchInput.value);
-            renderPTUCards(filtered, container, cols);
+            renderPTUCards(filtered, container, cols, getIcon);
         };
     });
 }
@@ -243,7 +245,7 @@ export function loadJsonAsCard(file, container, cols = 3) {
         (statuses, keywords, etc.)
    ======================= */
 
-export function loadJsonAsCard_2(file, container, searchInputId) {
+export function loadJsonAsCard_2(file, container, searchInputId, getIcon = null) {
     $.getJSON(file, data => {
         if (!data || typeof data !== "object") {
             alert(`Error: no data found in ${file}`);
@@ -276,6 +278,7 @@ export function loadJsonAsCard_2(file, container, searchInputId) {
                     card.appendChild(body);
                     col.appendChild(card);
                     row.appendChild(col);
+                    if (getIcon) addReferenceIcon(body.querySelector(".card-title"), getIcon(name, desc));
                 }
             }
         }
