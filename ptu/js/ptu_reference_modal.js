@@ -2,6 +2,7 @@ import { DAMAGE_BASE_TABLE } from "/ptu/js/json_moves.js";
 import { renderShowHideBlock } from "/ptu/js/helpers.js";
 import { addItemImage } from "/ptu/js/item_images.js";
 import { addReferenceIcon, statusIconUrl } from "/ptu/js/reference_icons.js";
+import { matchesSearch, searchRank } from "/ptu/js/search_utils.js";
 
 const DATA_BASE = "/ptu/data";
 const REFERENCE_TYPES = ["move", "ability", "capability", "status", "edge", "pokeedge", "item", "feature", "keyword", "abilitykeyword"];
@@ -354,6 +355,15 @@ async function loadReferenceIndex(type) {
   const promise = buildReferenceIndex(type);
   indexCache.set(cacheKey, promise);
   return promise;
+}
+
+export async function searchReferences(query) {
+  const types = ["feature", "edge", "pokeedge", "move", "ability", "capability", "item", "status"];
+  const indices = await Promise.all(types.map(type => loadReferenceIndex(type)));
+  return types.flatMap((type, i) => Array.from(indices[i].values())
+    .filter(entry => matchesSearch(query, entry))
+    .map(entry => ({ type, name: entry.__displayName, rank: searchRank(query, entry.__displayName, entry) })))
+    .sort((a, b) => a.rank - b.rank || a.name.localeCompare(b.name));
 }
 
 async function buildReferenceIndex(type) {

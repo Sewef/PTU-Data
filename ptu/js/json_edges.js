@@ -2,6 +2,7 @@
 // Displays categories as clickable buttons. Column and container adjustable.
 
 import { applyInitialSearchParam } from "/ptu/js/helpers.js";
+import { matchesSearch, searchRank } from "/ptu/js/search_utils.js";
 
 let edgesData = {};
 let activeCategory = null;
@@ -9,6 +10,16 @@ let selectedSources = new Set();
 let edgeColSize = 4;
 let edgeContainer = null;
 let _edgeSearchTimeout = null;
+
+function saveEdgeState(push = false) {
+  const url = new URL(location.href);
+  if (activeCategory) url.searchParams.set("category", activeCategory);
+  else url.searchParams.set("category", "*");
+  url.searchParams.delete("source");
+  url.searchParams.set("sources", "1");
+  [...selectedSources].sort().forEach(source => url.searchParams.append("source", source));
+  history[push ? "pushState" : "replaceState"](history.state, "", url);
+}
 
 export function loadEdges(path, defaultCat, container = document.getElementById("cards-container"), col = 3) {
   fetch(path)
@@ -18,17 +29,43 @@ export function loadEdges(path, defaultCat, container = document.getElementById(
       edgeContainer = container;
       edgeColSize = Math.floor(12 / col);
       buildCategoryMenu();
+      const state = new URL(location.href).searchParams;
+      if (state.has("sources")) {
+        const sources = new Set(state.getAll("source"));
+        document.querySelectorAll('#sidebar input[type="checkbox"]').forEach(cb => { cb.checked = sources.has(cb.labels[0].innerText); });
+        selectedSources = sources;
+      }
       const initialSearch = applyInitialSearchParam(document.getElementById("filter-search"));
       setupGlobalEdgeSearch();
-      const defaultBtn = [...document.querySelectorAll("#sidebar .list-group-item")].find(btn => btn.textContent === defaultCat);
-      if (defaultBtn) {
+      const restoredCategory = state.get("category") || "*";
+      const defaultBtn = [...document.querySelectorAll("#sidebar .list-group-item")].find(btn => btn.textContent === restoredCategory);
+      if (restoredCategory === "*") {
+        document.querySelector("#sidebar .sidebar-cats .list-group-item")?.classList.add("active");
+        renderGlobalEdgeSearchResults(globalEdgeSearch("") || {});
+      } else if (defaultBtn) {
         defaultBtn.classList.add("active");
-        activeCategory = defaultCat;
-        renderCategory(defaultCat);
+        activeCategory = restoredCategory;
+        renderCategory(activeCategory);
       }
       if (initialSearch !== null) {
         document.getElementById("filter-search")?.dispatchEvent(new Event("input"));
       }
+      window.addEventListener("popstate", () => {
+        const params = new URL(location.href).searchParams;
+        const sources = params.has("sources") ? new Set(params.getAll("source")) : null;
+        document.querySelectorAll('#sidebar input[type="checkbox"]').forEach(cb => {
+          cb.checked = !sources || sources.has(cb.labels[0].innerText);
+        });
+        selectedSources = new Set([...document.querySelectorAll('#sidebar input[type="checkbox"]:checked')].map(cb => cb.labels[0].innerText));
+        activeCategory = !params.has("category") || params.get("category") === "*" ? null : params.get("category");
+        document.querySelectorAll("#sidebar .sidebar-cats .list-group-item").forEach(button => {
+          button.classList.toggle("active", activeCategory ? button.textContent === activeCategory : button.textContent === "All categories");
+        });
+        const input = document.getElementById("filter-search");
+        if (input?.value.trim()) input.dispatchEvent(new Event("input"));
+        else if (activeCategory) renderCategory(activeCategory);
+        else renderGlobalEdgeSearchResults(globalEdgeSearch("") || {});
+      });
     })
     .catch(err => console.error("JSON load error:", err));
 }
@@ -46,9 +83,11 @@ function setupGlobalEdgeSearch() {
       if (!q.trim()) {
         // Empty search: redisplay active category
         if (activeCategory) renderCategory(activeCategory);
+        else renderGlobalEdgeSearchResults(globalEdgeSearch("") || {});
       } else {
         // Global search
         const results = globalEdgeSearch(q);
+        document.getElementById("search-result-count")?.replaceChildren(`${Object.values(results || {}).reduce((sum, items) => sum + items.length, 0)} results`);
         if (results && Object.keys(results).length > 0) {
           renderGlobalEdgeSearchResults(results);
         } else {
@@ -63,7 +102,6 @@ function setupGlobalEdgeSearch() {
 
 // --------- Global edge search -----------------------------------
 function globalEdgeSearch(query) {
-  if (!query) return null;
   
   const q = query.toLowerCase();
   const results = {}; // { category: [edges] }
@@ -72,18 +110,14 @@ function globalEdgeSearch(query) {
     // Check if source is selected
     if (!selectedSources.has(edge.Source || "Unknown")) return;
     
-    // Search in name and fields
-    const nameMatch = edgeName.toLowerCase().includes(q);
-    const descMatch = edge.Description && edge.Description.toLowerCase().includes(q);
-    const effectMatch = edge.Effect && edge.Effect.toLowerCase().includes(q);
-    
-    if (nameMatch || descMatch || effectMatch) {
+    if (matchesSearch(q, [edgeName, edge]) && (!activeCategory || (edge.Category || "Misc") === activeCategory)) {
       const cat = edge.Category || "Misc";
       if (!results[cat]) results[cat] = [];
       results[cat].push({ name: edgeName, ...edge });
     }
   });
   
+  Object.values(results).forEach(edges => edges.sort((a, b) => searchRank(q, a.name, a) - searchRank(q, b.name, b)));
   return Object.keys(results).length > 0 ? results : null;
 }
 
@@ -115,6 +149,7 @@ function renderGlobalEdgeSearchResults(results) {
         <small class="text-muted">
           From <strong>${escapeHTML(cat)}</strong>
           ${edge.Source ? ` • ${escapeHTML(edge.Source)}` : ""}
+          ${searchRank(document.getElementById("filter-search")?.value || "", edge.name, edge) === 3 ? " • Match in details" : ""}
         </small>
       `;
       wrapper.appendChild(contextBadge);
@@ -145,6 +180,7 @@ function renderGlobalEdgeSearchResults(results) {
       row.appendChild(wrapper);
     });
   });
+  document.getElementById("search-result-count")?.replaceChildren(`${Object.values(results).reduce((sum, edges) => sum + edges.length, 0)} results`);
 }
 
 // Small HTML escape utility
@@ -186,7 +222,11 @@ function buildCategoryMenu() {
     cb.addEventListener("change", () => {
       selectedSources.clear();
       sourceWrap.querySelectorAll("input:checked").forEach(cb => selectedSources.add(cb.labels[0].innerText));
-      if (activeCategory) renderCategory(activeCategory);
+      saveEdgeState();
+      const searchEl = document.getElementById("filter-search");
+      if (searchEl?.value.trim()) searchEl.dispatchEvent(new Event("input"));
+      else if (activeCategory) renderCategory(activeCategory);
+      else renderGlobalEdgeSearchResults(globalEdgeSearch("") || {});
     })
   );
 
@@ -194,6 +234,24 @@ function buildCategoryMenu() {
   const catWrap = document.createElement("div");
   catWrap.className = "sidebar-cats";
   sb.appendChild(catWrap);
+
+  const all = document.createElement("button");
+  all.type = "button";
+  all.className = "list-group-item list-group-item-action";
+  all.textContent = "All categories";
+  all.addEventListener("click", () => {
+    activeCategory = null;
+    saveEdgeState(true);
+    catWrap.querySelectorAll(".list-group-item").forEach(button => button.classList.remove("active"));
+    all.classList.add("active");
+    document.getElementById("filter-search")?.dispatchEvent(new Event("input"));
+  });
+  catWrap.appendChild(all);
+  document.addEventListener("ptu-clear-search-filters", () => {
+    sourceWrap.querySelectorAll("input").forEach(cb => { cb.checked = true; });
+    selectedSources = new Set([...sourceWrap.querySelectorAll("input")].map(cb => cb.labels[0].innerText));
+    all.click();
+  });
 
   [...categories].sort((a, b) => {
     const order = ["Skill", "Crafting", "Pokémon Training", "Combat", "Other"];
@@ -208,12 +266,12 @@ function buildCategoryMenu() {
     btn.textContent = cat;
     btn.addEventListener("click", () => {
       activeCategory = cat;
+      saveEdgeState(true);
       document.querySelectorAll("#sidebar .sidebar-cats .list-group-item").forEach(e => e.classList.remove("active"));
       btn.classList.add("active");
-      // Clear search when switching categories
       const searchEl = document.getElementById("filter-search");
-      if (searchEl) searchEl.value = "";
-      renderCategory(cat);
+      if (searchEl?.value.trim()) searchEl.dispatchEvent(new Event("input"));
+      else renderCategory(cat);
     });
     catWrap.appendChild(btn);
   });
@@ -237,9 +295,7 @@ function renderCategory(cat) {
       if (!selectedSources.has(e.Source || "Unknown")) return;
       if (
         q &&
-        !name.toLowerCase().includes(q) &&
-        !(e.Description && e.Description.toLowerCase().includes(q)) &&
-        !(e.Effect && e.Effect.toLowerCase().includes(q))
+        !matchesSearch(q, [name, e])
       ) return;
 
       const col = document.createElement("div");
@@ -257,9 +313,10 @@ function renderCategory(cat) {
       col.appendChild(card);
       row.appendChild(col);
     });
+    document.getElementById("search-result-count")?.replaceChildren(`${row.children.length} results`);
+    if (!row.children.length) row.innerHTML = '<div class="text-muted">No edges match these filters.</div>';
   };
 
-  if (queryInput) queryInput.addEventListener("input", update);
   update();
 
   window.scrollTo({ top: 0, behavior: "smooth" });

@@ -4,6 +4,7 @@ import {
   renderHierarchicalTable as renderHierarchicalTableShared,
   renderShowHideBlock
 } from "/ptu/js/helpers.js";
+import { normalizeSearch, searchRank } from "/ptu/js/search_utils.js";
 
 // ----------------------- GLOBAL VARIABLES -----------------------------------
 let classesData = {};
@@ -14,6 +15,20 @@ let _lastHashTime = 0;
 let _currentViewClass = null; // Currently displayed class
 let _currentViewBranch = null; // Currently displayed branch
 let _searchTimeout = null; // Global timer for search
+let _searchScope = null;
+
+function saveFeatureFilters(push = false) {
+  const url = new URL(location.href);
+  if (_searchScope?.section) url.searchParams.set("featureClass", _searchScope.section);
+  else url.searchParams.delete("featureClass");
+  if (_searchScope?.branch) url.searchParams.set("featureBranch", _searchScope.branch);
+  else url.searchParams.delete("featureBranch");
+  const boxes = [...document.querySelectorAll('#sidebar input[id^="filter-src-"]')];
+  url.searchParams.set("featureSources", "1");
+  url.searchParams.delete("featureSource");
+  boxes.filter(box => box.checked).forEach(box => url.searchParams.append("featureSource", box.labels[0].textContent));
+  history[push ? "pushState" : "replaceState"](history.state, "", url);
+}
 
 // Compiled regex constants
 const COLUMN_GROUP_REGEX = /^(.*?)(?:_(\d+))$/;
@@ -82,6 +97,9 @@ function renderFeatureSearch(rawQuery) {
   const q = String(rawQuery || "").trim().toLowerCase();
 
   if (!q) {
+    const hadScope = Boolean(_searchScope);
+    _searchScope = null;
+    if (hadScope) saveFeatureFilters();
     // Empty search: redisplay current class
     renderSection(_currentViewClass, _currentViewBranch);
     return;
@@ -90,12 +108,14 @@ function renderFeatureSearch(rawQuery) {
   // Global search
   const results = globalFeatureSearch(q);
   if (results) {
+    document.getElementById("search-result-count")?.replaceChildren(`${results.length} results`);
     renderGlobalSearchResults(results);
     return;
   }
 
   // No results found
   const pane = document.getElementById("cards-container");
+  document.getElementById("search-result-count")?.replaceChildren("0 results");
   pane.innerHTML = `<div class="alert alert-info">No features match "<strong>${escapeHTML(q)}</strong>"</div>`;
 }
 
@@ -134,7 +154,19 @@ export function loadClasses(path) {
       // Setup global search (once only)
       setupGlobalSearch();
       const initialSearch = applyInitialSearchParam(document.getElementById("features-search"));
-      if (initialSearch !== null) renderFeatureSearch(initialSearch);
+      if (initialSearch !== null) {
+        const state = new URL(location.href).searchParams;
+        if (state.has("featureClass")) _searchScope = { section: state.get("featureClass"), branch: state.get("featureBranch") };
+        renderFeatureSearch(initialSearch);
+      }
+      window.addEventListener("popstate", () => {
+        const state = new URL(location.href).searchParams;
+        _searchScope = state.has("featureClass") ? { section: state.get("featureClass"), branch: state.get("featureBranch") } : null;
+        const sources = state.has("featureSources") ? new Set(state.getAll("featureSource")) : null;
+        document.querySelectorAll('#sidebar input[id^="filter-src-"]').forEach(cb => { cb.checked = !sources || sources.has(cb.labels[0].textContent); });
+        renderSidebar();
+        renderFeatureSearch(readFeatureSearchQuery());
+      });
     })
     .catch(err => console.error("JSON load error:", err));
 }
@@ -145,8 +177,14 @@ function buildSidebar() {
   sb.innerHTML = `
     <div class="mb-3">
       <input type="text" id="sidebar-search" class="form-control" placeholder="Search classes...">
+      <button type="button" id="all-feature-classes" class="btn btn-outline-secondary btn-sm mt-2">Search all classes</button>
     </div>`;
   document.getElementById("sidebar-search").addEventListener("input", renderSidebar);
+  document.getElementById("all-feature-classes").addEventListener("click", () => {
+    _searchScope = null;
+    saveFeatureFilters(true);
+    if (readFeatureSearchQuery().trim()) renderFeatureSearch(readFeatureSearchQuery());
+  });
 
   // -- filtres Source -------------------------------------------------------
   const sourcesSet = new Set();
@@ -170,8 +208,14 @@ function buildSidebar() {
         <label class="form-check-label" for="${id}">${src}</label>
       </div>`);
   });
+  const sourceState = new URL(location.href).searchParams;
+  if (sourceState.has("featureSources")) {
+    const sources = new Set(sourceState.getAll("featureSource"));
+    fWrap.querySelectorAll("input").forEach(cb => { cb.checked = sources.has(cb.labels[0].textContent); });
+  }
   fWrap.querySelectorAll("input").forEach(cb =>
     cb.addEventListener("change", () => {
+      saveFeatureFilters();
       // Store the state of the collapsible elements
       const expandedCategories = new Set();
       document.querySelectorAll('.collapse.show').forEach(el => {
@@ -202,6 +246,13 @@ function buildSidebar() {
 
   sb.insertAdjacentHTML("beforeend", `<div id="sidebar-links"></div>`);
   renderSidebar();
+  document.addEventListener("ptu-clear-search-filters", () => {
+    _searchScope = null;
+    fWrap.querySelectorAll("input").forEach(cb => { cb.checked = true; });
+    saveFeatureFilters();
+    renderSidebar();
+    renderSection(_currentViewClass, _currentViewBranch);
+  });
 }
 
 // --------- Branch source helper --------------------------------
@@ -332,8 +383,15 @@ function makeLink(label, src, data = {}, pad = 3) {
     <span class="badge bg-info ms-auto text-truncate" style="max-width:10rem" title="${escapedSrc}">${escapedSrc}</span>`;
   Object.entries(data).forEach(([k, v]) => a.dataset[k] = v);
   a.onclick = () => {
-    clearFeatureSearch();
-    renderSection(data.section, data.branch);
+    const search = readFeatureSearchQuery();
+    if (search.trim()) {
+      _searchScope = { section: data.section, branch: data.branch };
+      saveFeatureFilters(true);
+      renderFeatureSearch(search);
+    } else {
+      _searchScope = null;
+      renderSection(data.section, data.branch);
+    }
     setActiveLink(a);
     return false;
   };
@@ -376,7 +434,9 @@ function globalFeatureSearch(query) {
   let order = 0;
   
   Object.entries(classesData).forEach(([clsName, cls]) => {
+    if (_searchScope && clsName !== _searchScope.section) return;
     cls.branches?.forEach(br => {
+      if (_searchScope?.branch && br.Name !== _searchScope.branch) return;
       const branchSrc = branchSource(br, cls.source);
       if (clsName !== "General" && !activeSources.has(branchSrc)) return;
       
@@ -416,7 +476,7 @@ function globalFeatureSearch(query) {
 }
 
 function makeSearchQuery(query) {
-  const text = String(query || "").toLowerCase().replace(WHITESPACE_REGEX, " ").trim();
+  const text = normalizeSearch(query);
   return {
     text,
     terms: text.split(" ").filter(Boolean)
@@ -440,7 +500,7 @@ function countOccurrences(text, query) {
 function scoreTextMatch(value, search, baseScore) {
   if (value == null || !search.text) return 0;
 
-  const text = String(value).toLowerCase().replace(WHITESPACE_REGEX, " ").trim();
+  const text = normalizeSearch(value);
   if (!text) return 0;
 
   const phraseIndex = text.indexOf(search.text);
@@ -499,7 +559,7 @@ function valueContainsQueryPhrase(value, search) {
     );
   }
 
-  return String(value).toLowerCase().replace(WHITESPACE_REGEX, " ").includes(search.text);
+  return normalizeSearch(value).includes(search.text);
 }
 
 function isSimpleTableObject(value) {
@@ -658,6 +718,7 @@ function renderGlobalSearchResults(results) {
       badge.innerHTML = `
             <small class="text-muted">
               From <strong>${context}</strong>
+              ${searchRank(readFeatureSearchQuery(), feat.Name, feat) === 3 ? " · Match in details" : ""}
             </small>
           `;
       wrapper.appendChild(badge);

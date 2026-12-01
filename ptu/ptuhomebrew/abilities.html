@@ -34,6 +34,14 @@
       <main class="col-md-10">
         <h1 class="h4 mb-3">Abilities</h1>
 
+        <div class="search-wrap mb-3">
+          <div class="row g-2 align-items-center">
+            <div class="col-sm-6">
+              <input id="dex-search" class="form-control" placeholder="Search..." />
+            </div>
+          </div>
+        </div>
+
         <!-- Keywords block (collapsible) -->
         <section id="keywords" class="mb-3">
           <div class="d-flex align-items-center gap-2 mb-2">
@@ -56,22 +64,15 @@
           </div>
         </section>
 
-        <div class="search-wrap mb-3">
-          <div class="row g-2 align-items-center">
-            <div class="col-sm-6">
-              <input id="dex-search" class="form-control" placeholder="Search..." />
-            </div>
-          </div>
-        </div>
         <div id="cards-container" class="row g-3 w-100"></div>
       </main>
     </div>
   </div>
 
   <script type="module">
-    import { includeHTML, setActive, showPageWhenLoaded } from "/ptu/js/helpers.min.js";
-    import { loadJsonAsCard } from "/ptu/js/json_utils.min.js";
-    import { loadKeywordsAsCard } from "/ptu/js/json_moves.min.js";
+    import { includeHTML, setActive, showPageWhenLoaded } from "/ptu/js/helpers.js?v=20261201-2";
+    import { loadJsonAsCard } from "/ptu/js/json_utils.js?v=20261201-2";
+    import { loadKeywordsAsCard } from "/ptu/js/json_moves.js?v=20261201-2";
     includeHTML(() => {
       setActive();
       showPageWhenLoaded();

@@ -5,6 +5,7 @@ import {
   getSelectedPills
 } from "/ptu/js/helpers.js";
 import { configureReferenceModal } from "/ptu/js/ptu_reference_modal.js?v=20261109-6";
+import { matchesSearch, searchRank, normalizeSearch } from "/ptu/js/search_utils.js";
 
 // =========================
 // Config
@@ -154,6 +155,11 @@ function savePokedexState(query, types, habitats, mode) {
   if (types && types.length) obj.types = types.join(",");
   if (habitats && habitats.length) obj.habitats = habitats.join(",");
   if (mode && mode !== "any") obj.mode = mode;
+  if (SELECTED_EVOLUTION_STAGES.size) obj.stages = [...SELECTED_EVOLUTION_STAGES].join(",");
+  for (const field of ["move", "ability", "capability"]) {
+    const value = document.getElementById(`filter-${field}`)?.value.trim();
+    if (value) obj[field] = value;
+  }
   setHashParams(obj);
 }
 
@@ -171,6 +177,7 @@ let SELECTED_EVOLUTION_STAGES = new Set(); // evolution stages 1, 2, 3, or 'fina
 // --- Wildcard helpers (normalize + glob '*' anywhere) ---
 function __normalizeToken(s) {
   return String(s || "")
+    .normalize("NFD").replace(/[\u0300-\u036f]/g, "")
     .toLowerCase()
     .replace(/[\u2013\u2014\-_]/g, "-")  // normalize dashes
     .replace(/\s+/g, " ")                // collapse spaces
@@ -662,6 +669,10 @@ function renderGrid(rows) {
   const grid = $("#dex-grid");
   if (!grid) return;
   grid.innerHTML = "";
+  if (!rows.length) {
+    grid.innerHTML = '<p class="text-muted">No Pokémon match these filters.</p>';
+    return;
+  }
   grid.querySelectorAll("#grid-sentinel").forEach(n => n.remove());
 
   const CHUNK = (typeof GRID_CHUNK_SIZE === "number" && GRID_CHUNK_SIZE > 0) ? GRID_CHUNK_SIZE : 60;
@@ -1261,9 +1272,6 @@ function buildTypeSidebar(all, onChange) {
           </div>
         </div>
 
-        <div class="mt-2">
-          <button id="clear-filters" class="btn btn-sm btn-outline-secondary w-100">Clear filters</button>
-        </div>
             `;
 
     const srcMenu = sidebar.querySelector('[data-role="source-menu"]');
@@ -1306,7 +1314,7 @@ function buildTypeSidebar(all, onChange) {
         callOnChange();
       });
     }
-    typesBox.querySelector("#clear-filters")?.addEventListener("click", () => {
+    document.addEventListener("ptu-clear-search-filters", () => {
       typesBox.querySelectorAll("button[data-type]").forEach(b => { b.setAttribute("data-selected", "0"); b.classList.remove("active"); });
       typesBox.querySelectorAll("button[data-habitat]").forEach(b => { b.setAttribute("data-selected", "0"); b.classList.remove("active"); });
       typesBox.querySelectorAll("button[data-stage]").forEach(b => { b.setAttribute("data-selected", "0"); b.classList.remove("active"); });
@@ -1506,7 +1514,7 @@ function filterRows(rows) {
 
   const out = rows.filter(p => {
     const name = (p.Species || "").toLowerCase();
-    if (qRaw && !name.includes(qRaw)) {
+    if (qRaw && !matchesSearch(qRaw, name)) {
       const num = String(p.Number || "");
       if (!num.includes(qRaw)) return false;
     }
@@ -1530,7 +1538,9 @@ function filterRows(rows) {
       }
     }
     return true;
-  }).sort((a, b) => (a.Number || 0) - (b.Number || 0));
+  }).sort((a, b) => (qRaw ? searchRank(qRaw, a.Species, a.Number) - searchRank(qRaw, b.Species, b.Number) : 0) || (a.Number || 0) - (b.Number || 0));
+
+  document.getElementById("search-result-count")?.replaceChildren(`${out.length} results`);
 
   return out;
 }
@@ -1541,12 +1551,6 @@ function wireSearch(all) {
   if (inp) inp.addEventListener("input", debounce(() => {
     renderGrid(filterRows(window.__POKEDEX || all));
   }, 120));
-  $("#clear-filters")?.addEventListener("click", () => {
-    inp.value = "";
-    document.querySelectorAll("#type-filters input[type='checkbox']").forEach(cb => cb.checked = false);
-    savePokedexState("", [], [], "any");
-    renderGrid(filterRows(window.__POKEDEX || all));
-  });
 }
 
 // =========================
@@ -1716,7 +1720,10 @@ function buildSourceMenu(onChange) {
       const data = await loadPokedex();
       window.__POKEDEX = data;
       window.__pokedexData = data;
-      buildTypeSidebar(data, () => renderGrid(filterRows(data)));
+      buildTypeSidebar(data, () => {
+        savePokedexState("", activeTypes(), activeHabitats(), currentTypeMatchMode());
+        renderGrid(filterRows(data));
+      });
       renderGrid(filterRows(data));
     } catch (e) {
       console.error(e);
@@ -1858,8 +1865,8 @@ export async function loadPokedexPage() {
   if (state.typeStr) {
     const types = state.typeStr.split(",").filter(t => t);
     types.forEach(t => {
-      const cb = document.querySelector(`#type-filter-${t}`);
-      if (cb) cb.checked = true;
+      const button = [...document.querySelectorAll("#type-badges button[data-type]")].find(candidate => candidate.getAttribute("data-type") === t);
+      if (button) { button.setAttribute("data-selected", "1"); button.classList.add("active"); }
     });
   }
   if (state.habitatStr) {
@@ -1878,6 +1885,47 @@ export async function loadPokedexPage() {
     if (modeRadio) modeRadio.checked = true;
     TYPE_MATCH_MODE = state.mode;
   }
+  const hashState = getHashParams();
+  for (const field of ["move", "ability", "capability"]) {
+    const input = document.getElementById(`filter-${field}`);
+    if (input) input.value = hashState.get(field) || "";
+  }
+  SELECTED_EVOLUTION_STAGES = new Set((hashState.get("stages") || "").split(",").filter(Boolean));
+  document.querySelectorAll("#evolution-stage-filters button[data-stage]").forEach(button => {
+    const selected = SELECTED_EVOLUTION_STAGES.has(button.getAttribute("data-stage"));
+    button.setAttribute("data-selected", selected ? "1" : "0");
+    button.classList.toggle("active", selected);
+  });
+
+  window.addEventListener("popstate", () => {
+    const restored = loadPokedexState();
+    for (const [selector, attribute, values] of [
+      ["#type-badges button[data-type]", "data-type", restored.typeStr],
+      ["#habitat-badges button[data-habitat]", "data-habitat", restored.habitatStr]
+    ]) {
+      const selected = new Set(values.split(",").filter(Boolean));
+      document.querySelectorAll(selector).forEach(button => {
+        const active = selected.has(button.getAttribute(attribute));
+        button.setAttribute("data-selected", active ? "1" : "0");
+        button.classList.toggle("active", active);
+      });
+    }
+    TYPE_MATCH_MODE = restored.mode;
+    const mode = document.querySelector(`#type-mode-${restored.mode}`);
+    if (mode) mode.checked = true;
+    const params = getHashParams();
+    for (const field of ["move", "ability", "capability"]) {
+      const input = document.getElementById(`filter-${field}`);
+      if (input) input.value = params.get(field) || "";
+    }
+    SELECTED_EVOLUTION_STAGES = new Set((params.get("stages") || "").split(",").filter(Boolean));
+    document.querySelectorAll("#evolution-stage-filters button[data-stage]").forEach(button => {
+      const active = SELECTED_EVOLUTION_STAGES.has(button.getAttribute("data-stage"));
+      button.setAttribute("data-selected", active ? "1" : "0");
+      button.classList.toggle("active", active);
+    });
+    renderGrid(filterRows(window.__POKEDEX || data));
+  });
 
   wireSearch(data);
   renderGrid(filterRows(data));

@@ -12,6 +12,7 @@ import {
     renderSimpleTable
 } from "/ptu/js/helpers.js";
 import { addReferenceIcon } from "/ptu/js/reference_icons.js";
+import { matchesSearch, searchRank } from "/ptu/js/search_utils.js";
 
 /* =======================
    0.   Utils généraux
@@ -26,33 +27,14 @@ function ptuNormalizeEntries(data) {
 }
 
 function ptuFilter(list, query) {
-    const q = query.toLowerCase();
-
-    const filtered = list.filter(item => {
-        const nameMatches = item.Name?.toLowerCase().includes(q);
-
-        const otherMatches = Object.entries(item)
-            .filter(([key]) => key !== "Name")
-            .some(([key, value]) =>
-                typeof value === "string" && value.toLowerCase().includes(q)
-            );
-
-        return nameMatches || otherMatches;
-    });
-
-    return ptuSort(filtered, q);
+    return ptuSort(list.filter(item => matchesSearch(query, item)), query);
 }
 
 function ptuSort(list, query) {
     return list.sort((a, b) => {
-        const an = a.Name?.toLowerCase() || "";
-        const bn = b.Name?.toLowerCase() || "";
-
-        const aHit = an.includes(query);
-        const bHit = bn.includes(query);
-
-        if (aHit !== bHit) return aHit ? -1 : 1;
-        return an.localeCompare(bn);
+        const an = Array.isArray(a) ? a[0] : a.Name || "";
+        const bn = Array.isArray(b) ? b[0] : b.Name || "";
+        return searchRank(query, an, a) - searchRank(query, bn, b) || an.localeCompare(bn);
     });
 }
 
@@ -165,6 +147,10 @@ function renderPTUCard(item, depth = 0, showRootTitle = true) {
 
 function renderPTUCards(list, container, cols = 3, getIcon = null) {
     container.innerHTML = "";
+    if (!list.length) {
+        container.innerHTML = '<p class="text-muted">No results match these filters.</p>';
+        return;
+    }
     const colSize = Math.floor(12 / cols);
 
     list.forEach(item => {
@@ -230,11 +216,14 @@ export function loadJsonAsCard(file, container, cols = 3, getIcon = null) {
             container,
             cols, getIcon
         );
+        const initialItems = searchInput ? ptuFilter(allItems, searchInput.value) : allItems;
+        document.getElementById("search-result-count")?.replaceChildren(`${initialItems.length} results`);
 
         if (!searchInput) return;
 
         searchInput.oninput = () => {
             const filtered = ptuFilter(allItems, searchInput.value);
+            document.getElementById("search-result-count")?.replaceChildren(`${filtered.length} results`);
             renderPTUCards(filtered, container, cols, getIcon);
         };
     });
@@ -301,10 +290,7 @@ export function loadJsonAsCard_2(file, container, searchInputId, getIcon = null)
             for (const [sectionName, entries] of Object.entries(data)) {
                 let arr = Object.entries(entries);
 
-                arr = arr.filter(([name, desc]) =>
-                    name.toLowerCase().includes(q) ||
-                    (typeof desc === "string" && desc.toLowerCase().includes(q))
-                );
+                arr = arr.filter(([name, desc]) => matchesSearch(q, [name, desc]));
 
                 arr = ptuSort(arr, q);
 
@@ -313,6 +299,9 @@ export function loadJsonAsCard_2(file, container, searchInputId, getIcon = null)
             }
 
             renderSections(filtered);
+            const count = Object.values(filtered).reduce((sum, entries) => sum + Object.keys(entries).length, 0);
+            document.getElementById("search-result-count")?.replaceChildren(`${count} results`);
+            if (!count) container.innerHTML = '<p class="text-muted">No results match these filters.</p>';
         };
 
         applyInitialSearchParam(searchInput);

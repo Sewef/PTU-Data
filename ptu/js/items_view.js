@@ -1,10 +1,9 @@
 import { escapeHTML, renderSimpleTable } from "/ptu/js/helpers.js";
 import { addItemImage } from "/ptu/js/item_images.js";
+import { matchesSearch, searchRank } from "/ptu/js/search_utils.js";
 
 const normalize = value => String(value ?? "").normalize("NFD")
   .replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
-const searchable = value => value && typeof value === "object"
-  ? Object.values(value).map(searchable).join(" ") : String(value ?? "");
 
 function appendFields(container, item) {
   for (const [key, value] of Object.entries(item)) {
@@ -27,7 +26,7 @@ function appendFields(container, item) {
   }
 }
 
-function renderCompactItem(item, category, subcategory, detailed, categoryData) {
+function renderCompactItem(item, category, subcategory, detailed, categoryData, rank) {
   const fields = Object.entries(item).some(([key, value]) =>
     !["Name", "Price", "Source", "source"].includes(key) && value != null && value !== "");
   const card = document.createElement(fields ? "details" : "div");
@@ -42,7 +41,7 @@ function renderCompactItem(item, category, subcategory, detailed, categoryData) 
   const context = document.createElement("small");
   context.className = "item-compact__context text-muted";
   const source = item.Source || item.source || categoryData?.Source || categoryData?.source || "Core";
-  context.textContent = `${category} › ${subcategory} · ${source}`;
+  context.textContent = `${category} › ${subcategory} · ${source}${rank === 3 ? " · Match in details" : ""}`;
   heading.appendChild(context);
   if (item.Price != null && item.Price !== "") {
     const price = document.createElement("span");
@@ -72,7 +71,8 @@ export function initItemsView(data, container, renderTable, normalizeMeta) {
   const sidebar = document.getElementById("sidebar");
   const search = document.getElementById("items-search");
   const toolbar = document.getElementById("items-toolbar");
-  let category = null;
+  const initialParams = new URLSearchParams(window.location.search);
+  let category = Object.hasOwn(data, initialParams.get("category")) ? initialParams.get("category") : null;
   let detailed = false;
   let timer;
 
@@ -95,7 +95,12 @@ export function initItemsView(data, container, renderTable, normalizeMeta) {
   `;
   document.head.appendChild(style);
   search.setAttribute("aria-label", "Search items");
-  toolbar.className = "d-flex flex-wrap gap-2 align-items-center mb-3";
+  const searchRow = search.parentElement;
+  searchRow.classList.replace("col-sm-6", "col-md-10");
+  searchRow.classList.add("d-flex", "flex-wrap", "gap-2", "align-items-center");
+  search.style.cssText = "flex: 1 1 12rem; min-width: 0; width: auto";
+  searchRow.appendChild(toolbar);
+  toolbar.className = "d-flex flex-wrap gap-2 align-items-center";
   toolbar.innerHTML = '<button type="button" class="btn btn-outline-secondary btn-sm" data-clear>Clear filters</button><button type="button" class="btn btn-outline-secondary btn-sm" data-view aria-pressed="false">Detailed view</button><span class="text-muted small" role="status" aria-live="polite" data-count></span>';
   const view = toolbar.querySelector("[data-view]");
   const count = toolbar.querySelector("[data-count]");
@@ -117,7 +122,7 @@ export function initItemsView(data, container, renderTable, normalizeMeta) {
     button.className = "list-group-item list-group-item-action";
     button.dataset.category = name || "";
     button.textContent = name || "All items";
-    button.addEventListener("click", () => { category = name; updateMenu(); render(); });
+    button.addEventListener("click", () => { category = name; updateMenu(); saveState(true); render(); });
     menu.appendChild(button);
   }
   updateMenu();
@@ -130,7 +135,7 @@ export function initItemsView(data, container, renderTable, normalizeMeta) {
       for (const [subcat, entries] of Object.entries(section)) {
         if (subcat === "_display" || !Array.isArray(entries)) continue;
         const valid = entries.filter(item => item && typeof item === "object");
-        const matches = valid.filter(item => !query || normalize(searchable(item)).includes(query));
+        const matches = valid.filter(item => matchesSearch(query, item));
         if (!matches.length) continue;
         const meta = normalizeMeta(section._display?.[subcat]);
         groups.push({ cat, subcat, matches, meta });
@@ -148,10 +153,10 @@ export function initItemsView(data, container, renderTable, normalizeMeta) {
       return;
     }
     // Search results are ranked globally: names first, then other fields.
-    const ranks = query ? [true, false] : [null];
-    for (const nameMatch of ranks) {
+    const ranks = query ? [0, 1, 2, 3] : [null];
+    for (const rank of ranks) {
       for (const group of groups) {
-        const matches = nameMatch === null ? group.matches : group.matches.filter(item => normalize(item.Name).includes(query) === nameMatch);
+        const matches = rank === null ? group.matches : group.matches.filter(item => searchRank(query, item.Name, item) === rank);
         if (!matches.length) continue;
         const section = document.createElement("section");
         section.className = "items-section";
@@ -169,21 +174,36 @@ export function initItemsView(data, container, renderTable, normalizeMeta) {
           list.className = "items-list";
           section.appendChild(list);
           container.appendChild(section);
-          for (const item of matches) list.appendChild(renderCompactItem(item, group.cat, group.subcat, detailed, data[group.cat]));
+          for (const item of matches) list.appendChild(renderCompactItem(item, group.cat, group.subcat, detailed, data[group.cat], rank));
         }
       }
     }
   }
 
-  search.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(render, 150); });
+  function saveState(push = false) {
+    const url = new URL(window.location.href);
+    if (search.value.trim()) url.searchParams.set("search", search.value.trim());
+    else url.searchParams.delete("search");
+    if (category) url.searchParams.set("category", category);
+    else url.searchParams.delete("category");
+    window.history[push ? "pushState" : "replaceState"](null, "", url);
+  }
+  search.addEventListener("input", () => { clearTimeout(timer); timer = setTimeout(() => { saveState(); render(); }, 150); });
   toolbar.querySelector("[data-clear]").addEventListener("click", () => {
-    clearTimeout(timer); search.value = ""; category = null; updateMenu(); render(); search.focus();
+    clearTimeout(timer); search.value = ""; category = null; updateMenu(); saveState(true); render(); search.focus();
   });
   view.addEventListener("click", () => {
     detailed = !detailed;
     view.textContent = detailed ? "Compact view" : "Detailed view";
     view.setAttribute("aria-pressed", String(detailed));
     render();
+  });
+  window.addEventListener("popstate", () => {
+    clearTimeout(timer);
+    const params = new URLSearchParams(window.location.search);
+    search.value = params.get("search") || "";
+    category = Object.hasOwn(data, params.get("category")) ? params.get("category") : null;
+    updateMenu(); render();
   });
   render();
 }

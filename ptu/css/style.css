@@ -337,10 +337,6 @@ aside .list-group#sidebar { display:block; gap:0; padding:0; }
 .collapse-toggle:not(.collapsed) .caret,
 .collapse-toggle:not(.collapsed) .triangle-toggle::before { transform: rotate(90deg); }
 
-/* Sticky search */
-.search-wrap { position: sticky; top: 0; z-index: 10; }
-
-
 /* ===== Pokédex grid & badges ========================================== */
 .dex-grid {
   display: grid;

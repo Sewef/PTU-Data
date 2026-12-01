@@ -1,11 +1,19 @@
+import { matchesSearch } from "/ptu/js/search_utils.js";
+import { initSearchControls } from "/ptu/js/search_controls.js";
+import { initLogo } from "/ptu/js/logo.min.js";
+
 export function includeHTML(callback) {
   const finish = () => {
+    initLogo();
+    initSearchControls();
     if (callback) callback();
     setupVersionSwitcher();
     if (typeof window.initThemeSwitcher === 'function') {
       window.initThemeSwitcher();
     }
     initPTUReferenceLinks();
+    import("/ptu/js/site_search.js").then(module => module.initSiteSearch())
+      .catch(error => console.warn("[helpers] Global search unavailable:", error));
   };
 
   const elements = document.querySelectorAll('[w3-include-html]');
@@ -357,10 +365,7 @@ export function getSelectedPills(root, id, attr = "data-type") {
 
 // --- Generic text filter ---
 export function filterText(query, item) {
-  if (!query) return true;
-  return Object.values(item).some(v =>
-    typeof v === "string" && v.toLowerCase().includes(query)
-  );
+  return matchesSearch(query, item);
 }
 
 // --- Type / Class filters ---

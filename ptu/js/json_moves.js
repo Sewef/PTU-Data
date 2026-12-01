@@ -20,6 +20,7 @@ import {
   filterByRangeKeyword,
   filterByTargeting
 } from "/ptu/js/helpers.js";
+import { matchesSearch, searchRank } from "/ptu/js/search_utils.js";
 
 export const DAMAGE_BASE_TABLE = {
   1: { dmg: '1d6+1', min: 2, avg: 5, max: 7 },
@@ -450,7 +451,47 @@ function refreshMoves(allItems, container, cols) {
     .filter(item => filterByContestType(item, contestTypes))
     .filter(item => filterByContestEffect(item, contestEffects));
 
+  if (query.trim()) filtered.sort((a, b) => searchRank(query, a.Move || a.Name, a) - searchRank(query, b.Move || b.Name, b));
+  document.getElementById("search-result-count")?.replaceChildren(`${filtered.length} results`);
+
   renderFilteredCards(filtered, container, cols, showContest);
+}
+
+function wireMoveFilterState() {
+  const sidebar = document.getElementById("sidebar");
+  let restoring = false;
+  const key = button => `${button.parentElement.id}:${button.textContent}`;
+  const buttons = () => [...sidebar.querySelectorAll("button[data-selected]")];
+  const restore = () => {
+    restoring = true;
+    const params = new URL(location.href).searchParams;
+    const selected = new Set(params.getAll("filter"));
+    const contest = document.getElementById("show-contest");
+    const wantContest = params.get("contest") === "1";
+    if (contest && contest.checked !== wantContest) contest.click();
+    buttons().forEach(button => {
+      if ((button.dataset.selected === "1") !== selected.has(key(button))) button.click();
+    });
+    restoring = false;
+  };
+  const save = () => {
+    if (restoring) return;
+    const url = new URL(location.href);
+    url.searchParams.delete("filter");
+    buttons().filter(button => button.dataset.selected === "1").forEach(button => url.searchParams.append("filter", key(button)));
+    if (document.getElementById("show-contest")?.checked) url.searchParams.set("contest", "1");
+    else url.searchParams.delete("contest");
+    history.replaceState(history.state, "", url);
+  };
+  sidebar.addEventListener("click", event => { if (event.target.closest("button[data-selected]")) setTimeout(save, 0); });
+  sidebar.addEventListener("change", event => { if (event.target.id === "show-contest") save(); });
+  window.addEventListener("popstate", restore);
+  document.addEventListener("ptu-clear-search-filters", () => {
+    buttons().filter(button => button.dataset.selected === "1").forEach(button => button.click());
+    if (document.getElementById("show-contest")?.checked) document.getElementById("show-contest").click();
+    save();
+  });
+  restore();
 }
 
 export function loadMovesAsCard(file, container, cols = 3) {
@@ -463,6 +504,7 @@ export function loadMovesAsCard(file, container, cols = 3) {
     const allItems = jsonToItems(data);
 
     buildSidebarMoves(allItems, container, cols);
+    wireMoveFilterState();
     const searchInput = document.getElementById("card-search");
     applyInitialSearchParam(searchInput);
     refreshMoves(allItems, container, cols);
@@ -489,10 +531,14 @@ export function loadKeywordsAsCard(file, container, cols = 3) {
     if (searchInput) {
       const filterKeywords = () => {
         const q = searchInput.value.toLowerCase();
+        let count = 0;
         container.querySelectorAll(".card").forEach(card => {
           const content = card.textContent.toLowerCase();
-          card.closest('[class*="col-"]')?.style.setProperty("display", content.includes(q) ? "" : "none");
+          const matches = matchesSearch(q, content);
+          if (matches) count++;
+          card.closest('[class*="col-"]')?.style.setProperty("display", matches ? "" : "none");
         });
+        document.getElementById("keyword-result-count")?.replaceChildren(`${count} results`);
       };
 
       const initialKeyword = applyInitialSearchParam(searchInput, "keyword");
@@ -508,7 +554,13 @@ export function loadKeywordsAsCard(file, container, cols = 3) {
       }
 
       filterKeywords();
-      searchInput.addEventListener("input", filterKeywords);
+      searchInput.addEventListener("input", () => {
+        const url = new URL(location.href);
+        if (searchInput.value.trim()) url.searchParams.set("keyword", searchInput.value.trim());
+        else url.searchParams.delete("keyword");
+        history.replaceState(history.state, "", url);
+        filterKeywords();
+      });
     }
   });
 }
@@ -544,6 +596,10 @@ function loadJsonAsCard(file, container, cols = 3) {
 
 function renderFilteredCards(data, container, cols, showContest = true) {
   container.innerHTML = "";
+  if (!data.length) {
+    container.innerHTML = '<p class="text-muted">No moves match these filters.</p>';
+    return;
+  }
   const colSize = Math.floor(12 / cols);
   const frag = document.createDocumentFragment();
 
