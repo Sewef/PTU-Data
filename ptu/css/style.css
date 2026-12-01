@@ -579,3 +579,14 @@ aside .list-group#sidebar { display:block; gap:0; padding:0; }
 .scroll-to-top:hover.visible {
   opacity: 1;
 }
+
+
+/* Compact Pok?dex detail sections */
+#dexModal .dex-skills { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.25rem .75rem; list-style:none; padding:0; margin:0; }
+#dexModal .dex-skill { display:flex; justify-content:space-between; gap:.5rem; border-bottom:1px solid var(--bs-border-color); padding:.25rem 0; }
+#dexModal .dex-move-group { border-bottom:1px solid var(--bs-border-color); padding:.55rem 0; }
+#dexModal .dex-move-group summary, #dexModal .dex-secondary summary { cursor:pointer; font-weight:600; }
+#dexModal .dex-move-group summary:focus-visible, #dexModal .dex-secondary summary:focus-visible { outline:2px solid var(--bs-primary); outline-offset:3px; }
+#dexModal .dex-secondary-content { padding:.25rem 0; }
+
+#dexModal .dex-note > div { white-space:pre-line; }

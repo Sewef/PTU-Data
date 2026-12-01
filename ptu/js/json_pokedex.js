@@ -839,13 +839,11 @@ function renderBaseStats(stats, depth = 0) {
 function renderSkills(skills, depth = 0) {
   const h = Math.min(4 + depth, 6);
   const rows = Object.entries(skills || {}).map(([k, v]) => `
-      <li class="list-group-item d-flex justify-content-between align-items-center">
-        <span class="skill-key">${k}</span><span class="skill-val">${v}</span>
-      </li>`).join("");
+      <li class="dex-skill"><span class="skill-key">${escapeHtml(k)}</span><strong class="skill-val">${escapeHtml(String(v))}</strong></li>`).join("");
   return rows ? `
       <div class="mt-3">
         <h${h} class="text-muted">Skills</h${h}>
-        <div class="card accent skills-card"><ul class="list-group list-group-flush skills-list">${rows}</ul></div>
+        <ul class="dex-skills">${rows}</ul>
       </div>` : "";
 }
 
@@ -903,13 +901,13 @@ function renderEvolutionList(evos, base, depth = 0) {
 
     const label = `${stade} — ${speciesLabel} ${extra}`;
 
-    return `<li class="list-group-item d-flex align-items-center"><span class="flex-grow-1">${label}</span></li>`;
+    return `<li class="dex-skill"><span>${label}</span></li>`;
   }).join("");
 
   return `
     <div class="mt-3">
       <h${h} class="text-muted">Evolution</h${h}>
-      <div class="card accent skills-card"><ul class="list-group list-group-flush skills-list">${items}</ul></div>
+      <ul class="list-unstyled mb-0">${items}</ul>
     </div>`;
 }
 
@@ -987,7 +985,7 @@ function renderTmTutorMovesComma(arr, title = "TM/Tutor Moves") {
     const methodSup = method && method !== "Level-Up" ? `<sup class="smaller text-uppercase text-muted">${escapeHtml(method)}</sup>` : "";
     return `<span>${move}${tagsSup}${CFG.showMethodLabel ? methodSup : ""}</span>`;
   });
-  return `<div class="mt-3"><h6 class="text-muted">${title}</h6><p class="mb-0">${parts.join(", ")}</p></div>`;
+  return `<details class="dex-move-group"><summary>${title} <span class="text-muted">(${arr.length})</span></summary><p class="mb-0 mt-2">${parts.join(", ")}</p></details>`;
 }
 
 function renderLevelUpMoves(moves) {
@@ -1024,7 +1022,7 @@ function renderObject(obj, depth = 0) {
 
   if (typeof obj === "object") {
     if (depth === 0) {
-      let col1 = "", col2 = "";
+      let col1 = "", col2 = "", notes = "";
       for (const [k, v0] of Object.entries(obj)) {
         if (["Species", "Number", "Icon", "Legendary", "Form"].includes(k)) continue;
 
@@ -1059,7 +1057,7 @@ function renderObject(obj, depth = 0) {
         if (k === "Moves" && v) {
           let blocks = "";
           if (v["Level Up Move List"]) {
-            blocks += `<div class="mt-3"><h5 class="text-muted">Level-Up Moves</h5>${renderLevelUpMoves(v["Level Up Move List"])}</div>`;
+            blocks += `<details class="dex-move-group" open><summary>Level-Up Moves <span class="text-muted">(${v["Level Up Move List"].length})</span></summary><div class="mt-2">${renderLevelUpMoves(v["Level Up Move List"])}</div></details>`;
           }
           blocks += renderTmTutorMovesComma(v["TM/HM Move List"], "TM/HM Moves");
           blocks += renderTmTutorMovesComma(v["Egg Move List"], "Egg Moves");
@@ -1067,7 +1065,7 @@ function renderObject(obj, depth = 0) {
           blocks += renderTmTutorMovesComma(v["TM/Tutor Moves List"]);
           if (blocks.trim()) {
             const h = Math.min(4 + depth, 6);
-            const card = `<div class="mt-3"><h${h} class="text-muted">Moves</h${h}><div class="card accent"><div class="card-body">${blocks}</div></div></div>`;
+            const card = `<section class="mt-3"><h${h} class="text-muted">Moves</h${h}><div class="dex-moves">${blocks}</div></section>`;
             (leftSections.has(k) ? (col1 += card) : (col2 += card));
           }
           continue;
@@ -1089,14 +1087,20 @@ function renderObject(obj, depth = 0) {
           const inner = renderObject(v, depth + 1);
           if (!inner.trim()) continue;
           const h = Math.min(4 + depth, 6);
-          block = `<div class="mt-3"><h${h} class="text-muted">${k}</h${h}><div class="card accent"><div class="card-body">${inner}</div></div></div>`;
+          block = k === "Other Information"
+            ? `<details class="dex-secondary mt-3"><summary>${k}</summary><div class="dex-secondary-content">${inner}</div></details>`
+            : k === "Basic Information"
+              ? `<section class="mt-3"><h${h} class="text-muted">${k}</h${h}>${inner}</section>`
+              : `<div class="mt-3"><h${h} class="text-muted">${k}</h${h}><div class="card accent"><div class="card-body">${inner}</div></div></div>`;
         } else {
-          block = `<div class="row border-bottom py-1"><div class="col-4 fw-semibold">${k}</div><div class="col-8">${v}</div></div>`;
+          if (v == null || v === "") continue;
+          notes += `<section class="dex-note mt-3"><h4 class="text-muted">${escapeHtml(k)}</h4><div>${v}</div></section>`;
+          continue;
         }
         (leftSections.has(k) ? (col1 += block) : (col2 += block));
       }
-      const hasAny = (col1.trim() || col2.trim());
-      return hasAny ? `<div class="row"><div class="col-md-6">${col1}</div><div class="col-md-6">${col2}</div></div>` : "";
+      const hasAny = (col1.trim() || col2.trim() || notes.trim());
+      return hasAny ? `<div class="row"><div class="col-md-6">${col1}${notes}</div><div class="col-md-6">${col2}</div></div>` : "";
     }
 
     // nested
@@ -1166,32 +1170,19 @@ function renderCapabilities(raw, depth = 0) {
   const h = Math.min(4 + depth, 6);
 
   const rated = parsed.rated.map(({ key, value }) => `
-      <div class="cap-item">
-        <div class="cap-head">
-          <a href="#" class="js-reference-link" data-capability="${escapeHtml(key)}">
-            ${escapeHtml(key)}
-          </a>
-        </div>
-        <div class="cap-val">${escapeHtml(String(value))}</div>
-      </div>
-    `).join("");
+    <li class="dex-skill">
+      <a href="#" class="js-reference-link" data-capability="${escapeHtml(key)}">${escapeHtml(key)}</a>
+      <strong>${escapeHtml(String(value))}</strong>
+    </li>`).join("");
+  const simple = parsed.simple.map(key => `
+    <li class="dex-skill">
+      <a href="#" class="js-reference-link" data-capability="${escapeHtml(key)}">${escapeHtml(key)}</a>
+    </li>`).join("");
 
-  const simple = parsed.simple.map(k => `
-    <span class="cap-chip">
-      <a href="#" class="js-reference-link" data-capability="${escapeHtml(k)}">
-        ${escapeHtml(k)}
-      </a>
-    </span>
-  `).join("");
-
-  return `
-      <div class="mt-3">
-        <h${h} class="text-muted">Capabilities</h${h}>
-        <div class="card accent"><div class="card-body">
-          ${parsed.rated.length ? `<div class="cap-grid">${rated}</div>` : ""}
-          ${parsed.simple.length ? `<div class="cap-chips">${simple}</div>` : ""}
-        </div></div>
-      </div>`;
+  return `<div class="mt-3">
+    <h${h} class="text-muted">Capabilities</h${h}>
+    <ul class="dex-skills">${rated}${simple}</ul>
+  </div>`;
 }
 
 
