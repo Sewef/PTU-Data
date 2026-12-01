@@ -280,6 +280,36 @@ body[style*="padding-right"] { padding-right: 0 !important; }
   margin-right: .25rem;
 }
 
+/* Filter buttons keep their type colour after touch, hover and focus. */
+button.type-pill[data-selected] {
+  background-color: var(--type-color, #e9ecef) !important;
+  color: #0f1115 !important;
+  opacity: .7;
+}
+
+button.type-pill[data-selected="1"] {
+  opacity: 1;
+  outline: 2px solid var(--bs-emphasis-color, currentColor) !important;
+  outline-offset: 1px;
+}
+
+#habitat-badges button.type-pill[data-selected="1"] {
+  background-color: var(--bs-primary) !important;
+  color: #fff !important;
+}
+
+#evolution-stage-filters button[data-selected="1"] {
+  background-color: var(--bs-primary) !important;
+  border-color: var(--bs-primary) !important;
+  color: #fff !important;
+}
+
+button.type-pill[data-selected]:focus-visible,
+#evolution-stage-filters button[data-selected]:focus-visible {
+  outline: 2px solid var(--bs-emphasis-color, currentColor) !important;
+  outline-offset: 2px;
+}
+
 .ptu-showhide {
   padding: 0.5em;
 }

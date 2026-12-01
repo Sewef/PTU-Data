@@ -336,6 +336,7 @@ export function buildPillSection(root, id, values, { attr = "data-type", onChang
     
     btn.setAttribute(attr, v);
     btn.setAttribute("data-selected", "0");
+    btn.setAttribute("aria-pressed", "false");
     btn.textContent = v;
     container.appendChild(btn);
   });
@@ -346,6 +347,7 @@ export function buildPillSection(root, id, values, { attr = "data-type", onChang
 
     const state = btn.getAttribute("data-selected") === "1";
     btn.setAttribute("data-selected", state ? "0" : "1");
+    btn.setAttribute("aria-pressed", String(!state));
     btn.classList.toggle("active", !state);
 
     if (onChange) onChange();

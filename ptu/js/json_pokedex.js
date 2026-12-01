@@ -1265,10 +1265,10 @@ function buildTypeSidebar(all, onChange) {
         <div class="mt-2">
           <label class="form-label mb-1">Evolution stage</label>
           <div class="d-grid gap-1" id="evolution-stage-filters" style="grid-template-columns: 1fr 1fr;">
-            <button type="button" class="btn btn-sm btn-outline-secondary" data-stage="1" data-selected="0">Stage 1</button>
-            <button type="button" class="btn btn-sm btn-outline-secondary" data-stage="2" data-selected="0">Stage 2</button>
-            <button type="button" class="btn btn-sm btn-outline-secondary" data-stage="3" data-selected="0">Stage 3</button>
-            <button type="button" class="btn btn-sm btn-outline-secondary" data-stage="final" data-selected="0">Final Stage</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary" data-stage="1" data-selected="0" aria-pressed="false">Stage 1</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary" data-stage="2" data-selected="0" aria-pressed="false">Stage 2</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary" data-stage="3" data-selected="0" aria-pressed="false">Stage 3</button>
+            <button type="button" class="btn btn-sm btn-outline-secondary" data-stage="final" data-selected="0" aria-pressed="false">Final Stage</button>
           </div>
         </div>
 
@@ -1301,6 +1301,7 @@ function buildTypeSidebar(all, onChange) {
 
         const stage = btn.getAttribute("data-stage");
         const isSelected = btn.getAttribute("data-selected") === "1";
+        btn.setAttribute("aria-pressed", String(!isSelected));
 
         if (isSelected) {
           SELECTED_EVOLUTION_STAGES.delete(stage);
@@ -1315,9 +1316,7 @@ function buildTypeSidebar(all, onChange) {
       });
     }
     document.addEventListener("ptu-clear-search-filters", () => {
-      typesBox.querySelectorAll("button[data-type]").forEach(b => { b.setAttribute("data-selected", "0"); b.classList.remove("active"); });
-      typesBox.querySelectorAll("button[data-habitat]").forEach(b => { b.setAttribute("data-selected", "0"); b.classList.remove("active"); });
-      typesBox.querySelectorAll("button[data-stage]").forEach(b => { b.setAttribute("data-selected", "0"); b.classList.remove("active"); });
+      typesBox.querySelectorAll("button[data-type], button[data-habitat], button[data-stage]").forEach(b => { b.setAttribute("data-selected", "0"); b.setAttribute("aria-pressed", "false"); b.classList.remove("active"); });
       SELECTED_EVOLUTION_STAGES.clear();
       TYPE_MATCH_MODE = 'any';
       const anyRadio = typesBox.querySelector("#type-mode-any");
@@ -1866,7 +1865,7 @@ export async function loadPokedexPage() {
     const types = state.typeStr.split(",").filter(t => t);
     types.forEach(t => {
       const button = [...document.querySelectorAll("#type-badges button[data-type]")].find(candidate => candidate.getAttribute("data-type") === t);
-      if (button) { button.setAttribute("data-selected", "1"); button.classList.add("active"); }
+      if (button) { button.setAttribute("data-selected", "1"); button.setAttribute("aria-pressed", "true"); button.classList.add("active"); }
     });
   }
   if (state.habitatStr) {
@@ -1876,6 +1875,7 @@ export async function loadPokedexPage() {
         .find(candidate => candidate.getAttribute("data-habitat") === habitat);
       if (button) {
         button.setAttribute("data-selected", "1");
+        button.setAttribute("aria-pressed", "true");
         button.classList.add("active");
       }
     });
@@ -1894,6 +1894,7 @@ export async function loadPokedexPage() {
   document.querySelectorAll("#evolution-stage-filters button[data-stage]").forEach(button => {
     const selected = SELECTED_EVOLUTION_STAGES.has(button.getAttribute("data-stage"));
     button.setAttribute("data-selected", selected ? "1" : "0");
+    button.setAttribute("aria-pressed", String(selected));
     button.classList.toggle("active", selected);
   });
 
@@ -1907,6 +1908,7 @@ export async function loadPokedexPage() {
       document.querySelectorAll(selector).forEach(button => {
         const active = selected.has(button.getAttribute(attribute));
         button.setAttribute("data-selected", active ? "1" : "0");
+        button.setAttribute("aria-pressed", String(active));
         button.classList.toggle("active", active);
       });
     }
@@ -1922,6 +1924,7 @@ export async function loadPokedexPage() {
     document.querySelectorAll("#evolution-stage-filters button[data-stage]").forEach(button => {
       const active = SELECTED_EVOLUTION_STAGES.has(button.getAttribute("data-stage"));
       button.setAttribute("data-selected", active ? "1" : "0");
+      button.setAttribute("aria-pressed", String(active));
       button.classList.toggle("active", active);
     });
     renderGrid(filterRows(window.__POKEDEX || data));
