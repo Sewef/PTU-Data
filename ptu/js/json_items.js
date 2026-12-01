@@ -6,6 +6,7 @@
 // "_display": { "Tiers": { type: "table", rowPerField: true, idField: "Name" } }
 
 import { applyInitialSearchParam, escapeHTML, renderSimpleTable } from "/ptu/js/helpers.js";
+import { addItemImage } from "/ptu/js/item_images.js";
 
 let itemsData = {};
 let activeCategory = null;
@@ -176,6 +177,7 @@ function renderGlobalItemSearchResults(results) {
           "beforeend",
           `<h5 class="card-title">${escapeHTML(name)} <span class="badge bg-secondary">${escapeHTML(subcategory)}</span> <span class="badge bg-info">${escapeHTML(source)}</span></h5>`
         );
+        addItemImage(body.querySelector(".card-title"), name);
 
         // All fields
         Object.entries(item).forEach(([k, v]) => {
@@ -295,6 +297,7 @@ function renderAsCards(entries, subcat, q, rowEl) {
       "beforeend",
       `<h5 class="card-title">${escapeHTML(name)} <span class="badge bg-secondary">${escapeHTML(subcat)}</span> <span class="badge bg-info">${escapeHTML(source)}</span></h5>`
     );
+    addItemImage(body.querySelector(".card-title"), name);
 
     Object.entries(obj).forEach(([k, v]) => {
       // ignorer les champs déjà affichés dans le titre
@@ -419,6 +422,7 @@ function renderAsTable(entries, subcat, meta, q, rowEl) {
         const td = document.createElement("td");
         const v = obj[k];
         td.innerHTML = v == null ? "—" : escapeHTML(String(v)).replace(/\n/g, "<br>");
+        if (k === "Name" && obj.Name) addItemImage(td, obj.Name);
         tr.appendChild(td);
       });
       tbody.appendChild(tr);
@@ -457,6 +461,7 @@ function renderAsTable(entries, subcat, meta, q, rowEl) {
     const hdr = document.createElement("th");
     const label = idField && obj[idField] != null ? String(obj[idField]) : `#${idx + 1}`;
     hdr.textContent = label;
+    if (idField === "Name" && obj.Name) addItemImage(hdr, obj.Name);
     headRow.appendChild(hdr);
   });
   thead.appendChild(headRow);

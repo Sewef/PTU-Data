@@ -1,5 +1,6 @@
 import { DAMAGE_BASE_TABLE } from "/ptu/js/json_moves.js";
 import { renderShowHideBlock } from "/ptu/js/helpers.js";
+import { addItemImage } from "/ptu/js/item_images.js";
 
 const DATA_BASE = "/ptu/data";
 const REFERENCE_TYPES = ["move", "ability", "capability", "status", "edge", "pokeedge", "item", "feature", "keyword", "abilitykeyword"];
@@ -169,6 +170,7 @@ export async function openReferenceModal(typeRaw, nameRaw) {
   const bodyEl = document.querySelector("#moveAbilityModalBody");
   if (!modal || !labelEl || !bodyEl) return;
 
+  labelEl.itemImageRequest = null;
   labelEl.textContent = `${titleCase(type)} — ${name}`;
   bodyEl.innerHTML = `<p class="text-muted mb-0">Loading...</p>`;
   modal.show();
@@ -176,6 +178,8 @@ export async function openReferenceModal(typeRaw, nameRaw) {
   const entry = await findEntry(type, name);
   const display = getDisplayName(type, entry, name);
   labelEl.innerHTML = renderReferenceTitle(type, display, entry);
+  if (type === "item") addItemImage(labelEl, entry?.Name || display);
+  else labelEl.itemImageRequest = null;
   bodyEl.innerHTML = renderDetails(type, entry, name);
   modal.handleUpdate?.();
 }
@@ -247,6 +251,8 @@ function ensureReferenceModalStyles() {
       margin: 0;
       border-top: 1px solid rgba(127, 127, 127, .24);
     }
+    #moveAbilityModalBody > .ptu-reference-panel:first-child { border-top: 0; }
+    #moveAbilityModalBody > hr:first-child { display: none; }
     .ptu-reference-panel__title {
       margin: 0;
       font-size: 1rem;
@@ -672,7 +678,11 @@ function renderItemDetails(item) {
 
 function renderFeatureDetails(feature) {
   const prerequisiteFields = Object.entries(feature)
-    .filter(([key, value]) => /prerequisites$/i.test(key) && !isBlank(value));
+    .filter(([key, value]) => /prerequisites(?: \(alternative\))?$/i.test(key) && !isBlank(value))
+    .sort(([a], [b]) => {
+      const priority = key => /^prerequisites$/i.test(key) ? 0 : /^prerequisites \(alternative\)$/i.test(key) ? 1 : 2;
+      return priority(a) - priority(b);
+    });
   const summary = renderSummaryGrid([
     ["Frequency", feature.Frequency],
     ["Action", feature.Action],
@@ -682,12 +692,14 @@ function renderFeatureDetails(feature) {
     ["Class", feature.Class],
     ["Branch", normalizeKey(feature.Branch) === "default" ? "" : feature.Branch]
   ]);
-  const prerequisites = prerequisiteFields.length
-    ? renderPanel("Prerequisites", prerequisiteFields.map(([key, value]) => {
+  const alternativePrerequisites = prerequisiteFields.filter(([key]) => /^prerequisites \(alternative\)$/i.test(key));
+  const standardPrerequisites = prerequisiteFields.filter(([key]) => !/^prerequisites \(alternative\)$/i.test(key));
+  const prerequisites = (standardPrerequisites.length
+    ? renderPanel("Prerequisites", standardPrerequisites.map(([key, value]) => {
       const label = /^prerequisites$/i.test(key) ? "" : `<strong>${escapeHtml(key)}:</strong> `;
       return `<div>${label}${renderRichText(value, true)}</div>`;
     }).join(""))
-    : "";
+    : "") + alternativePrerequisites.map(([key, value]) => renderPanel(key, renderRichText(value, true))).join("");
   const effects = Object.entries(feature)
     .filter(([key, value]) => /^(?:effect|rank \d+ effect|special)$/i.test(key) && !isBlank(value))
     .map(([key, value]) => renderPanel(key, renderReferenceGenericValue(value)))
