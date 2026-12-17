@@ -27,9 +27,12 @@ minified copies. FanDex and derived Pokésheets exports are separate from the
 three datasets and are not compared.
 
 Records match by name, or species and form for Pokémon. Nested move lists match
-by move name when unique, showing the specific moves and fields changed. Features retain their
-class and branch context; items and statuses retain their categories. Changes
-to class and branch metadata are included as separate entries. Object key order
+by move name when unique, showing the specific moves and fields changed. Features are
+grouped into one entry per class, with feature and branch details inside each entry.
+Class and branch metadata changes are included in the same class entry. Feature
+counts and change-type filters apply to whole classes: a class present in both
+datasets is modified when any of its features, branches or metadata changes.
+Items and statuses retain their categories. Object key order
 and named record order do not create differences. Other lists retain their
 order. Missing values are distinguished from `null` and empty strings. The
 generator fails on missing sources, invalid JSON or ambiguous record identities.

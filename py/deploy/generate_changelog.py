@@ -86,16 +86,17 @@ def entries(data, kind):
 
     if kind == "features":
         for class_name, cls in data.items():
-            add((class_name, "Class details"), {k: v for k, v in cls.items() if k != "branches"})
+            branch_names = set()
             for branch in cls.get("branches", []):
-                prefix = (class_name, branch["Name"])
-                add((*prefix, "Branch details"), {k: v for k, v in branch.items() if k != "features"})
-                features = branch.get("features", [])
-                mapped = named_records(features)
-                if mapped is None:
-                    raise ValueError(f"Unnamed or duplicate feature in {prefix!r}")
-                for identity, feature in mapped.items():
-                    add((*prefix, identity_label(identity)), feature)
+                branch_name = branch["Name"]
+                if branch_name in branch_names:
+                    raise ValueError(f"Duplicate branch in {class_name!r}: {branch_name!r}")
+                branch_names.add(branch_name)
+                if named_records(branch.get("features", [])) is None:
+                    raise ValueError(f"Unnamed or duplicate feature in {(class_name, branch_name)!r}")
+            # One entry per class. Recursive comparison retains branch, feature,
+            # and metadata changes beneath that class, matched by name.
+            add((class_name,), cls)
     elif kind == "items":
         def walk(value, prefix):
             if isinstance(value, dict):

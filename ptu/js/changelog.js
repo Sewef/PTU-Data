@@ -64,16 +64,55 @@ function renderFields(container, change) {
   }
 }
 
+function renderChangeBody(container, change) {
+  if (change.sectionId !== "features" || change.fields.some(field => !field.path.length)) {
+    renderFields(container, change);
+    return;
+  }
+  const groups = new Map();
+  for (const field of change.fields) {
+    const path = field.path;
+    let prefix = [], title = "Class details", context = "";
+    if (path[0] === "branches" && path.length >= 2) {
+      prefix = path.slice(0, 2);
+      title = path[1];
+      context = "Branch details";
+      if (path[2] === "features" && path.length >= 4) {
+        prefix = path.slice(0, 4);
+        title = path[3];
+        context = path[1] === "Default" ? "Feature" : `Feature · ${path[1]}`;
+      }
+    }
+    const key = JSON.stringify(prefix);
+    if (!groups.has(key)) groups.set(key, { title, context, fields: [] });
+    groups.get(key).fields.push({ ...field, path: path.slice(prefix.length) });
+  }
+  for (const group of groups.values()) {
+    const section = node("section", "changelog-feature-group");
+    const heading = node("h3", "h6 mb-2");
+    const fullRecord = group.fields.find(field => !field.path.length);
+    const status = fullRecord && !fullRecord.before_present ? "added"
+      : fullRecord && !fullRecord.after_present ? "removed" : "modified";
+    heading.append(node("span", `badge me-2 ${badgeClasses[status]}`, labels[status]));
+    heading.append(node("span", "", group.title));
+    section.append(heading);
+    if (group.context) section.append(node("p", "small text-body-secondary mb-3", group.context));
+    renderFields(section, group);
+    container.append(section);
+  }
+}
+
 function entryCard(change) {
   const card = node("details", "changelog-entry");
   const summary = node("summary");
   summary.append(node("span", `badge ${badgeClasses[change.status]}`, labels[change.status]));
   summary.append(node("strong", "", change.name));
-  summary.append(node("span", "entry-section small text-body-secondary", `${change.sectionLabel} · ${change.fields.length} ${change.fields.length === 1 ? "field" : "fields"}`));
+  const sectionLabel = change.sectionId === "features" ? `${change.sectionLabel} · Class` : change.sectionLabel;
+  summary.append(node("span", "entry-section small text-body-secondary", `${sectionLabel} · ${change.fields.length} ${change.fields.length === 1 ? "field" : "fields"}`));
   const body = node("div", "changelog-entry-body");
   // Populate only expanded entries, keeping large Pokédex comparisons responsive.
   card.addEventListener("toggle", () => {
-    if (card.open && !body.childElementCount) renderFields(body, change);
+    if (card.open && !body.childElementCount) renderChangeBody(body, change);
   });
   card.append(summary, body);
   return card;

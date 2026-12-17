@@ -59,14 +59,61 @@ class DiffTests(unittest.TestCase):
         feature_data = {"Ace": {"category": "Core", "branches": [
             {"Name": "Default", "Source": "Core", "features": [{"Name": "Train", "Effect": "A"}]}]}}
         flat = entries(feature_data, "features")
-        self.assertEqual(flat[("Ace", "Class details")], {"category": "Core"})
-        self.assertEqual(flat[("Ace", "Default", "Branch details")]["Source"], "Core")
-        self.assertEqual(flat[("Ace", "Default", "Train")]["Effect"], "A")
+        self.assertEqual(flat, {("Ace",): feature_data["Ace"]})
         items = entries({"Medicine": {"Healing": [{"Name": "Potion", "Price": 200}], "Note": "Rules"}}, "items")
         self.assertEqual(items[("Medicine", "Healing", "Potion")]["Price"], 200)
         self.assertEqual(items[("Medicine", "Note")], "Rules")
         self.assertEqual(entries({"Persistent": {"Burned": "Effect"}}, "statuses"),
                          {("Persistent", "Burned"): "Effect"})
+
+    def test_feature_changes_are_grouped_by_class_without_losing_details(self):
+        core = {"Ace": {"category": "Core", "branches": [
+            {"Name": "Default", "Source": "Core", "features": [
+                {"Name": "Train", "Effect": "Old", "Cost": 1},
+                {"Name": "Removed", "Effect": "Gone"}]}]}}
+        target = {"Ace": {"category": "Homebrew", "branches": [
+            {"Name": "Default", "Source": "Homebrew", "features": [
+                {"Name": "New", "Effect": "Added"},
+                {"Name": "Train", "Effect": "New", "Cost": 2}]},
+            {"Name": "Advanced", "features": [{"Name": "Train", "Effect": "Different branch"}]}]}}
+        changes = compare_entries(entries(core, "features"), entries(target, "features"))
+        self.assertEqual(len(changes), 1)
+        self.assertEqual((changes[0]["name"], changes[0]["status"]), ("Ace", "modified"))
+        fields = {tuple(field["path"]): field for field in changes[0]["fields"]}
+        self.assertEqual(set(fields), {
+            ("category",), ("branches", "Default", "Source"), ("branches", "Advanced"),
+            ("branches", "Default", "features", "New"),
+            ("branches", "Default", "features", "Removed"),
+            ("branches", "Default", "features", "Train", "Effect"),
+            ("branches", "Default", "features", "Train", "Cost"),
+        })
+        self.assertFalse(fields[("branches", "Default", "features", "New")]["before_present"])
+        self.assertFalse(fields[("branches", "Default", "features", "Removed")]["after_present"])
+        self.assertEqual(fields[("branches", "Default", "features", "Train", "Effect")]["before"], "Old")
+
+    def test_whole_classes_are_added_removed_and_reordering_is_ignored(self):
+        first = {"Name": "First", "Effect": "A"}
+        second = {"Name": "Second", "Effect": "B"}
+        cls = {"branches": [{"Name": "Default", "features": [first, second]},
+                            {"Name": "Other", "features": [first]}]}
+        reordered = {"branches": [{"Name": "Other", "features": [first]},
+                                  {"Name": "Default", "features": [second, first]}]}
+        self.assertEqual(compare_entries(entries({"Ace": cls}, "features"),
+                                         entries({"Ace": reordered}, "features")), [])
+        changes = compare_entries(entries({"Removed": cls}, "features"),
+                                  entries({"Added": cls}, "features"))
+        self.assertEqual([(change["name"], change["status"]) for change in changes],
+                         [("Added", "added"), ("Removed", "removed")])
+        self.assertEqual(changes[0]["fields"][0]["after"], cls)
+        self.assertEqual(changes[1]["fields"][0]["before"], cls)
+
+    def test_ambiguous_feature_or_branch_names_fail(self):
+        feature = {"Name": "Repeated", "Effect": "A"}
+        with self.assertRaises(ValueError):
+            entries({"Ace": {"branches": [{"Name": "Default", "features": [feature, feature]}]}}, "features")
+        branch = {"Name": "Default", "features": [feature]}
+        with self.assertRaises(ValueError):
+            entries({"Ace": {"branches": [branch, branch]}}, "features")
 
     def test_missing_source_and_invalid_json_fail_generation(self):
         with tempfile.TemporaryDirectory() as folder:
@@ -104,6 +151,13 @@ class RepositoryIntegrationTests(unittest.TestCase):
                 for section_id in ("features", "edges", "statuses"):
                     self.assertEqual(sections[section_id]["changes"], [])
             else:
+                feature_changes = sections["features"]["changes"]
+                feature_sources = set()
+                for source in sections["features"]["sources"].values():
+                    for path in source:
+                        feature_sources.update(json.loads((SITE / path).read_text(encoding="utf-8")))
+                self.assertEqual(len({change["name"] for change in feature_changes}), len(feature_changes))
+                self.assertTrue(all(change["name"] in feature_sources for change in feature_changes))
                 self.assertEqual(sections["items"]["sources"][dataset], ["data/items/items_community.json"])
                 self.assertEqual(sections["ability-keywords"]["sources"][dataset], ["data/abilities/keywords_community.json"])
             self.assertEqual(len(sections["pokedex"]["sources"]["core"]), 4)
