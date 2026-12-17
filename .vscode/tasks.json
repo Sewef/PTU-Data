@@ -12,16 +12,12 @@
     {
       "label": "Copy PTU (robocopy)",
       "type": "shell",
-      "command": "robocopy ${config:project.folder} ${config:project.deploy} /MIR /R:0 /W:0 & if %ERRORLEVEL% LSS 8 (exit /b 0) else (exit /b %ERRORLEVEL%)",
-      "options": {
-        "shell": {
-          "executable": "cmd.exe",
-          "args": [
-            "/d",
-            "/c"
-          ]
-        }
-      },
+      "command": "python",
+      "args": [
+        "py/deploy/copy_minified.py",
+        "${config:project.folder}",
+        "${config:project.deploy}"
+      ],
       "problemMatcher": []
     },
         {

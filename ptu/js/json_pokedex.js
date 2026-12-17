@@ -3,9 +3,9 @@ import {
   debounce,
   buildPillSection,
   getSelectedPills
-} from "/ptu/js/helpers.js";
-import { configureReferenceModal } from "/ptu/js/ptu_reference_modal.js?v=20261109-6";
-import { matchesSearch, searchRank, normalizeSearch } from "/ptu/js/search_utils.js";
+} from "/ptu/js/helpers.min.js";
+import { configureReferenceModal } from "/ptu/js/ptu_reference_modal.min.js";
+import { matchesSearch, searchRank, normalizeSearch } from "/ptu/js/search_utils.min.js";
 
 // =========================
 // Config
@@ -63,7 +63,7 @@ const PRESETS = {
 };
 
 const FANDEX_FILES = {
-  "Variant": "pokedex_variant.json",
+  "Variant": "pokedex_variant.min.json",
   "Insurgence": "pokedex_insurgence.min.json",
   "Sage": "pokedex_sage.min.json",
   "Uranium": "pokedex_uranium.min.json",

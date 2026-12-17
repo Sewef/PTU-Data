@@ -3,8 +3,8 @@ import {
   renderSimpleTable as renderSimpleTableShared,
   renderHierarchicalTable as renderHierarchicalTableShared,
   renderShowHideBlock
-} from "/ptu/js/helpers.js";
-import { normalizeSearch, searchRank } from "/ptu/js/search_utils.js";
+} from "/ptu/js/helpers.min.js";
+import { normalizeSearch, searchRank } from "/ptu/js/search_utils.min.js";
 
 // ----------------------- GLOBAL VARIABLES -----------------------------------
 let classesData = {};

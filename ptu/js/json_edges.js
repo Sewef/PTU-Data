@@ -1,8 +1,8 @@
 // === Edges Viewer — Category-based navigation with dynamic options =====
 // Displays categories as clickable buttons. Column and container adjustable.
 
-import { applyInitialSearchParam } from "/ptu/js/helpers.js";
-import { matchesSearch, searchRank } from "/ptu/js/search_utils.js";
+import { applyInitialSearchParam } from "/ptu/js/helpers.min.js";
+import { matchesSearch, searchRank } from "/ptu/js/search_utils.min.js";
 
 let edgesData = {};
 let activeCategory = null;

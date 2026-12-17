@@ -1,5 +1,5 @@
-import { matchesSearch } from "/ptu/js/search_utils.js";
-import { initSearchControls } from "/ptu/js/search_controls.js";
+import { matchesSearch } from "/ptu/js/search_utils.min.js";
+import { initSearchControls } from "/ptu/js/search_controls.min.js";
 import { initLogo } from "/ptu/js/logo.min.js";
 
 export function includeHTML(callback) {
@@ -12,7 +12,7 @@ export function includeHTML(callback) {
       window.initThemeSwitcher();
     }
     initPTUReferenceLinks();
-    import("/ptu/js/site_search.js").then(module => module.initSiteSearch())
+    import("/ptu/js/site_search.min.js").then(module => module.initSiteSearch())
       .catch(error => console.warn("[helpers] Global search unavailable:", error));
   };
 
@@ -60,7 +60,7 @@ export function includeHTML(callback) {
 
 function initPTUReferenceLinks() {
   if (window.PTU_REFERENCE_LINKS_DISABLED === true) return;
-  import("/ptu/js/ptu_reference_modal.js?v=20261109-6")
+  import("/ptu/js/ptu_reference_modal.min.js")
     .then(module => module.initReferenceLinks?.())
     .catch(err => console.warn("[helpers] Reference links unavailable:", err));
 }

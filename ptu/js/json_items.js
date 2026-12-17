@@ -5,9 +5,9 @@
 // d'indiquer l'affichage des sous-catégories, ex.:
 // "_display": { "Tiers": { type: "table", rowPerField: true, idField: "Name" } }
 
-import { applyInitialSearchParam, escapeHTML, renderSimpleTable } from "/ptu/js/helpers.js";
-import { addItemImage } from "/ptu/js/item_images.js";
-import { initItemsView } from "/ptu/js/items_view.js";
+import { applyInitialSearchParam, escapeHTML, renderSimpleTable } from "/ptu/js/helpers.min.js";
+import { addItemImage } from "/ptu/js/item_images.min.js";
+import { initItemsView } from "/ptu/js/items_view.min.js";
 
 export function loadItems(path, container = document.getElementById("cards-container")) {
   fetch(path)

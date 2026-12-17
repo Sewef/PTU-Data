@@ -1,5 +1,5 @@
-import { matchesSearch, searchRank } from "/ptu/js/search_utils.js";
-import { searchReferences, openReferenceModal } from "/ptu/js/ptu_reference_modal.js?v=20261109-6";
+import { matchesSearch, searchRank } from "/ptu/js/search_utils.min.js";
+import { searchReferences, openReferenceModal } from "/ptu/js/ptu_reference_modal.min.js";
 
 let pokemonPromise;
 function loadPokemon() {

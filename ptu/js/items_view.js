@@ -1,6 +1,6 @@
-import { escapeHTML, renderSimpleTable } from "/ptu/js/helpers.js";
-import { addItemImage } from "/ptu/js/item_images.js";
-import { matchesSearch, searchRank } from "/ptu/js/search_utils.js";
+import { escapeHTML, renderSimpleTable } from "/ptu/js/helpers.min.js";
+import { addItemImage } from "/ptu/js/item_images.min.js";
+import { matchesSearch, searchRank } from "/ptu/js/search_utils.min.js";
 
 const normalize = value => String(value ?? "").normalize("NFD")
   .replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();

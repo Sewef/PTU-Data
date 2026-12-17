@@ -19,8 +19,8 @@ import {
   filterByRangeDistance,
   filterByRangeKeyword,
   filterByTargeting
-} from "/ptu/js/helpers.js";
-import { matchesSearch, searchRank } from "/ptu/js/search_utils.js";
+} from "/ptu/js/helpers.min.js";
+import { matchesSearch, searchRank } from "/ptu/js/search_utils.min.js";
 
 export const DAMAGE_BASE_TABLE = {
   1: { dmg: '1d6+1', min: 2, avg: 5, max: 7 },

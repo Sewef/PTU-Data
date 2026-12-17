@@ -1,8 +1,8 @@
-import { DAMAGE_BASE_TABLE } from "/ptu/js/json_moves.js";
-import { renderShowHideBlock } from "/ptu/js/helpers.js";
-import { addItemImage } from "/ptu/js/item_images.js";
-import { addReferenceIcon, statusIconUrl } from "/ptu/js/reference_icons.js";
-import { matchesSearch, searchRank } from "/ptu/js/search_utils.js";
+import { DAMAGE_BASE_TABLE } from "/ptu/js/json_moves.min.js";
+import { renderShowHideBlock } from "/ptu/js/helpers.min.js";
+import { addItemImage } from "/ptu/js/item_images.min.js";
+import { addReferenceIcon, statusIconUrl } from "/ptu/js/reference_icons.min.js";
+import { matchesSearch, searchRank } from "/ptu/js/search_utils.min.js";
 
 const DATA_BASE = "/ptu/data";
 const REFERENCE_TYPES = ["move", "ability", "capability", "status", "edge", "pokeedge", "item", "feature", "keyword", "abilitykeyword"];

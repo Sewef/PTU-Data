@@ -10,9 +10,9 @@ import {
     renderHierarchicalTable,
     renderShowHideBlock,
     renderSimpleTable
-} from "/ptu/js/helpers.js";
-import { addReferenceIcon } from "/ptu/js/reference_icons.js";
-import { matchesSearch, searchRank } from "/ptu/js/search_utils.js";
+} from "/ptu/js/helpers.min.js";
+import { addReferenceIcon } from "/ptu/js/reference_icons.min.js";
+import { matchesSearch, searchRank } from "/ptu/js/search_utils.min.js";
 
 /* =======================
    0.   Utils généraux

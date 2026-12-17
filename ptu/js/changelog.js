@@ -1,4 +1,4 @@
-import { includeHTML } from "/ptu/js/helpers.js";
+import { includeHTML } from "/ptu/js/helpers.min.js";
 
 const PAGE_SIZE = 40;
 const labels = { added: "Added", modified: "Modified", removed: "Removed" };

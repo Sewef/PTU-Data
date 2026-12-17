@@ -1,3 +1,11 @@
+## Deployment copy
+
+The VS Code `Deploy` task uses `copy_minified.py` to prepare a temporary site
+before mirroring it to `project.deploy` with robocopy. JS, CSS and JSON sources
+are omitted when a matching `.min` file exists. Other assets are preserved.
+References to minified files are maintained directly in the HTML and JS sources.
+Mirroring removes previously deployed sources as well.
+
 ## Dataset changelog
 
 The VS Code `Deploy` task runs `Generate Changelog` before minification and copying
