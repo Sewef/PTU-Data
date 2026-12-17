@@ -71,6 +71,20 @@
       "problemMatcher": []
     },
     {
+      "label": "Generate Changelog",
+      "type": "shell",
+      "command": "python",
+      "args": [
+        "py/deploy/generate_changelog.py",
+        "ptu"
+      ],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      },
+      "problemMatcher": []
+    },
+    {
       "label": "Git Deploy",
       "type": "shell",
       "options": {
@@ -94,6 +108,7 @@
       },
       "dependsOn": [
         "Pokesheets All",
+        "Generate Changelog",
         "Minify Data",
         "Minify JS",
         "Minify CSS",

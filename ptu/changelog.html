@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore every difference between PTU Core, Community and Homebrew datasets.">
+  <title>PTU Data - Changelog</title>
+  <script src="/ptu/js/theme-switcher.min.js"></script>
+  <link rel="stylesheet" href="/ptu/css/bootstrap.min.css">
+  <link rel="stylesheet" href="/ptu/css/style.min.css">
+  <link rel="stylesheet" href="/ptu/css/changelog.min.css">
+  <link rel="icon" type="image/svg+xml" href="/ptu/favicon.svg">
+  <script src="/ptu/js/jquery-3.7.1.min.js"></script>
+  <script src="/ptu/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+  <div w3-include-html="header.html"></div>
+  <main class="container py-4 pb-5">
+    <div class="changelog-hero rounded-4 p-4 p-md-5 mb-4">
+      <p class="text-uppercase small fw-semibold text-primary mb-2">PTU Data · Dataset comparison</p>
+      <h1 class="display-5 fw-bold">What's different?</h1>
+      <p class="lead mb-2">All the changes from Core, in one place.</p>
+      <p class="text-body-secondary mb-4">Compare Community or Homebrew with Core across every section. Open an entry to see exactly what changed.</p>
+      <div class="row align-items-end g-3">
+        <div class="col-sm-6 col-lg-4">
+          <label for="comparison" class="form-label fw-semibold">Compare with Core</label>
+          <select id="comparison" class="form-select form-select-lg" disabled>
+            <option value="community">Community</option>
+            <option value="homebrew">Homebrew</option>
+          </select>
+        </div>
+        <div class="col-sm-6 col-lg-8"><p class="small text-body-secondary mb-1">Generated automatically during deployment.<br>Changes are measured from Core to the selected dataset.</p></div>
+      </div>
+    </div>
+
+    <div id="load-status" class="alert alert-secondary" role="status">Loading dataset differences…</div>
+    <noscript><p class="alert alert-warning">Enable JavaScript to browse the changelog.</p></noscript>
+    <div id="changelog-content" hidden>
+      <div class="row g-3 mb-4" aria-label="Comparison totals">
+        <div class="col-4"><div class="changelog-stat added rounded-3 p-3"><strong id="count-added" class="fs-2 d-block">0</strong><span>Added</span></div></div>
+        <div class="col-4"><div class="changelog-stat modified rounded-3 p-3"><strong id="count-modified" class="fs-2 d-block">0</strong><span>Modified</span></div></div>
+        <div class="col-4"><div class="changelog-stat removed rounded-3 p-3"><strong id="count-removed" class="fs-2 d-block">0</strong><span>Removed</span></div></div>
+      </div>
+      <div class="row g-4">
+        <aside class="col-lg-3">
+          <nav id="section-filters" class="changelog-sections" aria-label="Filter by section"></nav>
+        </aside>
+        <section class="col-lg-9" aria-label="Differences">
+          <div class="row g-3 mb-3">
+            <div class="col-sm-8">
+              <label for="changelog-search" class="form-label">Search differences</label>
+              <input id="changelog-search" type="search" class="form-control" placeholder="Name, field or description…" aria-controls="changes">
+            </div>
+            <div class="col-sm-4">
+              <label for="change-type" class="form-label">Change type</label>
+              <select id="change-type" class="form-select">
+                <option value="all">All changes</option>
+                <option value="added">Added</option>
+                <option value="modified">Modified</option>
+                <option value="removed">Removed</option>
+              </select>
+            </div>
+          </div>
+          <div class="d-flex justify-content-between align-items-center gap-2 mb-3">
+            <p id="result-count" class="text-body-secondary small mb-0" role="status" aria-live="polite"></p>
+            <button id="reset-filters" type="button" class="btn btn-sm btn-outline-secondary">Reset filters</button>
+          </div>
+          <div id="changes"></div>
+          <nav class="d-flex align-items-center justify-content-between gap-3 mt-4" aria-label="Changelog pages" id="pagination" hidden>
+            <button id="previous-page" class="btn btn-outline-primary" type="button">← Previous</button>
+            <span id="page-label" class="small text-body-secondary"></span>
+            <button id="next-page" class="btn btn-outline-primary" type="button">Next →</button>
+          </nav>
+        </section>
+      </div>
+    </div>
+  </main>
+  <script type="module" src="/ptu/js/changelog.min.js"></script>
+</body>
+</html>
