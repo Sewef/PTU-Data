@@ -16,20 +16,17 @@
 <body>
   <div w3-include-html="header.html"></div>
   <main class="container py-4 pb-5">
-    <div class="changelog-hero rounded-4 p-4 p-md-5 mb-4">
-      <p class="text-uppercase small fw-semibold text-primary mb-2">PTU Data · Dataset comparison</p>
-      <h1 class="display-5 fw-bold">What's different?</h1>
-      <p class="lead mb-2">All the changes from Core, in one place.</p>
-      <p class="text-body-secondary mb-4">Compare Community or Homebrew with Core across every section. Open an entry to see exactly what changed.</p>
-      <div class="row align-items-end g-3">
-        <div class="col-sm-6 col-lg-4">
-          <label for="comparison" class="form-label fw-semibold">Compare with Core</label>
-          <select id="comparison" class="form-select form-select-lg" disabled>
-            <option value="community">Community</option>
-            <option value="homebrew">Homebrew</option>
-          </select>
-        </div>
-        <div class="col-sm-6 col-lg-8"><p class="small text-body-secondary mb-1">Generated automatically during deployment.<br>Changes are measured from Core to the selected dataset.</p></div>
+    <div class="changelog-hero rounded-3 p-3 mb-3 d-flex flex-wrap justify-content-between align-items-center gap-3">
+      <div>
+        <h1 class="h4 mb-1">Changelog</h1>
+        <p class="small text-body-secondary mb-0">Differences from Core. Open an entry for details.</p>
+      </div>
+      <div class="d-flex align-items-center gap-2">
+        <label for="comparison" class="small text-nowrap">Compare with Core</label>
+        <select id="comparison" class="form-select form-select-sm w-auto" disabled>
+          <option value="community">Community</option>
+          <option value="homebrew">Homebrew</option>
+        </select>
       </div>
     </div>
 
