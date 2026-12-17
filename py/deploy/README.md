@@ -32,6 +32,12 @@ grouped into one entry per class, with feature and branch details inside each en
 Class and branch metadata changes are included in the same class entry. Feature
 counts and change-type filters apply to whole classes: a class present in both
 datasets is modified when any of its features, branches or metadata changes.
+Within an open class, feature and branch details start collapsed and can be opened
+individually or together. Comparisons use compact tables with one set of column
+headings. Named records within full entries can also be expanded individually.
+Entries, fields, branches and named lists follow the selected dataset's source
+order; removed elements are appended in their original Core order. Pokédex files
+follow preset order (Core, Alola, Galar, Hisui, Paldea).
 Items and statuses retain their categories. Object key order
 and named record order do not create differences. Other lists retain their
 order. Missing values are distinguished from `null` and empty strings. The

@@ -35,14 +35,16 @@ def load_json(path):
 def source_paths(site, dataset, page, kind):
     """Follow the same shared files as the dataset's actual section page."""
     if kind == "pokedex":
-        paths = sorted((site / "data" / "pokedex" / dataset).glob("*.json"))
+        # Match preset order: Core, Alola, Galar, Hisui, then Paldea.
+        paths = sorted((site / "data" / "pokedex" / dataset).glob("*.json"),
+                       key=lambda path: (path.name != "pokedex_core.json", path.name))
         paths = [path for path in paths if not path.name.endswith(".min.json")]
     else:
         html = (site / f"ptu{dataset}" / f"{page}.html").read_text(encoding="utf-8")
         sources = re.findall(r'/ptu/(data/[^"\s]+?\.json)', html)
         stem = "keywords" if kind == "keywords" else page
-        paths = sorted({site / source.replace(".min.json", ".json")
-                        for source in sources if Path(source).name.startswith(stem + "_")})
+        paths = list(dict.fromkeys(site / source.replace(".min.json", ".json")
+                                   for source in sources if Path(source).name.startswith(stem + "_")))
     if not paths:
         raise ValueError(f"No sources found for {dataset}/{page} ({kind})")
     return paths
@@ -130,16 +132,21 @@ def entries(data, kind):
     return result
 
 
+def data_order(before, after):
+    """Follow the selected dataset, then append removed keys in Core order."""
+    return dict.fromkeys((*after, *before))
+
+
 def field_changes(before, after, path=()):
     """Diff objects and named lists by identity, not their storage order."""
     if before is not MISSING and after is not MISSING:
         if isinstance(before, dict) and isinstance(after, dict):
-            return [change for key in sorted(before.keys() | after.keys())
+            return [change for key in data_order(before, after)
                     for change in field_changes(before.get(key, MISSING), after.get(key, MISSING), (*path, key))]
         if isinstance(before, list) and isinstance(after, list):
             old, new = named_records(before), named_records(after)
             if old is not None and new is not None:
-                return [change for key in sorted(old.keys() | new.keys())
+                return [change for key in data_order(old, new)
                         for change in field_changes(old.get(key, MISSING), new.get(key, MISSING),
                                                     (*path, identity_label(key)))]
         if type(before) is type(after) and before == after:
@@ -155,7 +162,7 @@ def field_changes(before, after, path=()):
 
 def compare_entries(core, target):
     changes = []
-    for key in sorted(core.keys() | target.keys(), key=lambda key: tuple(s.casefold() for s in key)):
+    for key in data_order(core, target):
         before, after = core.get(key, MISSING), target.get(key, MISSING)
         fields = field_changes(before, after)
         if not fields:

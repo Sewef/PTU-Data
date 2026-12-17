@@ -24,9 +24,23 @@ function renderValue(value) {
   if (Array.isArray(value)) {
     if (!value.length) return node("span", "text-body-secondary", "Empty list");
     const list = node("ul", "changelog-value-list");
+    if (value.every(item => item === null || typeof item !== "object")) list.classList.add("changelog-inline-list");
     value.forEach(item => {
       const entry = node("li");
-      entry.append(renderValue(item));
+      const name = item && typeof item === "object" && !Array.isArray(item)
+        ? item.Name ?? item.Species ?? item.Move : null;
+      if (name !== null && name !== undefined) {
+        const detail = node("details", "changelog-record");
+        detail.append(node("summary", "", item.Form ? `${name} (${item.Form})` : name));
+        const content = node("div", "changelog-record-body");
+        detail.append(content);
+        detail.addEventListener("toggle", () => {
+          if (detail.open && !content.childElementCount) content.append(renderValue(item));
+        });
+        entry.append(detail);
+      } else {
+        entry.append(renderValue(item));
+      }
       list.append(entry);
     });
     return list;
@@ -47,21 +61,32 @@ function renderValue(value) {
 }
 
 function renderFields(container, change) {
+  const table = node("table", "changelog-diff-table");
+  const head = node("thead"), header = node("tr");
+  for (const title of ["Field", "Core", comparison.selectedOptions[0].textContent]) {
+    const cell = node("th", "", title);
+    cell.scope = "col";
+    header.append(cell);
+  }
+  head.append(header);
+  const body = node("tbody");
   for (const field of change.fields) {
-    const wrapper = node("div", "changelog-field");
-    wrapper.append(node("div", "changelog-field-name", field.path.join(" / ") || "Full entry"));
-    const values = node("div", "changelog-values");
+    const row = node("tr", "changelog-field");
+    const label = node("th", "changelog-field-name", field.path.join(" / ") || "Full entry");
+    label.scope = "row";
+    row.append(label);
     for (const [side, title] of [["before", "Core"], ["after", comparison.selectedOptions[0].textContent]]) {
-      const box = node("div", `changelog-value ${side}`);
-      box.append(node("div", "value-label", title));
+      const box = node("td", `changelog-value ${side}`);
+      box.dataset.label = title;
       box.append(field[`${side}_present`]
         ? renderValue(field[side])
-        : node("p", "text-body-secondary fst-italic mb-0", "Not present"));
-      values.append(box);
+        : node("span", "text-body-secondary fst-italic", "Not present"));
+      row.append(box);
     }
-    wrapper.append(values);
-    container.append(wrapper);
+    body.append(row);
   }
+  table.append(head, body);
+  container.append(table);
 }
 
 function renderChangeBody(container, change) {
@@ -87,19 +112,40 @@ function renderChangeBody(container, change) {
     if (!groups.has(key)) groups.set(key, { title, context, fields: [] });
     groups.get(key).fields.push({ ...field, path: path.slice(prefix.length) });
   }
+  const toolbar = node("div", "changelog-details-toolbar");
+  const expand = node("button", "btn btn-sm btn-outline-secondary", "Expand all details");
+  expand.type = "button";
+  toolbar.append(expand);
+  container.append(toolbar);
+  const details = [];
+  const updateExpandLabel = () => {
+    expand.textContent = details.every(detail => detail.open) ? "Collapse all details" : "Expand all details";
+  };
   for (const group of groups.values()) {
-    const section = node("section", "changelog-feature-group");
-    const heading = node("h3", "h6 mb-2");
+    const section = node("details", "changelog-feature-group");
+    const heading = node("summary");
     const fullRecord = group.fields.find(field => !field.path.length);
     const status = fullRecord && !fullRecord.before_present ? "added"
       : fullRecord && !fullRecord.after_present ? "removed" : "modified";
     heading.append(node("span", `badge me-2 ${badgeClasses[status]}`, labels[status]));
-    heading.append(node("span", "", group.title));
+    heading.append(node("strong", "", group.title));
+    if (group.context) heading.append(node("span", "changelog-group-context", group.context));
+    heading.append(node("span", "changelog-group-count", `${group.fields.length} ${group.fields.length === 1 ? "field" : "fields"}`));
     section.append(heading);
-    if (group.context) section.append(node("p", "small text-body-secondary mb-3", group.context));
-    renderFields(section, group);
+    const content = node("div", "changelog-group-body");
+    section.append(content);
+    section.addEventListener("toggle", () => {
+      if (section.open && !content.childElementCount) renderFields(content, group);
+      updateExpandLabel();
+    });
+    details.push(section);
     container.append(section);
   }
+  expand.addEventListener("click", () => {
+    const open = !details.every(detail => detail.open);
+    details.forEach(detail => { detail.open = open; });
+    updateExpandLabel();
+  });
 }
 
 function entryCard(change) {

@@ -17,12 +17,12 @@ class DiffTests(unittest.TestCase):
             {("Kept",): {"Stats": {"HP": 5}, "Nullable": None}, ("Removed",): "old"},
             {("Kept",): {"Stats": {"HP": 6}}, ("Added",): "new"},
         )
-        self.assertEqual([x["status"] for x in changes], ["added", "modified", "removed"])
-        fields = changes[1]["fields"]
-        self.assertEqual(fields[0], {"path": ["Nullable"], "before_present": True,
+        self.assertEqual([x["status"] for x in changes], ["modified", "added", "removed"])
+        fields = changes[0]["fields"]
+        self.assertEqual(fields[1], {"path": ["Nullable"], "before_present": True,
                                      "after_present": False, "before": None})
-        self.assertEqual(fields[1]["path"], ["Stats", "HP"])
-        self.assertEqual((fields[1]["before"], fields[1]["after"]), (5, 6))
+        self.assertEqual(fields[0]["path"], ["Stats", "HP"])
+        self.assertEqual((fields[0]["before"], fields[0]["after"]), (5, 6))
 
     def test_named_lists_match_by_identity_and_keep_form_variants(self):
         normal = {"Species": "Meowth", "Type": "Normal"}
@@ -47,6 +47,35 @@ class DiffTests(unittest.TestCase):
         self.assertEqual(len(fields), 1)
         self.assertEqual(fields[0]["path"], ["Growl", "Level"])
         self.assertEqual((fields[0]["before"], fields[0]["after"]), (3, 2))
+
+    def test_entries_and_fields_follow_selected_data_order_then_removed_core_order(self):
+        core = {("Removed Z",): 1, ("Alpha",): 1, ("Removed A",): 1, ("Zulu",): 1}
+        target = {("Zulu",): 2, ("Middle",): 2, ("Alpha",): 2}
+        self.assertEqual([change["name"] for change in compare_entries(core, target)],
+                         ["Zulu", "Middle", "Alpha", "Removed Z", "Removed A"])
+        before = {"Effect": "old", "AC": "old", "Gone Z": "old", "Gone A": "old"}
+        after = {"AC": "new", "Range": "new", "Effect": "new"}
+        self.assertEqual([field["path"] for field in field_changes(before, after)],
+                         [["AC"], ["Range"], ["Effect"], ["Gone Z"], ["Gone A"]])
+
+    def test_branches_features_and_moves_follow_selected_list_order(self):
+        before = {"branches": [{"Name": "First", "features": []},
+                               {"Name": "Zulu", "features": [{"Name": "Alpha", "Effect": "old"},
+                                                               {"Name": "Zulu", "Effect": "old"}]}]}
+        after = {"branches": [{"Name": "Zulu", "features": [{"Name": "Zulu", "Effect": "new"},
+                                                              {"Name": "New", "Effect": "added"},
+                                                              {"Name": "Alpha", "Effect": "new"}]},
+                              {"Name": "First", "features": [{"Name": "Added"}]}]}
+        self.assertEqual([field["path"] for field in field_changes(before, after)], [
+            ["branches", "Zulu", "features", "Zulu", "Effect"],
+            ["branches", "Zulu", "features", "New"],
+            ["branches", "Zulu", "features", "Alpha", "Effect"],
+            ["branches", "First", "features", "Added"],
+        ])
+        self.assertEqual([field["path"] for field in field_changes(
+            [{"Move": "Alpha", "Level": 1}, {"Move": "Zulu", "Level": 2}],
+            [{"Move": "Zulu", "Level": 3}, {"Move": "Alpha", "Level": 4}])],
+            [["Zulu", "Level"], ["Alpha", "Level"]])
 
     def test_scalar_arrays_empty_values_and_json_types_are_not_lost(self):
         for before, after in ((["A", "B"], ["B", "A"]), (None, ""), (False, 0), ({}, [])):
@@ -162,6 +191,9 @@ class RepositoryIntegrationTests(unittest.TestCase):
                 self.assertEqual(sections["ability-keywords"]["sources"][dataset], ["data/abilities/keywords_community.json"])
             self.assertEqual(len(sections["pokedex"]["sources"]["core"]), 4)
             self.assertEqual(len(sections["pokedex"]["sources"][dataset]), 5)
+            self.assertEqual([Path(path).name for path in sections["pokedex"]["sources"][dataset]],
+                             ["pokedex_core.json", "pokedex_7g.json", "pokedex_8g.json",
+                              "pokedex_8g_hisui.json", "pokedex_9g.json"])
             self.assertTrue(any(x["name"] == "Sprigatito" and x["status"] == "added"
                                 for x in sections["pokedex"]["changes"]))
 
