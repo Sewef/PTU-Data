@@ -519,27 +519,27 @@
             "techniques": [
               {
                 "Name": "Cone, Line, Burst, and Blast Moves",
-                "Scattershot – Agility Training": "Instead of the Move's normal range, it has a range of 4m, 3 Targets.",
-                "Shock and Awe – Inspired Training": "Foes targeted by the Move take a -2 penalty to Save Checks and a -1 Penalty to Evasion until the end of the user's next turn.",
-                "Vicious Storm – Brutal Training": "The Move gains the [[keyword:Smite]] keyword. Applicable to [[feature:Damaging Moves]] only."
+                "Scattershot – [[feature:Agility Training]]": "Instead of the Move's normal range, it has a range of 4m, 3 Targets.",
+                "Shock and Awe – [[feature:Inspired Training]]": "Foes targeted by the Move take a -2 penalty to Save Checks and a -1 Penalty to Evasion until the end of the user's next turn.",
+                "Vicious Storm – [[feature:Brutal Training]]": "The Move gains the [[keyword:Smite]] keyword. Applicable to [[feature:Damaging Moves]] only."
               },
               {
                 "Name": "Single Target Moves",
-                "Guarding Strike – Inspired Training": "If this Move hits, the user gains +5 Damage Reduction against the target of the attack until the end of their next turn.",
-                "Unbalancing Blow – Brutal Training": "Whether the Move hits or misses, the target becomes [[status:Vulnerable]] until the next time they are hit by a Damaging Attack or one full round has passed, whichever comes first.",
-                "Reliable Attack – Focused Training": "If the Move misses its target, its Frequency is not spent and the user may immediately make a Struggle Attack as a Free Action. Cannot be applied to Moves with the [[keyword:Smite]] keyword."
+                "Guarding Strike – [[feature:Inspired Training]]": "If this Move hits, the user gains +5 Damage Reduction against the target of the attack until the end of their next turn.",
+                "Unbalancing Blow – [[feature:Brutal Training]]": "Whether the Move hits or misses, the target becomes [[status:Vulnerable]] until the next time they are hit by a Damaging Attack or one full round has passed, whichever comes first.",
+                "Reliable Attack – [[feature:Focused Training]]": "If the Move misses its target, its Frequency is not spent and the user may immediately make a Struggle Attack as a Free Action. Cannot be applied to Moves with the [[keyword:Smite]] keyword."
               },
               {
                 "Name": "Damaging Moves",
-                "Alternative Energy – Focused Training": "Switch the Class of the Move from Physical to Special or vice versa.",
-                "Bloodied Speed – Agility Training": "This Move may be used as [[keyword:Priority]] (Advanced) if the user has less than half of their maximum Hit Points.",
-                "Double Down – Brutal Training": "The Move gains the [[keyword:Double Strike]] keyword. Effects and Effect-Ranges may be triggered only once (but either roll may trigger the effect). This may only be applied to Moves with a Damage Base of 4 or less, and may not be applied to Moves whose Damage Base change upon certain conditions (such as [[move:Fury Cutter]] or [[move:Ice Ball]]) or moves with Special-Case Damage (such as [[move:Night Shade]])."
+                "Alternative Energy – [[feature:Focused Training]]": "Switch the Class of the Move from Physical to Special or vice versa.",
+                "Bloodied Speed – [[feature:Agility Training]]": "This Move may be used as [[keyword:Priority]](Priority (Advanced)) if the user has less than half of their maximum Hit Points.",
+                "Double Down – [[feature:Brutal Training]]": "The Move gains the [[keyword:Double Strike]] keyword. Effects and Effect-Ranges may be triggered only once (but either roll may trigger the effect). This may only be applied to Moves with a Damage Base of 4 or less, and may not be applied to Moves whose Damage Base change upon certain conditions (such as [[move:Fury Cutter]] or [[move:Ice Ball]]) or moves with Special-Case Damage (such as [[move:Night Shade]])."
               },
               {
                 "Name": "Status Moves",
-                "Burst of Motivation – Inspired Training": "After this Move is Resolved, the user may increase any Stats with negative Combat Stages by up to +2 Combat Stages (but this cannot put Combat Stages above +0 CS total).",
-                "Supreme Concentration – Focused Training": "This Move may be used even if the user is Paralyzed, Flinched, Enraged, or has failed their [[status:Confusion]] Save Check.",
-                "Double Curse – Agility Training": "The user may target an additional foe with this Attack. This may be applied only to 1-Target Moves."
+                "Burst of Motivation – [[feature:Inspired Training]]": "After this Move is Resolved, the user may increase any Stats with negative Combat Stages by up to +2 Combat Stages (but this cannot put Combat Stages above +0 CS total).",
+                "Supreme Concentration – [[feature:Focused Training]]": "This Move may be used even if the user is [[status:Paralysis]](Paralyzed), [[status:Flinch]](Flinched), [[status:Rage]](Enraged), or has failed their [[status:Confusion]] Save Check.",
+                "Double Curse – [[feature:Agility Training]]": "The user may target an additional foe with this Attack. This may be applied only to 1-Target Moves."
               }
             ]
           }
@@ -564,7 +564,7 @@
             "Tags": "[Class][+Speed]",
             "Prerequisites": "Acrobatics, Athletics, Stealth, or Survival at Novice; Guile, or Perception at Novice",
             "Frequency": "Static",
-            "Effect": " You gain two [[feature:Capture Techniques]] of your choice, found on the next page. You must meet any prerequisites of the Technique."
+            "Effect": "You gain two [[feature:Capture Techniques]] of your choice, found on the next page. You must meet any prerequisites of the Technique."
           },
           {
             "Name": "Advanced Capture Techniques",
@@ -618,7 +618,7 @@
               {
                 "Name": "Snare",
                 "Frequency": "Static",
-                "Effect": "You subtract -10 from Capture Rolls made against Pokémon drawn into an encounter by [[item:Bait]], that are currently distracted by [[item:Bait]], or are in a [[item:Hand Net]], Lasso, Weighted Net, or [[status:Stuck]] because of a [[item:Glue Cannon]]."
+                "Effect": "You subtract -10 from Capture Rolls made against Pokémon drawn into an encounter by [[item:Bait]], that are currently distracted by [[item:Bait]], or are in a [[item:Hand Net]], Lasso, [[item:Weighted Nets]](Weighted Net), or [[status:Stuck]] because of a [[item:Glue Cannon]]."
               },
               {
                 "Name": "Tools of the Trade",

@@ -1,4 +1,7 @@
 {
+  "scripts": {
+    "changelog": "python py/deploy/generate_changelog.py ptu"
+  },
   "dependencies": {
     "@floating-ui/dom": "^1.7.1",
     "popper": "^1.0.1"

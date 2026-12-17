@@ -1,7 +1,15 @@
 ## Dataset changelog
 
 The VS Code `Deploy` task runs `Generate Changelog` before minification and copying
-the site. To regenerate it locally without deploying:
+the site. To regenerate it manually, run this command from the repository root:
+
+```powershell
+npm run changelog
+```
+
+In VS Code, use **Terminal > Run Task > Generate Changelog** for the same action.
+Both regenerate `ptu/data/changelog.min.json` independently of deployment.
+Python must be installed and available as `python`. You can also call it directly:
 
 ```powershell
 python py/deploy/generate_changelog.py ptu
