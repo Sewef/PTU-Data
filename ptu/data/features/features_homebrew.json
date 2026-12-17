@@ -114,7 +114,7 @@
                 "Tags": "[Orders][Stratagem]",
                 "Frequency": "Bind 2 AP – Standard Action",
                 "Target": "Your Pokémon",
-                "Effect": "While this Feature is Bound, increase the damage rolls of the target's damaging melee attacks by +8, and these attacks Trip targets on Accuracy Rolls of 18+. When the target of [[feature:Reckless Advance]] hits with a damaging melee attack, they become [[status:Vulnerable]] for one full round.",
+                "Effect": "While this Feature is Bound, increase the damage rolls of the target's damaging melee attacks by +8, and these attacks [[status:Tripped]](Trip) targets on Accuracy Rolls of 18+. When the target of [[feature:Reckless Advance]] hits with a damaging melee attack, they become [[status:Vulnerable]] for one full round.",
                 "Source": "Core"
               },
               {
@@ -330,7 +330,7 @@
             "Name": "Poké Ball Crafter",
             "Prerequisites": "[[edge:Basic Balls]], Poké Ball Repair, Expert Technology",
             "Frequency": "Static",
-            "Effect": "You may craft Dusk, [[item:Dive Ball]](Dive), Heal, Luxury, Net, Nest, Quick, Repeat, or Timer Balls for ₽700. Requires access to a [[item:Poké Ball Tool Box]].",
+            "Effect": "You may craft [[item:Dusk Ball]](Dusk), [[item:Dive Ball]](Dive), [[item:Heal Ball]](Heal), [[item:Luxury Ball]](Luxury), [[item:Net Ball]](Net), [[item:Nest Ball]](Nest), [[item:Quick Ball]](Quick), [[item:Repeat Ball]](Repeat), or [[item:Timer Ball]](Timer) Balls for ₽700. Requires access to a [[item:Poké Ball Tool Box]].",
             "Source": "Core",
             "Category": "Other"
           },
@@ -376,8 +376,8 @@
             "Rank 1 Prerequisites": "Novice Focus, Novice Athletics",
             "Rank 2 Prerequisites": "Adept Focus, Adept Athletics",
             "Frequency": "Static",
-            "Rank 1 Effect": " You may create Simple Weapons for ₽1000, Light Shields for ₽1,500, and [[item:Light Armor]] for ₽4,000.",
-            "Rank 2 Effect": " You may create Fine Weapons for ₽2,000, Helmets for ₽1,125, Heavy Shields for ₽2,250 and [[item:Heavy Armor]] for ₽5,000.",
+            "Rank 1 Effect": "You may create Simple Weapons for ₽1000, [[item:Light Shield]](Light Shields) for ₽1,500, and [[item:Light Armor]] for ₽4,000.",
+            "Rank 2 Effect": "You may create Fine Weapons for ₽2,000, [[item:Helmet]](Helmets) for ₽1,125, [[item:Heavy Shield]](Heavy Shields) for ₽2,250 and [[item:Heavy Armor]] for ₽5,000.",
             "Source": "Game of Throhs",
             "Category": "Uncategorized"
           },
@@ -8352,6 +8352,7 @@
           },
           {
             "Name": "Phantom Menace",
+            "Tags": "[+Attack][Weapon]",
             "Prerequisites": "[[feature:Shadow Arms]], Expert Intimidate or Occult Education",
             "Frequency": "Static",
             "Effect": "You gain the Moves [[move:Shadow Claw]] and [[move:Phantom Force]]. You may use these Moves as Weapon Attacks when wielding Melee Weapons."
@@ -8362,7 +8363,7 @@
             "Prerequisites": "[[feature:Shadow Arms]], Master Intimidate or Occult Education",
             "Frequency": "Scene x2 — Free Action",
             "Trigger": "You hit with an [[feature:Apparition]] Move or Ghost-Typed Weapon Attack",
-            "Effect": "After one full round, repeat the triggering attack against one target as a Free Action, regardless of range. If this attack hits, it deals damage as if it were resisted one step further. [[feature:Haunted Wounds]] may only aﬀect a target once per Scene."
+            "Effect": "After one full round, repeat the triggering attack against one target as a Free Action, regardless of range. If this attack hits, it deals damage as if it were resisted one step further. [[feature:Haunted Wounds]] may only affect a target once per Scene."
           }
         ]
       }
