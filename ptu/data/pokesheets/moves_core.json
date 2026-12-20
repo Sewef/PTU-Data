@@ -462,7 +462,7 @@
     "damageBase": 6,
     "damageClass": "Physical",
     "range": "Melee, 1 Target",
-    "effects": "When declaring Avalanche, the user does nothing and may not Shift. At the end of the round, the user Shifts and uses Avalanche on any legal target. If the target damaged the user this round, Avalanche has a Damage Base of 12 (4d10+15 / 40) instead.",
+    "effects": "When declaring Avalanche, the user does nothing and may not Shift. At the end of the round, the user Shifts and uses Avalanche on any legal target. If the target damaged the user this round, Avalanche has a Damage Base of 12 (3d12+10 / 30) instead.",
     "contestType": "Cool",
     "contestEffect": "Double Time",
     "critsOn": null
@@ -4115,7 +4115,7 @@
     "damageBase": 8,
     "damageClass": "Special",
     "range": "Melee, 3 Targets",
-    "effects": "Make and resolve of Hyperspace Hole's attacks separately. In between each attack, the user may Shift using their Teleporter capability, ending the Shift next to a legal target. Interrupts may not be triggered against Hyperspace Hole.",
+    "effects": "Make and resolve each of Hyperspace Hole's attacks separately. In between each attack, the user may Shift using their Teleporter capability, ending the Shift next to a legal target. Interrupts may not be triggered against Hyperspace Hole.",
     "contestType": "Smart",
     "contestEffect": "Gamble",
     "critsOn": null
@@ -6494,7 +6494,7 @@
     "damageBase": "",
     "damageClass": "Status",
     "range": "Melee, 1 Target",
-    "effects": "The target is cured of all Permanent and Volatile Statuses. For every status removed, the user recovers a Tick of Hit Points.",
+    "effects": "The target is cured of all Persistent and Volatile Statuses. For every status removed, the user recovers a Tick of Hit Points.",
     "contestType": "Smart",
     "contestEffect": "Reflective Appeal",
     "critsOn": null
@@ -7124,6 +7124,19 @@
     "critsOn": null
   },
   {
+    "name": "Sandsear Storm",
+    "type": "Ground",
+    "frequency": "Scene",
+    "accuracyCheck": 5,
+    "damageBase": 10,
+    "damageClass": "Special",
+    "range": "6, Ranged Blast 3, Smite",
+    "effects": "The target is Burned on a 15+",
+    "contestType": "Tough",
+    "contestEffect": "Unsettling",
+    "critsOn": null
+  },
+  {
     "name": "Sandstorm",
     "type": "Rock",
     "frequency": "Daily x2",
@@ -7134,19 +7147,6 @@
     "effects": "The weather changes to a Sandstorm for 5 rounds. While it is Sandstorming, all non-Ground, Rock, or Steel Type Pokémon lose a Tick of Hit Points at the beginning of their turn.",
     "contestType": "Tough",
     "contestEffect": "Sabotage",
-    "critsOn": null
-  },
-  {
-    "name": "Sandstorm Sear",
-    "type": "Ground",
-    "frequency": "Scene",
-    "accuracyCheck": 5,
-    "damageBase": 10,
-    "damageClass": "Special",
-    "range": "6, Ranged Blast 3, Smite",
-    "effects": "The target is Burned on a 15+",
-    "contestType": "Tough",
-    "contestEffect": "Unsettling",
     "critsOn": null
   },
   {
@@ -8301,7 +8301,7 @@
     "damageBase": 8,
     "damageClass": "Physical",
     "range": "Melee, 1 Target",
-    "effects": "If the user's last attack failed or missed, Stomping Tantrum is DB 15 (4d10+10 / 45) instead.",
+    "effects": "If the user's last attack failed or missed, Stomping Tantrum is DB 15 (4d10+20 / 45) instead.",
     "contestType": "Tough",
     "contestEffect": "Unsettling",
     "critsOn": null

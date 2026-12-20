@@ -12749,7 +12749,7 @@
           "name": "Healer",
           "effect": "The target is cured of all Status conditions.",
           "trigger": null,
-          "target": null,
+          "target": "An Adjacent Pokémon or Trainer",
           "frequency": "Scene – Free Action"
         }
       ]
@@ -13049,7 +13049,7 @@
           "name": "Anticipation",
           "effect": "The target reveals if they have any Moves that are Super-Effective against the Pokémon with Anticipation. You may not target a Pokémon or Trainer more than once per encounter with Anticipation. Anticipation only reveals whether the opponent does or does not have those moves, not the specific moves themselves.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "At-Will – Swift Action"
         }
       ],
@@ -14887,7 +14887,7 @@
           "name": "Download",
           "effect": "The target must reveal whether its Defense or Special Defense Stats are lower. If the Defense Stat is lower, the user gains a +1 Attack CS. If the Special Defense Stat is lower, the user instead gains +1 Special Attack CS. If both are tied, the user gains +1 CS to any Stat of their choice.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Swift Action"
         }
       ]
@@ -15189,7 +15189,7 @@
           "name": "Download",
           "effect": "The target must reveal whether its Defense or Special Defense Stats are lower. If the Defense Stat is lower, the user gains a +1 Attack CS. If the Special Defense Stat is lower, the user instead gains +1 Special Attack CS. If both are tied, the user gains +1 CS to any Stat of their choice.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Swift Action"
         }
       ]
@@ -15952,7 +15952,7 @@
           "effect": "The user falls Asleep, and regains a Tick of Hit Points. The user may act normally while Asleep and ignores all other penalties from being Asleep. While Asleep, the user does not make Save Checks to wake up, and wakes up from being hit only if they want to.",
           "trigger": null,
           "target": null,
-          "frequency": "At-Will – Move Action"
+          "frequency": "At-Will – Standard Action"
         }
       ],
       "advancedAbilities": [
@@ -22419,7 +22419,7 @@
           "name": "Magnet Pull",
           "effect": "Pick Two Effects; \n- The target is pushed or pulled X meters directly away or towards the user. X is up to 6 meters minus the target's Weight Class. \n- Until the end of the user's next turn, the target may not move more then 6 meters away from the user. \n- Until the end of the user's next turn, the target may not move closer than 3 meters ot the user.",
           "trigger": null,
-          "target": null,
+          "target": "A Steel-Type Pokémon within 6 meters",
           "frequency": "Scene x3 – Swift Action"
         },
         {
@@ -22719,7 +22719,7 @@
           "name": "Magnet Pull",
           "effect": "Pick Two Effects; \n- The target is pushed or pulled X meters directly away or towards the user. X is up to 6 meters minus the target's Weight Class. \n- Until the end of the user's next turn, the target may not move more then 6 meters away from the user. \n- Until the end of the user's next turn, the target may not move closer than 3 meters ot the user.",
           "trigger": null,
-          "target": null,
+          "target": "A Steel-Type Pokémon within 6 meters",
           "frequency": "Scene x3 – Swift Action"
         },
         {
@@ -22734,7 +22734,7 @@
         {
           "name": "Full Guard",
           "effect": "You resist the triggering Damage one step further. Whenever you take Super-Effective Damage and you have no Temporary Hit Points, you gain a tick of Temporary Hit Points. Defensive.",
-          "trigger": "You take Damage while having Temporary Hit",
+          "trigger": "You take Damage while having Temporary Hit Points",
           "target": null,
           "frequency": "Scene – Swift Action"
         }
@@ -23034,7 +23034,7 @@
           "name": "Magnet Pull",
           "effect": "Pick Two Effects; \n- The target is pushed or pulled X meters directly away or towards the user. X is up to 6 meters minus the target's Weight Class. \n- Until the end of the user's next turn, the target may not move more then 6 meters away from the user. \n- Until the end of the user's next turn, the target may not move closer than 3 meters ot the user.",
           "trigger": null,
-          "target": null,
+          "target": "A Steel-Type Pokémon within 6 meters",
           "frequency": "Scene x3 – Swift Action"
         },
         {
@@ -23049,7 +23049,7 @@
         {
           "name": "Full Guard",
           "effect": "You resist the triggering Damage one step further. Whenever you take Super-Effective Damage and you have no Temporary Hit Points, you gain a tick of Temporary Hit Points. Defensive.",
-          "trigger": "You take Damage while having Temporary Hit",
+          "trigger": "You take Damage while having Temporary Hit Points",
           "target": null,
           "frequency": "Scene – Swift Action"
         }
@@ -25509,7 +25509,7 @@
           "name": "Healer",
           "effect": "The target is cured of all Status conditions.",
           "trigger": null,
-          "target": null,
+          "target": "An Adjacent Pokémon or Trainer",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -28131,7 +28131,7 @@
       "basicAbilities": [
         {
           "name": "Power Construct",
-          "effect": "The user changes to Complete Forme until the end of the Scene, and gains Temporary Hit Points equal to half of the maximum hit points that Complete Forme would have. The user cannot gain Temporary Hit Points from other sources while in Complete Forme. Special: The user still uses the HP total and HP Maximum of the Forme that it was in (10% or 50% Forme) before entering Complete Forme. Both Formes must still follow BSR.",
+          "effect": "The user changes to Complete Forme until the end of the Scene, and gains Temporary Hit Points equal to half of the maximum hit points that Complete Forme would have. The user cannot gain Temporary Hit Points from other sources while in Complete Forme.",
           "trigger": null,
           "target": null,
           "frequency": "Daily – Swift Action"
@@ -31782,7 +31782,7 @@
           "name": "Download",
           "effect": "The target must reveal whether its Defense or Special Defense Stats are lower. If the Defense Stat is lower, the user gains a +1 Attack CS. If the Special Defense Stat is lower, the user instead gains +1 Special Attack CS. If both are tied, the user gains +1 CS to any Stat of their choice.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Swift Action"
         }
       ],
@@ -35899,7 +35899,7 @@
           "name": "Forewarn",
           "effect": "The Move with the highest Damage Dice Roll known by the targeted foe is revealed. If there is a tie, all tied Moves are revealed. The Moves revealed gain a -2 Penalty during Accuracy Checks when used by the target for the rest of the encounter.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -36099,7 +36099,7 @@
           "name": "Forewarn",
           "effect": "The Move with the highest Damage Dice Roll known by the targeted foe is revealed. If there is a tie, all tied Moves are revealed. The Moves revealed gain a -2 Penalty during Accuracy Checks when used by the target for the rest of the encounter.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -36345,7 +36345,7 @@
           "name": "Forewarn",
           "effect": "The Move with the highest Damage Dice Roll known by the targeted foe is revealed. If there is a tie, all tied Moves are revealed. The Moves revealed gain a -2 Penalty during Accuracy Checks when used by the target for the rest of the encounter.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -43269,7 +43269,7 @@
           "name": "Anticipation",
           "effect": "The target reveals if they have any Moves that are Super-Effective against the Pokémon with Anticipation. You may not target a Pokémon or Trainer more than once per encounter with Anticipation. Anticipation only reveals whether the opponent does or does not have those moves, not the specific moves themselves.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "At-Will – Swift Action"
         },
         {
@@ -43285,7 +43285,7 @@
           "name": "Healer",
           "effect": "The target is cured of all Status conditions.",
           "trigger": null,
-          "target": null,
+          "target": "An Adjacent Pokémon or Trainer",
           "frequency": "Scene – Free Action"
         },
         {
@@ -43504,7 +43504,7 @@
           "name": "Anticipation",
           "effect": "The target reveals if they have any Moves that are Super-Effective against the Pokémon with Anticipation. You may not target a Pokémon or Trainer more than once per encounter with Anticipation. Anticipation only reveals whether the opponent does or does not have those moves, not the specific moves themselves.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "At-Will – Swift Action"
         },
         {
@@ -43520,7 +43520,7 @@
           "name": "Healer",
           "effect": "The target is cured of all Status conditions.",
           "trigger": null,
-          "target": null,
+          "target": "An Adjacent Pokémon or Trainer",
           "frequency": "Scene – Free Action"
         },
         {
@@ -43763,7 +43763,7 @@
           "name": "Anticipation",
           "effect": "The target reveals if they have any Moves that are Super-Effective against the Pokémon with Anticipation. You may not target a Pokémon or Trainer more than once per encounter with Anticipation. Anticipation only reveals whether the opponent does or does not have those moves, not the specific moves themselves.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "At-Will – Swift Action"
         },
         {
@@ -43779,7 +43779,7 @@
           "name": "Healer",
           "effect": "The target is cured of all Status conditions.",
           "trigger": null,
-          "target": null,
+          "target": "An Adjacent Pokémon or Trainer",
           "frequency": "Scene – Free Action"
         },
         {
@@ -50729,14 +50729,14 @@
           "name": "Anticipation",
           "effect": "The target reveals if they have any Moves that are Super-Effective against the Pokémon with Anticipation. You may not target a Pokémon or Trainer more than once per encounter with Anticipation. Anticipation only reveals whether the opponent does or does not have those moves, not the specific moves themselves.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "At-Will – Swift Action"
         },
         {
           "name": "Healer",
           "effect": "The target is cured of all Status conditions.",
           "trigger": null,
-          "target": null,
+          "target": "An Adjacent Pokémon or Trainer",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -50969,14 +50969,14 @@
           "name": "Anticipation",
           "effect": "The target reveals if they have any Moves that are Super-Effective against the Pokémon with Anticipation. You may not target a Pokémon or Trainer more than once per encounter with Anticipation. Anticipation only reveals whether the opponent does or does not have those moves, not the specific moves themselves.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "At-Will – Swift Action"
         },
         {
           "name": "Healer",
           "effect": "The target is cured of all Status conditions.",
           "trigger": null,
-          "target": null,
+          "target": "An Adjacent Pokémon or Trainer",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -55105,7 +55105,7 @@
           "name": "Arena Trap",
           "effect": "Once Arena Trap is activated, all foes within 5 meters of the user are considered Slowed and Trapped. This does not affect targets of the Flying Type, or with a Levitate, Sky, or Burrow Speed of 4 or higher. The user may end the effect as a Free Action, and the effect ends if the user is Fainted or returned to a Poké Ball.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Free Action"
         }
       ]
@@ -56011,7 +56011,7 @@
           "name": "Healer",
           "effect": "The target is cured of all Status conditions.",
           "trigger": null,
-          "target": null,
+          "target": "An Adjacent Pokémon or Trainer",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -57460,7 +57460,7 @@
           "name": "Magnet Pull",
           "effect": "Pick Two Effects; \n- The target is pushed or pulled X meters directly away or towards the user. X is up to 6 meters minus the target's Weight Class. \n- Until the end of the user's next turn, the target may not move more then 6 meters away from the user. \n- Until the end of the user's next turn, the target may not move closer than 3 meters ot the user.",
           "trigger": null,
-          "target": null,
+          "target": "A Steel-Type Pokémon within 6 meters",
           "frequency": "Scene x3 – Swift Action"
         }
       ],
@@ -61986,7 +61986,7 @@
           "name": "Healer",
           "effect": "The target is cured of all Status conditions.",
           "trigger": null,
-          "target": null,
+          "target": "An Adjacent Pokémon or Trainer",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -66738,7 +66738,7 @@
           "name": "Probability Control",
           "effect": "The user may reroll any roll, or have any ally reroll any roll that has been made. This leaves discoverable Psychic residue.",
           "trigger": null,
-          "target": null,
+          "target": "Any roll made by yourself or an ally.",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -67308,7 +67308,7 @@
           "name": "Arena Trap",
           "effect": "Once Arena Trap is activated, all foes within 5 meters of the user are considered Slowed and Trapped. This does not affect targets of the Flying Type, or with a Levitate, Sky, or Burrow Speed of 4 or higher. The user may end the effect as a Free Action, and the effect ends if the user is Fainted or returned to a Poké Ball.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Free Action"
         }
       ]
@@ -67999,7 +67999,7 @@
           "name": "Probability Control",
           "effect": "The user may reroll any roll, or have any ally reroll any roll that has been made. This leaves discoverable Psychic residue.",
           "trigger": null,
-          "target": null,
+          "target": "Any roll made by yourself or an ally.",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -68498,7 +68498,7 @@
           "name": "Healer",
           "effect": "The target is cured of all Status conditions.",
           "trigger": null,
-          "target": null,
+          "target": "An Adjacent Pokémon or Trainer",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -75645,7 +75645,7 @@
           "name": "Healer",
           "effect": "The target is cured of all Status conditions.",
           "trigger": null,
-          "target": null,
+          "target": "An Adjacent Pokémon or Trainer",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -77571,7 +77571,7 @@
         {
           "name": "Full Guard",
           "effect": "You resist the triggering Damage one step further. Whenever you take Super-Effective Damage and you have no Temporary Hit Points, you gain a tick of Temporary Hit Points. Defensive.",
-          "trigger": "You take Damage while having Temporary Hit",
+          "trigger": "You take Damage while having Temporary Hit Points",
           "target": null,
           "frequency": "Scene – Swift Action"
         },
@@ -82801,7 +82801,7 @@
           "name": "Anticipation",
           "effect": "The target reveals if they have any Moves that are Super-Effective against the Pokémon with Anticipation. You may not target a Pokémon or Trainer more than once per encounter with Anticipation. Anticipation only reveals whether the opponent does or does not have those moves, not the specific moves themselves.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "At-Will – Swift Action"
         },
         {
@@ -86689,7 +86689,7 @@
           "name": "Arena Trap",
           "effect": "Once Arena Trap is activated, all foes within 5 meters of the user are considered Slowed and Trapped. This does not affect targets of the Flying Type, or with a Levitate, Sky, or Burrow Speed of 4 or higher. The user may end the effect as a Free Action, and the effect ends if the user is Fainted or returned to a Poké Ball.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -91445,7 +91445,7 @@
           "name": "Probability Control",
           "effect": "The user may reroll any roll, or have any ally reroll any roll that has been made. This leaves discoverable Psychic residue.",
           "trigger": null,
-          "target": null,
+          "target": "Any roll made by yourself or an ally.",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -93666,7 +93666,7 @@
           "name": "Magnet Pull",
           "effect": "Pick Two Effects; \n- The target is pushed or pulled X meters directly away or towards the user. X is up to 6 meters minus the target's Weight Class. \n- Until the end of the user's next turn, the target may not move more then 6 meters away from the user. \n- Until the end of the user's next turn, the target may not move closer than 3 meters ot the user.",
           "trigger": null,
-          "target": null,
+          "target": "A Steel-Type Pokémon within 6 meters",
           "frequency": "Scene x3 – Swift Action"
         },
         {
@@ -98341,7 +98341,7 @@
           "name": "Download",
           "effect": "The target must reveal whether its Defense or Special Defense Stats are lower. If the Defense Stat is lower, the user gains a +1 Attack CS. If the Special Defense Stat is lower, the user instead gains +1 Special Attack CS. If both are tied, the user gains +1 CS to any Stat of their choice.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Swift Action"
         },
         {
@@ -98357,7 +98357,7 @@
           "name": "Trace",
           "effect": "The Pokémon gains an Ability known by the Target for the remainder of the encounter, or until it is Fainted.",
           "trigger": null,
-          "target": null,
+          "target": "A Trainer or Pokémon within 10 meters",
           "frequency": "Scene – Free Action"
         }
       ]
@@ -98628,7 +98628,7 @@
           "name": "Regal Challenge",
           "effect": "Ask the target if they will show deference or defiance. If they choose Deference, the target loses their next Shift action and loses 3 CS in the Stat of the user's choice. If they choose Defiance, the user gains a +10 Bonus to all Damage Rolls for the rest of the Scene.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainer within 5 Meters",
           "frequency": "Scene – Swift Action"
         },
         {
@@ -118778,7 +118778,7 @@
           "name": "Arena Trap",
           "effect": "Once Arena Trap is activated, all foes within 5 meters of the user are considered Slowed and Trapped. This does not affect targets of the Flying Type, or with a Levitate, Sky, or Burrow Speed of 4 or higher. The user may end the effect as a Free Action, and the effect ends if the user is Fainted or returned to a Poké Ball.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -119087,7 +119087,7 @@
           "name": "Arena Trap",
           "effect": "Once Arena Trap is activated, all foes within 5 meters of the user are considered Slowed and Trapped. This does not affect targets of the Flying Type, or with a Levitate, Sky, or Burrow Speed of 4 or higher. The user may end the effect as a Free Action, and the effect ends if the user is Fainted or returned to a Poké Ball.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -126914,7 +126914,7 @@
         {
           "name": "Full Guard",
           "effect": "You resist the triggering Damage one step further. Whenever you take Super-Effective Damage and you have no Temporary Hit Points, you gain a tick of Temporary Hit Points. Defensive.",
-          "trigger": "You take Damage while having Temporary Hit",
+          "trigger": "You take Damage while having Temporary Hit Points",
           "target": null,
           "frequency": "Scene – Swift Action"
         }
@@ -127247,7 +127247,7 @@
         {
           "name": "Full Guard",
           "effect": "You resist the triggering Damage one step further. Whenever you take Super-Effective Damage and you have no Temporary Hit Points, you gain a tick of Temporary Hit Points. Defensive.",
-          "trigger": "You take Damage while having Temporary Hit",
+          "trigger": "You take Damage while having Temporary Hit Points",
           "target": null,
           "frequency": "Scene – Swift Action"
         }
@@ -128809,7 +128809,7 @@
           "name": "Magnet Pull",
           "effect": "Pick Two Effects; \n- The target is pushed or pulled X meters directly away or towards the user. X is up to 6 meters minus the target's Weight Class. \n- Until the end of the user's next turn, the target may not move more then 6 meters away from the user. \n- Until the end of the user's next turn, the target may not move closer than 3 meters ot the user.",
           "trigger": null,
-          "target": null,
+          "target": "A Steel-Type Pokémon within 6 meters",
           "frequency": "Scene x3 – Swift Action"
         },
         {
@@ -129120,7 +129120,7 @@
           "name": "Magnet Pull",
           "effect": "Pick Two Effects; \n- The target is pushed or pulled X meters directly away or towards the user. X is up to 6 meters minus the target's Weight Class. \n- Until the end of the user's next turn, the target may not move more then 6 meters away from the user. \n- Until the end of the user's next turn, the target may not move closer than 3 meters ot the user.",
           "trigger": null,
-          "target": null,
+          "target": "A Steel-Type Pokémon within 6 meters",
           "frequency": "Scene x3 – Swift Action"
         },
         {
@@ -133702,7 +133702,7 @@
           "name": "Forewarn",
           "effect": "The Move with the highest Damage Dice Roll known by the targeted foe is revealed. If there is a tie, all tied Moves are revealed. The Moves revealed gain a -2 Penalty during Accuracy Checks when used by the target for the rest of the encounter.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Free Action"
         }
       ]
@@ -134042,7 +134042,7 @@
           "name": "Forewarn",
           "effect": "The Move with the highest Damage Dice Roll known by the targeted foe is revealed. If there is a tie, all tied Moves are revealed. The Moves revealed gain a -2 Penalty during Accuracy Checks when used by the target for the rest of the encounter.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Free Action"
         }
       ]
@@ -139246,7 +139246,7 @@
           "name": "Healer",
           "effect": "The target is cured of all Status conditions.",
           "trigger": null,
-          "target": null,
+          "target": "An Adjacent Pokémon or Trainer",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -142681,7 +142681,7 @@
           "name": "Forewarn",
           "effect": "The Move with the highest Damage Dice Roll known by the targeted foe is revealed. If there is a tie, all tied Moves are revealed. The Moves revealed gain a -2 Penalty during Accuracy Checks when used by the target for the rest of the encounter.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -144940,7 +144940,7 @@
           "name": "Trace",
           "effect": "The Pokémon gains an Ability known by the Target for the remainder of the encounter, or until it is Fainted.",
           "trigger": null,
-          "target": null,
+          "target": "A Trainer or Pokémon within 10 meters",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -145250,7 +145250,7 @@
           "name": "Anticipation",
           "effect": "The target reveals if they have any Moves that are Super-Effective against the Pokémon with Anticipation. You may not target a Pokémon or Trainer more than once per encounter with Anticipation. Anticipation only reveals whether the opponent does or does not have those moves, not the specific moves themselves.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "At-Will – Swift Action"
         }
       ],
@@ -146555,14 +146555,14 @@
           "name": "Download",
           "effect": "The target must reveal whether its Defense or Special Defense Stats are lower. If the Defense Stat is lower, the user gains a +1 Attack CS. If the Special Defense Stat is lower, the user instead gains +1 Special Attack CS. If both are tied, the user gains +1 CS to any Stat of their choice.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Swift Action"
         },
         {
           "name": "Trace",
           "effect": "The Pokémon gains an Ability known by the Target for the remainder of the encounter, or until it is Fainted.",
           "trigger": null,
-          "target": null,
+          "target": "A Trainer or Pokémon within 10 meters",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -151448,7 +151448,7 @@
           "name": "Trace",
           "effect": "The Pokémon gains an Ability known by the Target for the remainder of the encounter, or until it is Fainted.",
           "trigger": null,
-          "target": null,
+          "target": "A Trainer or Pokémon within 10 meters",
           "frequency": "Scene – Free Action"
         },
         {
@@ -151729,7 +151729,7 @@
           "name": "Healer",
           "effect": "The target is cured of all Status conditions.",
           "trigger": null,
-          "target": null,
+          "target": "An Adjacent Pokémon or Trainer",
           "frequency": "Scene – Free Action"
         },
         {
@@ -152015,7 +152015,7 @@
           "name": "Healer",
           "effect": "The target is cured of all Status conditions.",
           "trigger": null,
-          "target": null,
+          "target": "An Adjacent Pokémon or Trainer",
           "frequency": "Scene – Free Action"
         },
         {
@@ -152329,7 +152329,7 @@
           "name": "Healer",
           "effect": "The target is cured of all Status conditions.",
           "trigger": null,
-          "target": null,
+          "target": "An Adjacent Pokémon or Trainer",
           "frequency": "Scene – Free Action"
         },
         {
@@ -159454,7 +159454,7 @@
           "name": "Probability Control",
           "effect": "The user may reroll any roll, or have any ally reroll any roll that has been made. This leaves discoverable Psychic residue.",
           "trigger": null,
-          "target": null,
+          "target": "Any roll made by yourself or an ally.",
           "frequency": "Scene – Free Action"
         },
         {
@@ -159766,7 +159766,7 @@
           "name": "Probability Control",
           "effect": "The user may reroll any roll, or have any ally reroll any roll that has been made. This leaves discoverable Psychic residue.",
           "trigger": null,
-          "target": null,
+          "target": "Any roll made by yourself or an ally.",
           "frequency": "Scene – Free Action"
         },
         {
@@ -160960,7 +160960,7 @@
           "name": "Healer",
           "effect": "The target is cured of all Status conditions.",
           "trigger": null,
-          "target": null,
+          "target": "An Adjacent Pokémon or Trainer",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -165255,7 +165255,7 @@
           "name": "Trace",
           "effect": "The Pokémon gains an Ability known by the Target for the remainder of the encounter, or until it is Fainted.",
           "trigger": null,
-          "target": null,
+          "target": "A Trainer or Pokémon within 10 meters",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -166801,7 +166801,7 @@
           "name": "Forewarn",
           "effect": "The Move with the highest Damage Dice Roll known by the targeted foe is revealed. If there is a tie, all tied Moves are revealed. The Moves revealed gain a -2 Penalty during Accuracy Checks when used by the target for the rest of the encounter.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Free Action"
         },
         {
@@ -167345,7 +167345,7 @@
           "name": "Probability Control",
           "effect": "The user may reroll any roll, or have any ally reroll any roll that has been made. This leaves discoverable Psychic residue.",
           "trigger": null,
-          "target": null,
+          "target": "Any roll made by yourself or an ally.",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -176946,14 +176946,14 @@
           "name": "Download",
           "effect": "The target must reveal whether its Defense or Special Defense Stats are lower. If the Defense Stat is lower, the user gains a +1 Attack CS. If the Special Defense Stat is lower, the user instead gains +1 Special Attack CS. If both are tied, the user gains +1 CS to any Stat of their choice.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Swift Action"
         },
         {
           "name": "Trace",
           "effect": "The Pokémon gains an Ability known by the Target for the remainder of the encounter, or until it is Fainted.",
           "trigger": null,
-          "target": null,
+          "target": "A Trainer or Pokémon within 10 meters",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -177289,7 +177289,7 @@
           "name": "Probability Control",
           "effect": "The user may reroll any roll, or have any ally reroll any roll that has been made. This leaves discoverable Psychic residue.",
           "trigger": null,
-          "target": null,
+          "target": "Any roll made by yourself or an ally.",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -178321,7 +178321,7 @@
           "name": "Forewarn",
           "effect": "The Move with the highest Damage Dice Roll known by the targeted foe is revealed. If there is a tie, all tied Moves are revealed. The Moves revealed gain a -2 Penalty during Accuracy Checks when used by the target for the rest of the encounter.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -179662,7 +179662,7 @@
           "name": "Healer",
           "effect": "The target is cured of all Status conditions.",
           "trigger": null,
-          "target": null,
+          "target": "An Adjacent Pokémon or Trainer",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -181904,7 +181904,7 @@
         {
           "name": "Full Guard",
           "effect": "You resist the triggering Damage one step further. Whenever you take Super-Effective Damage and you have no Temporary Hit Points, you gain a tick of Temporary Hit Points. Defensive.",
-          "trigger": "You take Damage while having Temporary Hit",
+          "trigger": "You take Damage while having Temporary Hit Points",
           "target": null,
           "frequency": "Scene – Swift Action"
         }
@@ -182524,7 +182524,7 @@
           "name": "Probability Control",
           "effect": "The user may reroll any roll, or have any ally reroll any roll that has been made. This leaves discoverable Psychic residue.",
           "trigger": null,
-          "target": null,
+          "target": "Any roll made by yourself or an ally.",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -182533,7 +182533,7 @@
           "name": "Healer",
           "effect": "The target is cured of all Status conditions.",
           "trigger": null,
-          "target": null,
+          "target": "An Adjacent Pokémon or Trainer",
           "frequency": "Scene – Free Action"
         }
       ]
@@ -191152,7 +191152,7 @@
           "name": "Forewarn",
           "effect": "The Move with the highest Damage Dice Roll known by the targeted foe is revealed. If there is a tie, all tied Moves are revealed. The Moves revealed gain a -2 Penalty during Accuracy Checks when used by the target for the rest of the encounter.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -191161,7 +191161,7 @@
           "name": "Trace",
           "effect": "The Pokémon gains an Ability known by the Target for the remainder of the encounter, or until it is Fainted.",
           "trigger": null,
-          "target": null,
+          "target": "A Trainer or Pokémon within 10 meters",
           "frequency": "Scene – Free Action"
         }
       ]
@@ -191484,7 +191484,7 @@
           "name": "Forewarn",
           "effect": "The Move with the highest Damage Dice Roll known by the targeted foe is revealed. If there is a tie, all tied Moves are revealed. The Moves revealed gain a -2 Penalty during Accuracy Checks when used by the target for the rest of the encounter.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -191493,7 +191493,7 @@
           "name": "Trace",
           "effect": "The Pokémon gains an Ability known by the Target for the remainder of the encounter, or until it is Fainted.",
           "trigger": null,
-          "target": null,
+          "target": "A Trainer or Pokémon within 10 meters",
           "frequency": "Scene – Free Action"
         }
       ]
@@ -191858,7 +191858,7 @@
           "name": "Forewarn",
           "effect": "The Move with the highest Damage Dice Roll known by the targeted foe is revealed. If there is a tie, all tied Moves are revealed. The Moves revealed gain a -2 Penalty during Accuracy Checks when used by the target for the rest of the encounter.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -191867,7 +191867,7 @@
           "name": "Trace",
           "effect": "The Pokémon gains an Ability known by the Target for the remainder of the encounter, or until it is Fainted.",
           "trigger": null,
-          "target": null,
+          "target": "A Trainer or Pokémon within 10 meters",
           "frequency": "Scene – Free Action"
         }
       ]
@@ -194213,7 +194213,7 @@
           "name": "Forewarn",
           "effect": "The Move with the highest Damage Dice Roll known by the targeted foe is revealed. If there is a tie, all tied Moves are revealed. The Moves revealed gain a -2 Penalty during Accuracy Checks when used by the target for the rest of the encounter.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Free Action"
         },
         {
@@ -196786,7 +196786,7 @@
           "name": "Magnet Pull",
           "effect": "Pick Two Effects; \n- The target is pushed or pulled X meters directly away or towards the user. X is up to 6 meters minus the target's Weight Class. \n- Until the end of the user's next turn, the target may not move more then 6 meters away from the user. \n- Until the end of the user's next turn, the target may not move closer than 3 meters ot the user.",
           "trigger": null,
-          "target": null,
+          "target": "A Steel-Type Pokémon within 6 meters",
           "frequency": "Scene x3 – Swift Action"
         }
       ],
@@ -205857,7 +205857,7 @@
           "name": "Arena Trap",
           "effect": "Once Arena Trap is activated, all foes within 5 meters of the user are considered Slowed and Trapped. This does not affect targets of the Flying Type, or with a Levitate, Sky, or Burrow Speed of 4 or higher. The user may end the effect as a Free Action, and the effect ends if the user is Fainted or returned to a Poké Ball.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -209476,7 +209476,7 @@
           "name": "Anticipation",
           "effect": "The target reveals if they have any Moves that are Super-Effective against the Pokémon with Anticipation. You may not target a Pokémon or Trainer more than once per encounter with Anticipation. Anticipation only reveals whether the opponent does or does not have those moves, not the specific moves themselves.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "At-Will – Swift Action"
         }
       ],
@@ -209781,7 +209781,7 @@
           "name": "Anticipation",
           "effect": "The target reveals if they have any Moves that are Super-Effective against the Pokémon with Anticipation. You may not target a Pokémon or Trainer more than once per encounter with Anticipation. Anticipation only reveals whether the opponent does or does not have those moves, not the specific moves themselves.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "At-Will – Swift Action"
         }
       ],
@@ -215586,7 +215586,7 @@
           "name": "Forewarn",
           "effect": "The Move with the highest Damage Dice Roll known by the targeted foe is revealed. If there is a tie, all tied Moves are revealed. The Moves revealed gain a -2 Penalty during Accuracy Checks when used by the target for the rest of the encounter.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -223367,7 +223367,7 @@
           "name": "Download",
           "effect": "The target must reveal whether its Defense or Special Defense Stats are lower. If the Defense Stat is lower, the user gains a +1 Attack CS. If the Special Defense Stat is lower, the user instead gains +1 Special Attack CS. If both are tied, the user gains +1 CS to any Stat of their choice.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Swift Action"
         },
         {
@@ -223690,7 +223690,7 @@
           "name": "Download",
           "effect": "The target must reveal whether its Defense or Special Defense Stats are lower. If the Defense Stat is lower, the user gains a +1 Attack CS. If the Special Defense Stat is lower, the user instead gains +1 Special Attack CS. If both are tied, the user gains +1 CS to any Stat of their choice.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Swift Action"
         },
         {
@@ -224024,7 +224024,7 @@
           "name": "Download",
           "effect": "The target must reveal whether its Defense or Special Defense Stats are lower. If the Defense Stat is lower, the user gains a +1 Attack CS. If the Special Defense Stat is lower, the user instead gains +1 Special Attack CS. If both are tied, the user gains +1 CS to any Stat of their choice.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Swift Action"
         },
         {
@@ -224352,7 +224352,7 @@
           "name": "Download",
           "effect": "The target must reveal whether its Defense or Special Defense Stats are lower. If the Defense Stat is lower, the user gains a +1 Attack CS. If the Special Defense Stat is lower, the user instead gains +1 Special Attack CS. If both are tied, the user gains +1 CS to any Stat of their choice.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Swift Action"
         },
         {
@@ -232481,7 +232481,7 @@
           "name": "Anticipation",
           "effect": "The target reveals if they have any Moves that are Super-Effective against the Pokémon with Anticipation. You may not target a Pokémon or Trainer more than once per encounter with Anticipation. Anticipation only reveals whether the opponent does or does not have those moves, not the specific moves themselves.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "At-Will – Swift Action"
         }
       ],
@@ -232766,7 +232766,7 @@
           "name": "Anticipation",
           "effect": "The target reveals if they have any Moves that are Super-Effective against the Pokémon with Anticipation. You may not target a Pokémon or Trainer more than once per encounter with Anticipation. Anticipation only reveals whether the opponent does or does not have those moves, not the specific moves themselves.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "At-Will – Swift Action"
         }
       ],
@@ -233055,7 +233055,7 @@
           "name": "Anticipation",
           "effect": "The target reveals if they have any Moves that are Super-Effective against the Pokémon with Anticipation. You may not target a Pokémon or Trainer more than once per encounter with Anticipation. Anticipation only reveals whether the opponent does or does not have those moves, not the specific moves themselves.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "At-Will – Swift Action"
         }
       ],
@@ -233866,7 +233866,7 @@
         {
           "name": "Full Guard",
           "effect": "You resist the triggering Damage one step further. Whenever you take Super-Effective Damage and you have no Temporary Hit Points, you gain a tick of Temporary Hit Points. Defensive.",
-          "trigger": "You take Damage while having Temporary Hit",
+          "trigger": "You take Damage while having Temporary Hit Points",
           "target": null,
           "frequency": "Scene – Swift Action"
         }
@@ -241507,7 +241507,7 @@
           "name": "Healer",
           "effect": "The target is cured of all Status conditions.",
           "trigger": null,
-          "target": null,
+          "target": "An Adjacent Pokémon or Trainer",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -244727,7 +244727,7 @@
           "name": "Arena Trap",
           "effect": "Once Arena Trap is activated, all foes within 5 meters of the user are considered Slowed and Trapped. This does not affect targets of the Flying Type, or with a Levitate, Sky, or Burrow Speed of 4 or higher. The user may end the effect as a Free Action, and the effect ends if the user is Fainted or returned to a Poké Ball.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -245725,7 +245725,7 @@
           "name": "Anticipation",
           "effect": "The target reveals if they have any Moves that are Super-Effective against the Pokémon with Anticipation. You may not target a Pokémon or Trainer more than once per encounter with Anticipation. Anticipation only reveals whether the opponent does or does not have those moves, not the specific moves themselves.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "At-Will – Swift Action"
         },
         {
@@ -246078,7 +246078,7 @@
           "name": "Anticipation",
           "effect": "The target reveals if they have any Moves that are Super-Effective against the Pokémon with Anticipation. You may not target a Pokémon or Trainer more than once per encounter with Anticipation. Anticipation only reveals whether the opponent does or does not have those moves, not the specific moves themselves.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "At-Will – Swift Action"
         },
         {
@@ -247549,7 +247549,7 @@
         {
           "name": "Full Guard",
           "effect": "You resist the triggering Damage one step further. Whenever you take Super-Effective Damage and you have no Temporary Hit Points, you gain a tick of Temporary Hit Points. Defensive.",
-          "trigger": "You take Damage while having Temporary Hit",
+          "trigger": "You take Damage while having Temporary Hit Points",
           "target": null,
           "frequency": "Scene – Swift Action"
         },
@@ -247858,7 +247858,7 @@
         {
           "name": "Full Guard",
           "effect": "You resist the triggering Damage one step further. Whenever you take Super-Effective Damage and you have no Temporary Hit Points, you gain a tick of Temporary Hit Points. Defensive.",
-          "trigger": "You take Damage while having Temporary Hit",
+          "trigger": "You take Damage while having Temporary Hit Points",
           "target": null,
           "frequency": "Scene – Swift Action"
         },
@@ -248524,7 +248524,7 @@
           "name": "Magnet Pull",
           "effect": "Pick Two Effects; \n- The target is pushed or pulled X meters directly away or towards the user. X is up to 6 meters minus the target's Weight Class. \n- Until the end of the user's next turn, the target may not move more then 6 meters away from the user. \n- Until the end of the user's next turn, the target may not move closer than 3 meters ot the user.",
           "trigger": null,
-          "target": null,
+          "target": "A Steel-Type Pokémon within 6 meters",
           "frequency": "Scene x3 – Swift Action"
         },
         {
@@ -252528,14 +252528,14 @@
           "name": "Download",
           "effect": "The target must reveal whether its Defense or Special Defense Stats are lower. If the Defense Stat is lower, the user gains a +1 Attack CS. If the Special Defense Stat is lower, the user instead gains +1 Special Attack CS. If both are tied, the user gains +1 CS to any Stat of their choice.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Swift Action"
         },
         {
           "name": "Trace",
           "effect": "The Pokémon gains an Ability known by the Target for the remainder of the encounter, or until it is Fainted.",
           "trigger": null,
-          "target": null,
+          "target": "A Trainer or Pokémon within 10 meters",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -253276,7 +253276,7 @@
           "name": "Magnet Pull",
           "effect": "Pick Two Effects; \n- The target is pushed or pulled X meters directly away or towards the user. X is up to 6 meters minus the target's Weight Class. \n- Until the end of the user's next turn, the target may not move more then 6 meters away from the user. \n- Until the end of the user's next turn, the target may not move closer than 3 meters ot the user.",
           "trigger": null,
-          "target": null,
+          "target": "A Steel-Type Pokémon within 6 meters",
           "frequency": "Scene x3 – Swift Action"
         }
       ],
@@ -255967,7 +255967,7 @@
           "name": "Forewarn",
           "effect": "The Move with the highest Damage Dice Roll known by the targeted foe is revealed. If there is a tie, all tied Moves are revealed. The Moves revealed gain a -2 Penalty during Accuracy Checks when used by the target for the rest of the encounter.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Free Action"
         },
         {
@@ -255983,7 +255983,7 @@
           "name": "Anticipation",
           "effect": "The target reveals if they have any Moves that are Super-Effective against the Pokémon with Anticipation. You may not target a Pokémon or Trainer more than once per encounter with Anticipation. Anticipation only reveals whether the opponent does or does not have those moves, not the specific moves themselves.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "At-Will – Swift Action"
         }
       ]
@@ -256303,7 +256303,7 @@
           "name": "Healer",
           "effect": "The target is cured of all Status conditions.",
           "trigger": null,
-          "target": null,
+          "target": "An Adjacent Pokémon or Trainer",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -256640,7 +256640,7 @@
           "name": "Download",
           "effect": "The target must reveal whether its Defense or Special Defense Stats are lower. If the Defense Stat is lower, the user gains a +1 Attack CS. If the Special Defense Stat is lower, the user instead gains +1 Special Attack CS. If both are tied, the user gains +1 CS to any Stat of their choice.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Swift Action"
         }
       ]
@@ -256921,7 +256921,7 @@
           "name": "Probability Control",
           "effect": "The user may reroll any roll, or have any ally reroll any roll that has been made. This leaves discoverable Psychic residue.",
           "trigger": null,
-          "target": null,
+          "target": "Any roll made by yourself or an ally.",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -261856,7 +261856,7 @@
           "name": "Regal Challenge",
           "effect": "Ask the target if they will show deference or defiance. If they choose Deference, the target loses their next Shift action and loses 3 CS in the Stat of the user's choice. If they choose Defiance, the user gains a +10 Bonus to all Damage Rolls for the rest of the Scene.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainer within 5 Meters",
           "frequency": "Scene – Swift Action"
         }
       ]
@@ -267512,7 +267512,7 @@
           "name": "Forewarn",
           "effect": "The Move with the highest Damage Dice Roll known by the targeted foe is revealed. If there is a tie, all tied Moves are revealed. The Moves revealed gain a -2 Penalty during Accuracy Checks when used by the target for the rest of the encounter.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Free Action"
         },
         {
@@ -267806,7 +267806,7 @@
           "name": "Forewarn",
           "effect": "The Move with the highest Damage Dice Roll known by the targeted foe is revealed. If there is a tie, all tied Moves are revealed. The Moves revealed gain a -2 Penalty during Accuracy Checks when used by the target for the rest of the encounter.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Free Action"
         },
         {
@@ -271394,7 +271394,7 @@
           "name": "Healer",
           "effect": "The target is cured of all Status conditions.",
           "trigger": null,
-          "target": null,
+          "target": "An Adjacent Pokémon or Trainer",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -273910,7 +273910,7 @@
         {
           "name": "Full Guard",
           "effect": "You resist the triggering Damage one step further. Whenever you take Super-Effective Damage and you have no Temporary Hit Points, you gain a tick of Temporary Hit Points. Defensive.",
-          "trigger": "You take Damage while having Temporary Hit",
+          "trigger": "You take Damage while having Temporary Hit Points",
           "target": null,
           "frequency": "Scene – Swift Action"
         },
@@ -274141,7 +274141,7 @@
         {
           "name": "Full Guard",
           "effect": "You resist the triggering Damage one step further. Whenever you take Super-Effective Damage and you have no Temporary Hit Points, you gain a tick of Temporary Hit Points. Defensive.",
-          "trigger": "You take Damage while having Temporary Hit",
+          "trigger": "You take Damage while having Temporary Hit Points",
           "target": null,
           "frequency": "Scene – Swift Action"
         },
@@ -274418,7 +274418,7 @@
         {
           "name": "Full Guard",
           "effect": "You resist the triggering Damage one step further. Whenever you take Super-Effective Damage and you have no Temporary Hit Points, you gain a tick of Temporary Hit Points. Defensive.",
-          "trigger": "You take Damage while having Temporary Hit",
+          "trigger": "You take Damage while having Temporary Hit Points",
           "target": null,
           "frequency": "Scene – Swift Action"
         },
@@ -280463,7 +280463,7 @@
           "name": "Probability Control",
           "effect": "The user may reroll any roll, or have any ally reroll any roll that has been made. This leaves discoverable Psychic residue.",
           "trigger": null,
-          "target": null,
+          "target": "Any roll made by yourself or an ally.",
           "frequency": "Scene – Free Action"
         }
       ]
@@ -284348,7 +284348,7 @@
           "name": "Shadow Tag",
           "effect": "The target's shadow becomes pinned to the target's current spot for 5 turns. During this time, the target is Slowed and Trapped, and cannot move more than 5 meters from the spot their shadow is pinned to; even being Pushed and other forced movement effects cannot force the target to Move more than 5 meters from that spot.",
           "trigger": null,
-          "target": null,
+          "target": "An adjacent Trainer or Pokémon",
           "frequency": "Scene – Free Action"
         }
       ]
@@ -284655,7 +284655,7 @@
           "name": "Shadow Tag",
           "effect": "The target's shadow becomes pinned to the target's current spot for 5 turns. During this time, the target is Slowed and Trapped, and cannot move more than 5 meters from the spot their shadow is pinned to; even being Pushed and other forced movement effects cannot force the target to Move more than 5 meters from that spot.",
           "trigger": null,
-          "target": null,
+          "target": "An adjacent Trainer or Pokémon",
           "frequency": "Scene – Free Action"
         }
       ]
@@ -284970,7 +284970,7 @@
           "name": "Shadow Tag",
           "effect": "The target's shadow becomes pinned to the target's current spot for 5 turns. During this time, the target is Slowed and Trapped, and cannot move more than 5 meters from the spot their shadow is pinned to; even being Pushed and other forced movement effects cannot force the target to Move more than 5 meters from that spot.",
           "trigger": null,
-          "target": null,
+          "target": "An adjacent Trainer or Pokémon",
           "frequency": "Scene – Free Action"
         }
       ]
@@ -290003,7 +290003,7 @@
           "name": "Healer",
           "effect": "The target is cured of all Status conditions.",
           "trigger": null,
-          "target": null,
+          "target": "An Adjacent Pokémon or Trainer",
           "frequency": "Scene – Free Action"
         },
         {
@@ -290876,7 +290876,7 @@
           "name": "Anticipation",
           "effect": "The target reveals if they have any Moves that are Super-Effective against the Pokémon with Anticipation. You may not target a Pokémon or Trainer more than once per encounter with Anticipation. Anticipation only reveals whether the opponent does or does not have those moves, not the specific moves themselves.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "At-Will – Swift Action"
         },
         {
@@ -291164,7 +291164,7 @@
           "name": "Anticipation",
           "effect": "The target reveals if they have any Moves that are Super-Effective against the Pokémon with Anticipation. You may not target a Pokémon or Trainer more than once per encounter with Anticipation. Anticipation only reveals whether the opponent does or does not have those moves, not the specific moves themselves.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "At-Will – Swift Action"
         },
         {
@@ -292982,7 +292982,7 @@
           "name": "Probability Control",
           "effect": "The user may reroll any roll, or have any ally reroll any roll that has been made. This leaves discoverable Psychic residue.",
           "trigger": null,
-          "target": null,
+          "target": "Any roll made by yourself or an ally.",
           "frequency": "Scene – Free Action"
         }
       ]
@@ -293284,7 +293284,7 @@
           "name": "Probability Control",
           "effect": "The user may reroll any roll, or have any ally reroll any roll that has been made. This leaves discoverable Psychic residue.",
           "trigger": null,
-          "target": null,
+          "target": "Any roll made by yourself or an ally.",
           "frequency": "Scene – Free Action"
         }
       ]
@@ -305652,7 +305652,7 @@
           "name": "Healer",
           "effect": "The target is cured of all Status conditions.",
           "trigger": null,
-          "target": null,
+          "target": "An Adjacent Pokémon or Trainer",
           "frequency": "Scene – Free Action"
         }
       ]
@@ -305956,7 +305956,7 @@
           "name": "Healer",
           "effect": "The target is cured of all Status conditions.",
           "trigger": null,
-          "target": null,
+          "target": "An Adjacent Pokémon or Trainer",
           "frequency": "Scene – Free Action"
         }
       ]
@@ -308044,7 +308044,7 @@
           "name": "Download",
           "effect": "The target must reveal whether its Defense or Special Defense Stats are lower. If the Defense Stat is lower, the user gains a +1 Attack CS. If the Special Defense Stat is lower, the user instead gains +1 Special Attack CS. If both are tied, the user gains +1 CS to any Stat of their choice.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Swift Action"
         }
       ],
@@ -309292,7 +309292,7 @@
           "name": "Forewarn",
           "effect": "The Move with the highest Damage Dice Roll known by the targeted foe is revealed. If there is a tie, all tied Moves are revealed. The Moves revealed gain a -2 Penalty during Accuracy Checks when used by the target for the rest of the encounter.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -309589,7 +309589,7 @@
           "name": "Forewarn",
           "effect": "The Move with the highest Damage Dice Roll known by the targeted foe is revealed. If there is a tie, all tied Moves are revealed. The Moves revealed gain a -2 Penalty during Accuracy Checks when used by the target for the rest of the encounter.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -309920,7 +309920,7 @@
           "name": "Forewarn",
           "effect": "The Move with the highest Damage Dice Roll known by the targeted foe is revealed. If there is a tie, all tied Moves are revealed. The Moves revealed gain a -2 Penalty during Accuracy Checks when used by the target for the rest of the encounter.",
           "trigger": null,
-          "target": null,
+          "target": "Pokémon or Trainers",
           "frequency": "Scene – Free Action"
         }
       ],
@@ -317539,7 +317539,7 @@
           "name": "Healer",
           "effect": "The target is cured of all Status conditions.",
           "trigger": null,
-          "target": null,
+          "target": "An Adjacent Pokémon or Trainer",
           "frequency": "Scene – Free Action"
         },
         {
@@ -317813,7 +317813,7 @@
           "name": "Healer",
           "effect": "The target is cured of all Status conditions.",
           "trigger": null,
-          "target": null,
+          "target": "An Adjacent Pokémon or Trainer",
           "frequency": "Scene – Free Action"
         },
         {
@@ -322148,7 +322148,7 @@
         {
           "name": "Full Guard",
           "effect": "You resist the triggering Damage one step further. Whenever you take Super-Effective Damage and you have no Temporary Hit Points, you gain a tick of Temporary Hit Points. Defensive.",
-          "trigger": "You take Damage while having Temporary Hit",
+          "trigger": "You take Damage while having Temporary Hit Points",
           "target": null,
           "frequency": "Scene – Swift Action"
         },
@@ -322452,7 +322452,7 @@
         {
           "name": "Full Guard",
           "effect": "You resist the triggering Damage one step further. Whenever you take Super-Effective Damage and you have no Temporary Hit Points, you gain a tick of Temporary Hit Points. Defensive.",
-          "trigger": "You take Damage while having Temporary Hit",
+          "trigger": "You take Damage while having Temporary Hit Points",
           "target": null,
           "frequency": "Scene – Swift Action"
         },

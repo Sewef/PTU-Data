@@ -2977,11 +2977,11 @@
           {
             "Name": "Type Ace",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "2 Different Flying-Type Pokémon, Novice Combat or Intuition",
-            "Prerequisites (alternative)": "[[edge:Elemental Connection]] (Flying), 1 Flying-Type Pokémon, Novice Combat or Intuition",
+            "Prerequisites": "2 Different Fire-Type Pokémon, Novice Focus or Intimidate",
+            "Prerequisites (alternative)": "[[edge:Elemental Connection]] (Fire), 1 Fire-Type Pokémon, Novice Focus or Intimidate",
             "Frequency": "At-Will — Extended Action",
             "Target": "Your Pokémon with at least 2 Tutor Points remaining.",
-            "Effect": "The target loses 2 Tutor Points and learns [[ability:Last Chance]] (Flying) or [[ability:Type Strategist]] (Flying). You may target a Pokémon only once with [[feature:Type Ace]]."
+            "Effect": "The target loses 2 Tutor Points and learns [[ability:Last Chance]] (Fire) or [[ability:Type Strategist]] (Fire). You may target a Pokémon only once with [[feature:Type Ace]]."
           },
           {
             "Name": "Type Refresh",
@@ -3234,8 +3234,8 @@
           {
             "Name": "Type Ace",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "2 Different Ground-Type Pokémon, Novice Athletics or Survival",
-            "Prerequisites (alternative)": "[[edge:Elemental Connection]] (Ground), 1 Ground-Type Pokémon, Novice Athletics or Survival",
+            "Prerequisites": "2 Different Ground-Type Pokémon, Novice Perception or Intuition",
+            "Prerequisites (alternative)": "[[edge:Elemental Connection]] (Ground), 1 Ground-Type Pokémon, Novice Perception or Intuition",
             "Frequency": "At-Will — Extended Action",
             "Target": "Your Pokémon with at least 2 Tutor Points remaining.",
             "Effect": "The target loses 2 Tutor Points and learns [[ability:Last Chance]] (Ground) or [[ability:Type Strategist]] (Ground). You may target a Pokémon only once with [[feature:Type Ace]]."
@@ -3427,8 +3427,8 @@
           {
             "Name": "Type Ace",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "2 Different Poison-Type Pokémon, Novice Charm or Intuition",
-            "Prerequisites (alternative)": "[[edge:Elemental Connection]] (Poison), 1 Poison-Type Pokémon, Novice Charm or Intuition",
+            "Prerequisites": "2 Different Poison-Type Pokémon, Novice Intimidate or Stealth",
+            "Prerequisites (alternative)": "[[edge:Elemental Connection]] (Poison), 1 Poison-Type Pokémon, Novice Intimidate or Stealth",
             "Frequency": "At-Will — Extended Action",
             "Target": "Your Pokémon with at least 2 Tutor Points remaining.",
             "Effect": "The target loses 2 Tutor Points and learns [[ability:Last Chance]] (Poison) or [[ability:Type Strategist]] (Poison). You may target a Pokémon only once with [[feature:Type Ace]]."
@@ -4186,7 +4186,6 @@
             "Name": "Medicinal Blend",
             "Prerequisites": "[[feature:Apothecary]], Master Medicine Education",
             "Frequency": "At-Will — Extended Action",
-            "Trigger": "You or your Pokémon make a roll",
             "Effect": "Ingredients: Two Restoratives, or a Restorative and an X-Item\nEffect: You fuse the two Ingredients, creating an Item that has the properties of both. If you choose two Restoratives, they cannot be Restoratives with the same effect (you could not for example, mix a [[item:Potion]] and a [[item:Super Potion]]). If a Restorative Patch is used as an Ingredient, the resulting item can only be used as an Extended Action."
           },
           {
@@ -4246,7 +4245,6 @@
             "Name": "Medicinal Blend",
             "Prerequisites": "[[feature:Apothecary]], Master Medicine Education",
             "Frequency": "At-Will — Extended Action",
-            "Trigger": "You or your Pokémon make a roll",
             "Effect": "Ingredients: Two Restoratives, or a Restorative and an X-Item\nEffect: You fuse the two Ingredients, creating an Item that has the properties of both. If you choose two Restoratives, they cannot be Restoratives with the same effect (you could not for example, mix a [[item:Potion]] and a [[item:Super Potion]]). If a Restorative Patch is used as an Ingredient, the resulting item can only be used as an Extended Action."
           },
           {
@@ -4579,7 +4577,7 @@
             "Prerequisites": "[[feature:Improvised Gadgets]], Adept Technology Education",
             "Frequency": "At-Will — Special",
             "Trigger": "You must have at least one Equipment Item you created with [[feature:Improvised Gadgets]] equipped to use this Feature.",
-            "Effect": "Choose one of your equipped items you created with Improved Gadgets. It is destroyed and cannot be repaired, and that instance of [[feature:Improvised Gadgets]] is immediately Unbound. Use the effect below corresponding to the Capability granted by the chosen item.\n» [[capability:Magnetic]]: You may activate this effect as a Standard Action Interrupt whenever a Steel or Electric-Type attack or an attack with a metal Weapon would hit a target within 5 meters. The attack instead misses all targets within 5 meters.\n» [[capability:Threaded]]: Choose up to 3 targets within 4 meters and perform an AC 4 Status Attack against them as a Standard Action. All hit targets become [[status:Stuck]] and [[status:Trapped]] for one full round.\n[[capability:Zapper]]: You may activate this effect as a Swift Action upon hitting a foe with a [[capability:Zapper]]-modified Struggle Attack. The foe is Paralyzed."
+            "Effect": "Choose one of your equipped items you created with [[feature:Improvised Gadgets]]. It is destroyed and cannot be repaired, and that instance of [[feature:Improvised Gadgets]] is immediately Unbound. Use the effect below corresponding to the Capability granted by the chosen item.\n» [[capability:Magnetic]]: You may activate this effect as a Standard Action Interrupt whenever a Steel or Electric-Type attack or an attack with a metal Weapon would hit a target within 5 meters. The attack instead misses all targets within 5 meters.\n» [[capability:Threaded]]: Choose up to 3 targets within 4 meters and perform an AC 4 Status Attack against them as a Standard Action. All hit targets become [[status:Stuck]] and [[status:Trapped]] for one full round.\n[[capability:Zapper]]: You may activate this effect as a Swift Action upon hitting a foe with a [[capability:Zapper]]-modified Struggle Attack. The foe is Paralyzed."
           },
           {
             "Name": "Capsule Science",

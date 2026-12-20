@@ -382,7 +382,7 @@
     "Damage Base": "6",
     "Class": "Physical",
     "Range": "Melee, 1 Target",
-    "Effect": "When declaring Avalanche, the user does nothing and may not Shift. At the end of the round, the user Shifts and uses Avalanche on any legal target. If the target damaged the user this round, Avalanche has a Damage Base of 12 (4d10+15 / 40) instead.",
+    "Effect": "When declaring Avalanche, the user does nothing and may not Shift. At the end of the round, the user Shifts and uses Avalanche on any legal target. If the target damaged the user this round, Avalanche has a Damage Base of 12 (3d12+10 / 30) instead.",
     "Contest Type": "Cool",
     "Contest Effect": "Double Time"
   },
@@ -3392,7 +3392,7 @@
     "Damage Base": "8",
     "Class": "Special",
     "Range": "Melee, 3 Targets",
-    "Effect": "Make and resolve of Hyperspace Hole's attacks separately. In between each attack, the user may Shift using their Teleporter capability, ending the Shift next to a legal target. Interrupts may not be triggered against Hyperspace Hole.",
+    "Effect": "Make and resolve each of Hyperspace Hole's attacks separately. In between each attack, the user may Shift using their Teleporter capability, ending the Shift next to a legal target. Interrupts may not be triggered against Hyperspace Hole.",
     "Contest Type": "Smart",
     "Contest Effect": "Gamble"
   },
@@ -5349,7 +5349,7 @@
     "AC": "None",
     "Class": "Status",
     "Range": "Melee, 1 Target",
-    "Effect": "The target is cured of all Permanent and Volatile Statuses. For every status removed, the user recovers a Tick of Hit Points.",
+    "Effect": "The target is cured of all Persistent and Volatile Statuses. For every status removed, the user recovers a Tick of Hit Points.",
     "Contest Type": "Smart",
     "Contest Effect": "Reflective Appeal"
   },
@@ -5867,17 +5867,7 @@
     "Contest Type": "Smart",
     "Contest Effect": "Safe Option"
   },
-  "Sandstorm": {
-    "Type": "Rock",
-    "Frequency": "Daily x2",
-    "AC": "None",
-    "Class": "Status",
-    "Range": "Field, [[keyword:Weather]]",
-    "Effect": "The weather changes to a Sandstorm for 5 rounds. While it is Sandstorming, all non-Ground, Rock, or Steel Type Pokémon lose a Tick of Hit Points at the beginning of their turn.",
-    "Contest Type": "Tough",
-    "Contest Effect": "Sabotage"
-  },
-  "Sandstorm Sear": {
+  "Sandsear Storm": {
     "Type": "Ground",
     "Frequency": "Scene",
     "AC": "5",
@@ -5887,6 +5877,16 @@
     "Effect": "The target is [[status:Burned]] on a 15+",
     "Contest Type": "Tough",
     "Contest Effect": "Unsettling"
+  },
+  "Sandstorm": {
+    "Type": "Rock",
+    "Frequency": "Daily x2",
+    "AC": "None",
+    "Class": "Status",
+    "Range": "Field, [[keyword:Weather]]",
+    "Effect": "The weather changes to a Sandstorm for 5 rounds. While it is Sandstorming, all non-Ground, Rock, or Steel Type Pokémon lose a Tick of Hit Points at the beginning of their turn.",
+    "Contest Type": "Tough",
+    "Contest Effect": "Sabotage"
   },
   "Scald": {
     "Type": "Water",
@@ -6293,7 +6293,7 @@
     "Class": "Physical",
     "Range": "Melee, Target, [[keyword:Set-Up]]",
     "Set-Up Effect": "Make Sky Drop's Accuracy Check. If the user hits, the user and target are moved 25 meters into the air. The target forfeits their next turn, and cannot Shift or take actions until Sky Drop is resolved.",
-    "Resolution Effect": "Shift while in the air, and lower both the user and the target heights back to the ground. Then apply Sky Drop's damage. If the target has a Sky or Levitate Speed, Sky Drop fails to deal damage. If the user is Fainted after the Set-Up but before the Resolution, the target falls to the ground and takes damage as if Sky Drop had a Damage Base of 3 (1d6+5/8) unless they have a Sky or Levitate Speed, in which case they take no damage.",
+    "Resolution Effect": "Shift while in the air, and lower both the user and the target heights back to the ground. Then apply Sky Drop's damage. If the target has a Sky or Levitate Speed, Sky Drop fails to deal damage. If the user is Fainted after the Set-Up but before the Resolution, the target falls to the ground and takes damage as if Sky Drop had a Damage Base of 3 (1d6+5 / 9) unless they have a Sky or Levitate Speed, in which case they take no damage.",
     "Contest Type": "Smart",
     "Contest Effect": "Special Attention"
   },
@@ -6842,7 +6842,7 @@
     "Damage Base": "8",
     "Class": "Physical",
     "Range": "Melee, 1 Target",
-    "Effect": "If the user's last attack failed or missed, Stomping Tantrum is DB 15 (4d10+10 / 45) instead.",
+    "Effect": "If the user's last attack failed or missed, Stomping Tantrum is DB 15 (4d10+20 / 45) instead.",
     "Contest Type": "Tough",
     "Contest Effect": "Unsettling"
   },

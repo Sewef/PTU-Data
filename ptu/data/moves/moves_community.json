@@ -126,7 +126,7 @@
     "AC": "2",
     "Damage Base": "6",
     "Class": "Special",
-    "Range": "Cone 2, [[keyword:Slice]]",
+    "Range": "Cone 2, [[keyword:Slice]], [[keyword:Wind]]",
     "Effect": "Air Cutter is a Critical Hit on 18+.",
     "Contest Type": "Cool",
     "Contest Effect": "Steady Performance"
@@ -308,8 +308,8 @@
     "Damage Base": "5",
     "Class": "Special",
     "Range": "4, 2 Targets; or 4, 1 Target (see Effect)",
-    "Effect": "Once per Scene, you may create [[keyword:Slick Hazards]] in two Blasts 3, anywhere within range. If used on only 1 target, this Move gains the [[keyword:Double Strike]] keyword, and if [[keyword:Slick Hazards]] are created, you may create them in a single Blast 5, centered on the target. Hazards and does not have to stop shifting or become [[status:Vulnerable]] from them.",
-    "Special": "The user may ignore Slick"
+    "Effect": "Once per Scene, you may create [[keyword:Slick Hazards]] in two Blasts 3, anywhere within range. If used on only 1 target, this Move gains the [[keyword:Double Strike]] keyword, and if [[keyword:Slick Hazards]] are created, you may create them in a single Blast 5, centered on the target.",
+    "Special": "The user may ignore Slick Hazards and does not have to stop shifting or become [[status:Vulnerable]] from them."
   },
   "Assist": {
     "Type": "Normal",
@@ -438,7 +438,7 @@
     "Damage Base": "6",
     "Class": "Physical",
     "Range": "Melee, 1 Target",
-    "Effect": "When declaring Avalanche, the user does nothing and may not Shift. At the end of the round, the user Shifts and uses Avalanche on any legal target. If the target damaged the user this round, Avalanche has a Damage Base of 12 (4d10+15 / 40) instead.",
+    "Effect": "When declaring Avalanche, the user does nothing and may not Shift. At the end of the round, the user Shifts and uses Avalanche on any legal target. If the target damaged the user this round, Avalanche has a Damage Base of 12 (3d12+10 / 30) instead.",
     "Contest Type": "Cool",
     "Contest Effect": "Double Time",
     "Special": "(Optional) Grants [[capability:Freezer]]"
@@ -690,7 +690,7 @@
     "AC": "5",
     "Damage Base": "10",
     "Class": "Special",
-    "Range": "6, Ranged Blast 3, [[keyword:Smite]]",
+    "Range": "6, Ranged Blast 3, [[keyword:Smite]], [[keyword:Wind]]",
     "Effect": "The target is [[status:Flinch]](Flinched) on a 15+ and [[status:Frozen]] on a 19+.",
     "Contest Type": "Cool",
     "Contest Effect": "Unsettling"
@@ -701,7 +701,7 @@
     "AC": "7",
     "Damage Base": "11",
     "Class": "Special",
-    "Range": "4, Ranged Blast 2, [[keyword:Smite]]",
+    "Range": "4, Ranged Blast 2, [[keyword:Smite]], [[keyword:Wind]]",
     "Effect": "Blizzard [[status:Frozen]](Freezes) all legal target on 15+. If the target is in Hailing Weather, Blizzard cannot miss.",
     "Contest Type": "Beauty",
     "Contest Effect": "Exhausting Act"
@@ -1036,7 +1036,7 @@
     "Damage Base": "4",
     "Class": "Physical",
     "Range": "Melee, 1 Target, [[keyword:Dash]], [[keyword:Slice]]",
-    "Effect": "If this Move is used successfully and consecutively on the same target, the maximum of 16. For example, the first hit would have a DB of 4; the second hit a DB of 8; the third hit a DB of 12; the fourth and further hits a DB of 16. If this Move misses or fails to damage its target, its Damage Base resets."
+    "Effect": "If this Move is used successfully and consecutively on the same target, the Damage Base is increased by +4 to a maximum of 16. For example, the first hit would have a DB of 4; the second hit a DB of 8; the third hit a DB of 12; the fourth and further hits a DB of 16. If this Move misses or fails to damage its target, its Damage Base resets"
   },
   "Calm Mind": {
     "Type": "Psychic",
@@ -2418,7 +2418,7 @@
     "AC": "2",
     "Damage Base": "4",
     "Class": "Special",
-    "Range": "6, 1 Target",
+    "Range": "6, 1 Target, [[keyword:Wind]]",
     "Effect": "None",
     "Contest Type": "Cute",
     "Contest Effect": "Steady Performance"
@@ -3381,7 +3381,7 @@
     "AC": "2",
     "Damage Base": "4",
     "Class": "Special",
-    "Range": "4, 1 Target",
+    "Range": "4, 1 Target, [[keyword:Wind]]",
     "Effect": "If the target is airborne as a result of Fly or [[move:Sky Drop]], Gust can hit them, ignoring Range and has a Damage Base of 8 instead.",
     "Contest Type": "Smart",
     "Contest Effect": "Steady Performance",
@@ -3584,7 +3584,7 @@
     "AC": "4",
     "Damage Base": "10",
     "Class": "Special",
-    "Range": "Close Blast 3, [[keyword:Smite]]",
+    "Range": "Close Blast 3, [[keyword:Smite]], [[keyword:Wind]]",
     "Effect": "Heat Wave [[status:Burned]](Burns) all Legal Targets on 18+.",
     "Contest Type": "Beauty",
     "Contest Effect": "Exhausting Act"
@@ -3720,7 +3720,7 @@
     "AC": "7",
     "Damage Base": "11",
     "Class": "Special",
-    "Range": "Burst 1, [[keyword:Smite]]",
+    "Range": "Burst 1, [[keyword:Smite]], [[keyword:Wind]]",
     "Effect": "Hurricane [[status:Confusion]](Confuses) its target on 15+. If the target is in Sunny Weather, Hurricane's Accuracy Check is 11. If the target is in Rainy Weather, Hurricane cannot miss. If the target is airborne as a result of Fly or [[move:Sky Drop]], Hurricane cannot miss.",
     "Contest Type": "Cool",
     "Contest Effect": "Exhausting Act"
@@ -3817,7 +3817,7 @@
     "Damage Base": "8",
     "Class": "Special",
     "Range": "Melee, 3 Targets",
-    "Effect": "Make and resolve of Hyperspace Hole's attacks separately. In between each attack, the user may Shift using their Teleporter capability, ending the Shift next to a legal target. Interrupts may not be triggered against Hyperspace Hole.",
+    "Effect": "Make and resolve each of Hyperspace Hole's attacks separately. In between each attack, the user may Shift using their Teleporter capability, ending the Shift next to a legal target. Interrupts may not be triggered against Hyperspace Hole.",
     "Contest Type": "Smart",
     "Contest Effect": "Gamble"
   },
@@ -3965,7 +3965,7 @@
     "AC": "3",
     "Damage Base": "6",
     "Class": "Special",
-    "Range": "Cone 2",
+    "Range": "Cone 2, [[keyword:Wind]]",
     "Effect": "All Legal Targets have their Speed lowered 1 Combat Stage.",
     "Contest Type": "Beauty",
     "Contest Effect": "Desperation"
@@ -5339,7 +5339,7 @@
     "AC": "2",
     "Damage Base": "6",
     "Class": "Special",
-    "Range": "6, 1 Target, [[keyword:Spirit Surge]]",
+    "Range": "6, 1 Target, [[keyword:Spirit Surge]], [[keyword:Wind]]",
     "Effect": "On 19+, the user has each of its stats raised by +1 Combat Stage.",
     "Contest Type": "Smart",
     "Contest Effect": "Get Ready!"
@@ -5478,7 +5478,7 @@
     "AC": "2",
     "Damage Base": "9",
     "Class": "Physical",
-    "Range": "Burst 1",
+    "Range": "Burst 1, [[keyword:Wind]]",
     "Effect": "None",
     "Contest Type": "Beauty",
     "Contest Effect": "Big Show"
@@ -6026,7 +6026,7 @@
     "AC": "None",
     "Class": "Status",
     "Range": "Melee, 1 Target",
-    "Effect": "The target is cured of all Permanent and Volatile Statuses. For every status removed, the user recovers a Tick of Hit Points.",
+    "Effect": "The target is cured of all Persistent and Volatile Statuses. For every status removed, the user recovers a Tick of Hit Points.",
     "Contest Type": "Smart",
     "Contest Effect": "Reflective Appeal"
   },
@@ -6602,26 +6602,26 @@
     "Contest Type": "Smart",
     "Contest Effect": "Safe Option"
   },
-  "Sandstorm": {
-    "Type": "Rock",
-    "Frequency": "Daily x2",
-    "AC": "None",
-    "Class": "Status",
-    "Range": "Field, [[keyword:Weather]]",
-    "Effect": "The weather changes to a Sandstorm for 5 rounds. While it is Sandstorming, all non-Ground, Rock, or Steel Type Pokémon lose a Tick of Hit Points at the beginning of their turn.",
-    "Contest Type": "Tough",
-    "Contest Effect": "Sabotage"
-  },
-  "Sandstorm Sear": {
+  "Sandsear Storm": {
     "Type": "Ground",
     "Frequency": "Scene",
     "AC": "5",
     "Damage Base": "10",
     "Class": "Special",
-    "Range": "6, Ranged Blast 3, [[keyword:Smite]]",
+    "Range": "6, Ranged Blast 3, [[keyword:Smite]], [[keyword:Wind]]",
     "Effect": "The target is [[status:Burned]] on a 15+",
     "Contest Type": "Tough",
     "Contest Effect": "Unsettling"
+  },
+  "Sandstorm": {
+    "Type": "Rock",
+    "Frequency": "Daily x2",
+    "AC": "None",
+    "Class": "Status",
+    "Range": "Field, [[keyword:Weather]], [[keyword:Wind]]",
+    "Effect": "The weather changes to a Sandstorm for 5 rounds. While it is Sandstorming, all non-Ground, Rock, or Steel Type Pokémon lose a Tick of Hit Points at the beginning of their turn.",
+    "Contest Type": "Tough",
+    "Contest Effect": "Sabotage"
   },
   "Scald": {
     "Type": "Water",
@@ -6961,7 +6961,7 @@
     "AC": "2",
     "Damage Base": "6",
     "Class": "Special",
-    "Range": "6, 1 Target, [[keyword:Spirit Surge]]",
+    "Range": "6, 1 Target, [[keyword:Spirit Surge]], [[keyword:Wind]]",
     "Effect": "On 19+, the user has each of its stats raised by +1 Combat Stage.",
     "Contest Type": "Beauty",
     "Contest Effect": "Incentives"
@@ -7049,7 +7049,7 @@
     "Class": "Physical",
     "Range": "Melee, Target, [[keyword:Set-Up]]",
     "Set-Up Effect": "Make Sky Drop's Accuracy Check. If the user hits, the user and target are moved 25 meters into the air. The target forfeits their next turn, and cannot Shift or take actions until Sky Drop is resolved.",
-    "Resolution Effect": "Shift while in the air, and lower both the user and the target heights back to the ground. Then apply Sky Drop's damage. If the target has a Sky or Levitate Speed, Sky Drop fails to deal damage. If the user is Fainted after the Set-Up but before the Resolution, the target falls to the ground and takes damage as if Sky Drop had a Damage Base of 3 (1d6+5/8) unless they have a Sky or Levitate Speed, in which case they take no damage.",
+    "Resolution Effect": "Shift while in the air, and lower both the user and the target heights back to the ground. Then apply Sky Drop's damage. If the target has a Sky or Levitate Speed, Sky Drop fails to deal damage. If the user is Fainted after the Set-Up but before the Resolution, the target falls to the ground and takes damage as if Sky Drop had a Damage Base of 3 (1d6+5 / 9) unless they have a Sky or Levitate Speed, in which case they take no damage.",
     "Contest Type": "Smart",
     "Contest Effect": "Special Attention"
   },
@@ -7529,7 +7529,7 @@
     "AC": "5",
     "Damage Base": "10",
     "Class": "Special",
-    "Range": "6, Ranged Blast 3, [[keyword:Smite]]",
+    "Range": "6, Ranged Blast 3, [[keyword:Smite]], [[keyword:Wind]]",
     "Effect": "If the user is not in Therian Forme, the user has each of its stats raised by +1 CS on a 16+. If the user is in Therian Form, the target has each of its stats lowered by -1 CS on a 16+.",
     "Contest Type": "Cute",
     "Contest Effect": "Desperation"
@@ -7639,7 +7639,7 @@
     "Damage Base": "8",
     "Class": "Physical",
     "Range": "Melee, 1 Target",
-    "Effect": "If the user's last attack failed or missed, Stomping Tantrum is DB 15 (4d10+10 / 45) instead.",
+    "Effect": "If the user's last attack failed or missed, Stomping Tantrum is DB 15 (4d10+20 / 45) instead.",
     "Contest Type": "Tough",
     "Contest Effect": "Unsettling"
   },
@@ -8060,6 +8060,7 @@
     "Frequency": "Scene",
     "AC": "None",
     "Class": "Status",
+    "Range": "[[keyword:Wind]]",
     "Effect": "For the remainder of the encounter, all allied trainers and Pokémon gain +5 to their Initiative. Multiple instances of Tailwind cannot stack.",
     "Contest Type": "Smart",
     "Contest Effect": "Saving Grace",
@@ -8176,7 +8177,7 @@
     "Damage Base": "8",
     "Class": "Physical",
     "Range": "Melee, 1 Target",
-    "Effect": "If the user's last attack failed or missed, this Move is DB 15 (4d10+10 / 45) instead.",
+    "Effect": "If the user's last attack failed or missed, this Move is DB 15 (4d10+20 / 45) instead.",
     "Contest Type": "Cool",
     "Contest Effect": "Seen Nothing Yet"
   },
@@ -8597,7 +8598,7 @@
     "AC": "2",
     "Damage Base": "4",
     "Class": "Special",
-    "Range": "6, Ranged Blast 3",
+    "Range": "6, Ranged Blast 3, [[keyword:Wind]]",
     "Effect": "Small or Medium targets in the central square of the blast are not hit. Twister [[status:Flinch]](Flinches) the target on 18-20 during Accuracy Check. Any Pokémon Airborne as a result of Fly or [[move:Sky Drop]] above the Blast are hit, ignoring range, and Twister has a Damage Base of 8 against those targets instead.",
     "Contest Type": "Cool",
     "Contest Effect": "Steady Performance"
@@ -8890,7 +8891,7 @@
     "Frequency": "Scene x2",
     "AC": "2",
     "Class": "Status",
-    "Range": "Line 6",
+    "Range": "Line 6, [[keyword:Wind]]",
     "Effect": "All targets are pushed X meters, where X is 8 minus their weight class. If the Line targets into a Smokescreen, the smoke is dispersed. All hazards in the Whirlwind are destroyed.",
     "Contest Type": "Smart",
     "Contest Effect": "Big Show"
@@ -8945,7 +8946,7 @@
     "AC": "5",
     "Damage Base": "10",
     "Class": "Special",
-    "Range": "6, Ranged Blast 3, [[keyword:Smite]]",
+    "Range": "6, Ranged Blast 3, [[keyword:Smite]], [[keyword:Wind]]",
     "Effect": "The target is [[status:Paralysis]](Paralyzed) on a 15+.",
     "Contest Type": "Cool",
     "Contest Effect": "Unsettling"
