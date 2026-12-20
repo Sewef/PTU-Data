@@ -872,7 +872,7 @@ function renderEvolutionList(evos, base, depth = 0) {
   const current = getFullSpeciesName(base).toLowerCase();
 
   const items = evos.map(e => {
-    const stade = e?.Stade ?? "";
+    const stade = e?.Stage ?? "";
     const species = e?.Species ?? "";
     const form = e?.Form ?? "";
     const fullSpecies = form ? `${species} (${form})` : species;
@@ -1480,7 +1480,7 @@ function getPokemonEvolutionStage(p) {
   const stages = p.Evolution;
   for (const stage of stages) {
     if (stage.Species === species) {
-      return stage.Stade || null;
+      return stage.Stage || null;
     }
   }
   return null;
@@ -1490,7 +1490,7 @@ function getPokemonIsLastEvolution(p) {
   if (!p || !Array.isArray(p.Evolution)) return false;
   const stages = p.Evolution;
   if (stages.length === 0) return false;
-  const lastStage = stages[stages.length - 1].Stade;
+  const lastStage = stages[stages.length - 1].Stage;
   const currentStage = getPokemonEvolutionStage(p);
   return currentStage === lastStage;
 }
