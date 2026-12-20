@@ -185,7 +185,7 @@
       {
         "Name": "Medicine Case",
         "Price": 400,
-        "Effect": "A Medicine Case may be filled with an Antidote, Paralyze Heal, Burn Heal, Ice Heal, Awakening or Full Heal. This consumes the used item. When a Pokémon is recalled into a Poké Ball with a filled Medicine Case, the item is automatically used on the Pokémon. Filling a Medicine Case is an Standard Action. Medicine Cases may be refilled multiple times but may only have one sort of consumable in them at a time.",
+        "Effect": "A Medicine Case may be filled with an Antidote, Paralyze Heal, Burn Heal, Ice Heal, Awakening or Full Heal. This consumes the used item. When a Pokémon is recalled into a Poké Ball with a filled Medicine Case, the item is automatically used on the Pokémon. Filling a Medicine Case is a Standard Action. Medicine Cases may be refilled multiple times but may only have one sort of consumable in them at a time.",
         "Source": "Do Porygon Dream of Mareep"
       },
       {
@@ -222,7 +222,7 @@
       {
         "Name": "Bait Attachment",
         "Price": 300,
-        "Effect": "These attachments afix a piece of bait to the triggering device of a Poké Ball. When the bait is taken, the attachment automatically triggers a capture attempt along with any effect that would be caused by a Poké Ball Cases.",
+        "Effect": "These attachments affix a piece of bait to the triggering device of a Poké Ball. When the bait is taken, the attachment automatically triggers a capture attempt along with any effect that would be caused by a Poké Ball Case.",
         "Source": "Do Porygon Dream of Mareep"
       },
       {
@@ -446,7 +446,7 @@
       {
         "Name": "White Light",
         "Price": 800,
-        "Effect": "So named for the soft white glow the liquid gives off, White Light is a crude “truth serum”. It is slow-acting, taking upwards of an hour to take fulleffect on a victim. The victim becomes more suggestible and gullible. All of their Guile, Intuition, and Focus Checks made during an interrogation are subject to a -5 penalty.",
+        "Effect": "So named for the soft white glow the liquid gives off, White Light is a crude “truth serum”. It is slow-acting, taking upwards of an hour to take full effect on a victim. The victim becomes more suggestible and gullible. All of their Guile, Intuition, and Focus Checks made during an interrogation are subject to a -5 penalty.",
         "Source": "Do Porygon Dream of Mareep"
       }
     ]
@@ -1061,7 +1061,7 @@
       {
         "Name": "Sleeping Bag",
         "Effect": "A standard sleeping bag.",
-        "Price": "₽1000 (Single) or 1800 (Double)"
+        "Price": "₽1000 (Single) or ₽1800 (Double)"
       },
       {
         "Name": "Tents",
@@ -1148,11 +1148,11 @@
     "Book Item Mechanics": [
       {
         "Name": "Book Item Mechanics",
-        "Description": "Books hold knowledge, and knowledge is power! Books are Items associated with Education Skills that can be used during Extended Actions to Drain your AP to receive certain benefits.\nAfter half an hour of study, you can Drain 1 AP to gain the benefits of one Rank of a Book , if you meet the prerequisite Skill for that Book’s Rank. Ranks in an individual book must be gained sequentially (e.g. you must have the Novice Rank effect to gain the the Expert Rank effect).\nThe benefits from a Book last until an Extended Rest is taken; when an Extended Rest is taken, you may choose to renew any Drain previously held from Books and continue to gain the effects.\nBooks generally cost ₽1000, but we are still looking at how to best price them. Give us feedback!",
+        "Description": "Books hold knowledge, and knowledge is power! Books are Items associated with Education Skills that can be used during Extended Actions to Drain your AP to receive certain benefits.\nAfter half an hour of study, you can Drain 1 AP to gain the benefits of one Rank of a Book, if you meet the prerequisite Skill for that Book’s Rank. Ranks in an individual book must be gained sequentially (e.g. you must have the Novice Rank effect to gain the Expert Rank effect).\nThe benefits from a Book last until an Extended Rest is taken; when an Extended Rest is taken, you may choose to renew any Drain previously held from Books and continue to gain the effects.\nBooks generally cost ₽1000, but we are still looking at how to best price them. Give us feedback!",
         "Source": "Erratum May 2015"
       }
     ],
-    "General Eduction Books": [
+    "General Education Books": [
       {
         "Name": "Study Manual",
         "Description": "A Study Manual is always assigned to a single Skill and covers a specific narrow field that can be taken as a Skill Stunt. A list of examples is provided.",
@@ -1165,7 +1165,7 @@
         "Name": "The Joy of Cooking",
         "Description": "A cookbook for novice and experienced chefs alike.",
         "Rank 1 - Novice General Education": "Your material costs for crafting Food Items of any variety are reduced by 10%.",
-        "Rank 2 - Expert General Education": "Meal and Refreshment you create cause whoever eats them to gain a Tick of Hit Points.",
+        "Rank 2 - Expert General Education": "Meals and Refreshments you create cause whoever eats them to gain a Tick of Hit Points.",
         "Source": "Erratum May 2015"
       },
       {
@@ -1323,7 +1323,7 @@
       },
       {
         "Name": "Gas Mask",
-        "Effect": "Gas Masks are invaluable equipment when trying to breathe in toxic environments or heavy smoke. They not only let you breathe through environmental toxins or smoke, but you become immune to the Moves Rage Powder, Poison Gas, Poisonpowder, Sleep Powder, Smog, Smokescreen, Spore, Stun Spore, and Sweet Scent.",
+        "Effect": "Gas Masks are invaluable equipment when trying to breathe in toxic environments or heavy smoke. They not only let you breathe through environmental toxins or smoke, but you become immune to the Moves Rage Powder, Poison Gas, Poison Powder, Sleep Powder, Smog, Smokescreen, Spore, Stun Spore, and Sweet Scent.",
         "Price": 1500
       },
       {
@@ -1397,7 +1397,7 @@
       },
       {
         "Name": "Wonder Launcher",
-        "Effect": "This strange and complicated two-handed machine can only be used by those that have an Expert-Level Medicine or Technology Education Skill. The wielder can spend 1 AP to activate it, and apply an X-Item at a Pokémon within 8 meters. X-Items applied through the Wonder Launcher do not cause the target to forfeit any actions. Items combined by a Researcher may be used in the Wonder Launcher, and do not cause the target to forfeit any actions even if they are also a Restorative. Wonder Launchers cost ₽10,000 or more.",
+        "Effect": "This strange and complicated two-handed machine can only be used by those that have an Expert-Level Medicine or Technology Education Skill. The wielder can spend 1 AP to activate it, and apply an X-Item to a Pokémon within 8 meters. X-Items applied through the Wonder Launcher do not cause the target to forfeit any actions. Items combined by a Researcher may be used in the Wonder Launcher, and do not cause the target to forfeit any actions even if they are also a Restorative. Wonder Launchers cost ₽10,000 or more.",
         "Price": 10000
       }
     ],
@@ -2275,7 +2275,7 @@
     "Technology Levels": [
       {
         "Name": "Technology Levels",
-        "Description": "Of course, this book wouldn’t try to claim all of these items are appropriate for all sci-fi campaigns. The staggering variation in genres calls for separating items and equipment by tech level so GMs and players have a sense for whether a particular piece of technology is appropriate for their campaign. the tech levels described below aren’t meant to be hard and fast rules but instead general guidelines.\nModern Age: This category covers gear that is plausible to acquire in modern times. For GMs intending only to add a little sci-fi to their campaign, all of these items would be appropriate.\nRobotic Age: Commercial robotics have taken off, space travel is more common, and colonization of the solar system is underway. Most items will fall into this category, and even modern campaigns might borrow selected items from this tech level. All Pokébots will also fall under this tech level.\nTranshuman Age: Despite the name, this doesn’t necessarily imply the ultratech of many transhuman sci-fi works but simply the age when technology to surpass human limits becomes more viable, including much in the way of biotech and virtual reality technology. All cybernetic augmentations fall under this tech level.\nGalactic Age: Civilization spans the stars, and space travel is ubiquitous. Galactic level tech can verge on the fantastical and be mistaken for magic. It is appropriate for very high tech soft sci-fi campaigns.\nGenre Tech: This category is for genre-specific items and equipment that don’t fit neatly into tech levels.",
+        "Description": "Of course, this book wouldn’t try to claim all of these items are appropriate for all sci-fi campaigns. The staggering variation in genres calls for separating items and equipment by tech level so GMs and players have a sense for whether a particular piece of technology is appropriate for their campaign. The tech levels described below aren’t meant to be hard and fast rules but instead general guidelines.\nModern Age: This category covers gear that is plausible to acquire in modern times. For GMs intending only to add a little sci-fi to their campaign, all of these items would be appropriate.\nRobotic Age: Commercial robotics have taken off, space travel is more common, and colonization of the solar system is underway. Most items will fall into this category, and even modern campaigns might borrow selected items from this tech level. All Pokébots will also fall under this tech level.\nTranshuman Age: Despite the name, this doesn’t necessarily imply the ultratech of many transhuman sci-fi works but simply the age when technology to surpass human limits becomes more viable, including much in the way of biotech and virtual reality technology. All cybernetic augmentations fall under this tech level.\nGalactic Age: Civilization spans the stars, and space travel is ubiquitous. Galactic level tech can verge on the fantastical and be mistaken for magic. It is appropriate for very high tech soft sci-fi campaigns.\nGenre Tech: This category is for genre-specific items and equipment that don’t fit neatly into tech levels.",
         "Source": "Do Porygon Dream of Mareep"
       }
     ],
