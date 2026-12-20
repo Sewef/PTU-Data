@@ -827,7 +827,7 @@
     "damageClass": "Physical",
     "range": "Melee, Dash, Pass",
     "effects": "Burns all legal targets on 15+.",
-    "contestType": "Beautiful",
+    "contestType": "Beauty",
     "contestEffect": "Catching Up",
     "critsOn": null
   },
@@ -1450,7 +1450,7 @@
     "damageBase": 11,
     "damageClass": "Special",
     "range": "6, 1 Target or Burst 1",
-    "effects": "The user adds half their Defense Stat to Clanging Scale's Damage Roll. After the Move is resolved, the user's Defense is lowered by 1 CS.",
+    "effects": "The user adds half their Defense Stat to Clanging Scales' Damage Roll. After the Move is resolved, the user's Defense is lowered by 1 CS.",
     "contestType": "Cool",
     "contestEffect": "Good Show!",
     "critsOn": null
@@ -3699,7 +3699,7 @@
     "damageBase": 4,
     "damageClass": "Physical",
     "range": "Melee, 1 Target, Slice",
-    "effects": "If Fury Cutter is used successfully and consecutively on the same target, the Damage Base is increased by +4 to a maximum of 16. For example, the first hit would have a DB of 4; the second hit a DB of 8; the third hit a DB of 12; the fourth and further hits a DB of 16. If Fury Cuter misses or fails to damage its target, its Damage Base resets.",
+    "effects": "If Fury Cutter is used successfully and consecutively on the same target, the Damage Base is increased by +4 to a maximum of 16. For example, the first hit would have a DB of 4; the second hit a DB of 8; the third hit a DB of 12; the fourth and further hits a DB of 16. If Fury Cutter misses or fails to damage its target, its Damage Base resets.",
     "contestType": "Cool",
     "contestEffect": "Reliable",
     "critsOn": null
@@ -3985,7 +3985,7 @@
     "damageBase": 8,
     "damageClass": "Physical",
     "range": "6, 1 Target",
-    "effects": "The target's Defense is lowered by 1 CS. Once a Scene, if area is Warped, you may have Grav Apple's Damage Base be 12 instead (3d12+10 / 30).",
+    "effects": "The target's Defense is lowered by 1 CS. Once a Scene, if the area is Warped, you may have Grav Apple's Damage Base be 12 instead (3d12+10 / 30).",
     "contestType": "Smart",
     "contestEffect": "Excitement",
     "critsOn": null
@@ -5129,7 +5129,7 @@
     "damageBase": 8,
     "damageClass": "Physical",
     "range": "Melee, 1 Target",
-    "effects": "If the user has lost CS from a source other than itself since the end of its last turn, Lash Out is instead DB 15 (4d10 + 20 / 45). Any given foe may be the target of this increased damage only once per Scene.",
+    "effects": "If the user has lost CS from a source other than itself since the end of its last turn, Lash Out is instead DB 15 (4d10+20 / 45). Any given foe may be the target of this increased damage only once per Scene.",
     "contestType": "Smart",
     "contestEffect": "Reliable",
     "critsOn": null
@@ -5155,7 +5155,7 @@
     "damageBase": 10,
     "damageClass": "Physical",
     "range": "4, 1 Target",
-    "effects": "This Move gains additional Effects depending on the number of allies that have Fainted this Scene. These Effects are cumulative. 1: The target is Flinched on 15+. 2: The target is Cursed on 17+. 3: This Move gains Smite. Once per Scene, this Move may Deal damage of a Type of any of the Fainted allies instead of Ghost. This does not affect whether this Move gains STAB or not.",
+    "effects": "This Move gains additional Effects depending on the number of allies that have Fainted this Scene. These Effects are cumulative. 1: The target is Flinched on 15+. 2: The target is Cursed on 17+. 3: This Move gains Smite. Once per Scene, this Move may deal damage of a Type of any of the Fainted allies instead of Ghost. This does not affect whether this Move gains STAB or not.",
     "contestType": null,
     "contestEffect": null,
     "critsOn": null
@@ -5415,7 +5415,7 @@
     "damageBase": "",
     "damageClass": "Status",
     "range": "Self",
-    "effects": "The user regains hit points equal to 50% of its Hit Point total, cures all of its Status conditions, and gains +2 Evasion.",
+    "effects": "The user regains Hit Pointss equal to 50% of its Hit Point total, cures all of its Status conditions, and gains +2 Evasion.",
     "contestType": "Beauty",
     "contestEffect": "Reflective Appeal",
     "critsOn": null
@@ -5636,7 +5636,7 @@
     "damageBase": "",
     "damageClass": "Status",
     "range": "Self, Interrupt, Shield, Trigger",
-    "effects": "If the user or an adjacent ally is hit by a damaging attack, the user may use Mat Block. The attack instead does not hit any targets, and it deals no damage and no has effects. You may only use Mat Block during the first round of an encounter.",
+    "effects": "If the user or an adjacent ally is hit by a damaging attack, the user may use Mat Block. The attack instead does not hit any targets, and it deals no damage and has no effects. You may only use Mat Block during the first round of an encounter.",
     "contestType": "Tough",
     "contestEffect": "Reflective Appeal",
     "critsOn": null
@@ -6065,7 +6065,7 @@
     "damageBase": "",
     "damageClass": "Status",
     "range": "Self, Healing",
-    "effects": "The user regains Hit Points equal to half of its full Hit Point value. If it is Sunny, the user gains 2/3 of its full Hit Point value. If it is Rainy, Sand Storming or Hailing the user gains 1/4 of their full Hit Point value.",
+    "effects": "The user regains Hit Points equal to half of its full Hit Point value. If it is Sunny, the user gains 2/3 of its full Hit Point value. If it is Rainy, Sandstorming or Hailing the user gains 1/4 of their full Hit Point value.",
     "contestType": "Beauty",
     "contestEffect": "Reflective Appeal",
     "critsOn": null
@@ -6078,7 +6078,7 @@
     "damageBase": "",
     "damageClass": "Status",
     "range": "Self",
-    "effects": "The user regains Hit Points equal to half of its full Hit Point value. If it is Sunny, the user gains 2/3 of its full Hit Point value. If it is Rainy, Sand Storming or Hailing the user gains 1/4 of their full Hit Point value.",
+    "effects": "The user regains Hit Points equal to half of its full Hit Point value. If it is Sunny, the user gains 2/3 of its full Hit Point value. If it is Rainy, Sandstorming or Hailing the user gains 1/4 of their full Hit Point value.",
     "contestType": "Beauty",
     "contestEffect": "Reflective Appeal",
     "critsOn": null
@@ -6104,7 +6104,7 @@
     "damageBase": 7,
     "damageClass": "Special",
     "range": "6, 1 Target",
-    "effects": "Once a Scene, if the target has a Status Affliction, you may have this Move's Move's Damage Base be 13 instead (4d10+10 / 35).",
+    "effects": "Once a Scene, if the target has a Status Affliction, you may have this Move's Damage Base be 13 instead (4d10+10 / 35).",
     "contestType": "Smart",
     "contestEffect": "Incentives",
     "critsOn": null
@@ -6143,7 +6143,7 @@
     "damageBase": 6,
     "damageClass": "Special",
     "range": "3, 1 Target",
-    "effects": "The target's Speed is lowed by -1 Combat Stage.",
+    "effects": "The target's Speed is lowered by -1 Combat Stage.",
     "contestType": "Tough",
     "contestEffect": "Desperation",
     "critsOn": null
@@ -6507,7 +6507,7 @@
     "damageBase": 8,
     "damageClass": "Versatile",
     "range": "Melee, 1 Target, Versatile, Spirit Surge",
-    "effects": "If the user, target, an Attached Commander or a pokemon Grappled by the user has a Food Buff, you may consume one of those Buffs (ignoring its normal trigger condition), gain its effects, and this attack is one step more effective. The target cannot activate Food Buffs in response to this Move.",
+    "effects": "If the user, target, an Attached Commander or a Pokémon Grappled by the user has a Food Buff, you may consume one of those Buffs (ignoring its normal trigger condition), gain its effects, and this attack is one step more effective. The target cannot activate Food Buffs in response to this Move.",
     "contestType": null,
     "contestEffect": null,
     "critsOn": null
@@ -6923,7 +6923,7 @@
     "damageBase": "",
     "damageClass": "Status",
     "range": "6, 1 Target, Interrupt, Powder",
-    "effects": "The target is dusted with a Coat of flammable powder. If it uses a damaging Fire-Type attack, the attack is negated and instad creates a Blast 3 centered on itself as the powder explodes, and the Coat is removed. All targets within the Blast take damage equal to what the user of the Fire-Type attack would roll for the damage of their attack. This damage is Typeless or Fire-Type, whichever would be more effective.",
+    "effects": "The target is dusted with a Coat of flammable powder. If it uses a damaging Fire-Type attack, the attack is negated and instead creates a Blast 3 centered on itself as the powder explodes, and the Coat is removed. All targets within the Blast take damage equal to what the user of the Fire-Type attack would roll for the damage of their attack. This damage is Typeless or Fire-Type, whichever would be more effective.",
     "contestType": "Beauty",
     "contestEffect": "Sabotage",
     "critsOn": null
@@ -7261,7 +7261,7 @@
     "damageBase": 8,
     "damageClass": "Special",
     "range": "4, 1 Target",
-    "effects": "When calculating damage, the target subtracts their Defense from Psyshock's damage instead of their Special Defense. Psyshock is still otherwise Special ( Special Evasion is used to avoid it, Mirror Coat can reflect it, etc. )",
+    "effects": "When calculating damage, the target subtracts their Defense from Psyshock's damage instead of their Special Defense. Psyshock is still otherwise Special (Special Evasion is used to avoid it, Mirror Coat can reflect it, etc. )",
     "contestType": "Smart",
     "contestEffect": "Incentives",
     "critsOn": null
@@ -7404,7 +7404,7 @@
     "damageBase": 6,
     "damageClass": "Physical",
     "range": "Melee, 1 Target, Spirit Surge",
-    "effects": "The user becomes Enraged. Until the end of the user's next turn, if the user is Enraged, the user gains +1 Attack Combat Stage whenever they are damaged by an Damaging Move or Attack.",
+    "effects": "The user becomes Enraged. Until the end of the user's next turn, if the user is Enraged, the user gains +1 Attack Combat Stage whenever they are damaged by a Damaging Move or Attack.",
     "contestType": "Cool",
     "contestEffect": "Get Ready!",
     "critsOn": null
@@ -7989,7 +7989,7 @@
     "damageBase": 4,
     "damageClass": "Physical",
     "range": "4, 1 Target",
-    "effects": "The target becomes Lightly Salted as a Volatile Affliction. While Lightly Salted, they lose 1 Tick of HP at the beginning of each of their turns. Water and Steel-Type Pokemon hit by Salt Cure lose 2 Ticks of HP instead.",
+    "effects": "The target becomes Lightly Salted as a Volatile Affliction. While Lightly Salted, they lose 1 Tick of HP at the beginning of each of their turns. Water and Steel-Type Pokémon hit by Salt Cure lose 2 Ticks of HP instead.",
     "contestType": null,
     "contestEffect": null,
     "critsOn": null
@@ -8028,7 +8028,7 @@
     "damageBase": 10,
     "damageClass": "Special",
     "range": "6, Ranged Blast 3, Smite, Wind",
-    "effects": "The target is Burned on a 15+",
+    "effects": "The target is Burned on a 15+.",
     "contestType": "Tough",
     "contestEffect": "Unsettling",
     "critsOn": null
@@ -8158,7 +8158,7 @@
     "damageBase": 8,
     "damageClass": "Special",
     "range": "Melee, 1 Target, Slice",
-    "effects": "When calculating damage, the target subtracts their Defense from Secret Sword's damage instead of their Special Defense. Secret Sword is still otherwise Special ( Special Evasion is used to avoid it, Mirror Coat can reflect it, etc. ).",
+    "effects": "When calculating damage, the target subtracts their Defense from Secret Sword's damage instead of their Special Defense. Secret Sword is still otherwise Special (Special Evasion is used to avoid it, Mirror Coat can reflect it, etc. ).",
     "contestType": "Cool",
     "contestEffect": "Steady Performance",
     "critsOn": null
@@ -8340,7 +8340,7 @@
     "damageBase": 9,
     "damageClass": "Special",
     "range": "6, 1 Target",
-    "effects": "This attack uses the highest of the user's Attack or Special Attack Stat, though this does not change the Class of the Move. In addition, if the target's Defense is lower than its Special Defense, this attack targets Defense, becoming a Physical Move. The target is poisoned on a 17+.",
+    "effects": "This attack uses the highest of the user's Attack or Special Attack Stat, though this does not change the Class of the Move. In addition, if the target's Defense is lower than its Special Defense, this attack targets Defense, becoming a Physical Move. The target is Poisoned on a 17+.",
     "contestType": "Smart",
     "contestEffect": "Seen Nothing Yet",
     "critsOn": null
@@ -8418,7 +8418,7 @@
     "damageBase": "",
     "damageClass": "Status",
     "range": "Self",
-    "effects": "The user regains Hit Points equal to half of its full Hit Point value. If it is Sand Storming, the user gains 2/3 of its full Hit Point value instead. If it is Sunny, Rainy or Hailing the user gains 1/4 of their full Hit Point value instead.",
+    "effects": "The user regains Hit Points equal to half of its full Hit Point value. If it is Sandstorming, the user gains 2/3 of its full Hit Point value instead. If it is Sunny, Rainy or Hailing the user gains 1/4 of their full Hit Point value instead.",
     "contestType": "Tough",
     "contestEffect": "Reflective Appeal",
     "critsOn": null
@@ -8886,7 +8886,7 @@
     "damageBase": "",
     "damageClass": "Special",
     "range": "8, 1 Target",
-    "effects": "Sonic Boom causes the target to lose 15 Hit Points. Sonic Boom is Special and interacts with other moves and effects as such ( Special Evasion may be applied to avoid it, Mirror Coat can reflect it, etc. )",
+    "effects": "Sonic Boom causes the target to lose 15 Hit Points. Sonic Boom is Special and interacts with other moves and effects as such (Special Evasion may be applied to avoid it, Mirror Coat can reflect it, etc. )",
     "contestType": "Cool",
     "contestEffect": "Steady Performance",
     "critsOn": null
@@ -9146,7 +9146,7 @@
     "damageBase": 10,
     "damageClass": "Special",
     "range": "6, Ranged Blast 3, Smite, Wind",
-    "effects": "If the user is not in Therian Forme, the user has each of its stats raised by +1 CS on a 16+. If the user is in Therian Form, the target has each of its stats lowered by -1 CS on a 16+.",
+    "effects": "If the user is not in Therian Forme, the user has each of its stats raised by +1 CS on a 16+. If the user is in Therian Forme, the target has each of its stats lowered by -1 CS on a 16+.",
     "contestType": "Cute",
     "contestEffect": "Desperation",
     "critsOn": null
@@ -9315,7 +9315,7 @@
     "damageBase": 2,
     "damageClass": "Special",
     "range": "10, 1 Target",
-    "effects": "For every Combat Stage the user has above 0, add +2 to Stored Power's Damage Base, up to a maximum of DB20.",
+    "effects": "For every Combat Stage the user has above 0, add +2 to Stored Power's Damage Base, up to a maximum of DB 20.",
     "contestType": "Tough",
     "contestEffect": "Incentives",
     "critsOn": null
@@ -9341,7 +9341,7 @@
     "damageBase": 9,
     "damageClass": "Special",
     "range": "Burst 1",
-    "effects": "The target is confused on 17+.",
+    "effects": "The target is Confused on 17+.",
     "contestType": "Beauty",
     "contestEffect": "Good Show!",
     "critsOn": null
@@ -9640,7 +9640,7 @@
     "damageBase": "",
     "damageClass": "Status",
     "range": "Burst 2, Friendly",
-    "effects": "Targets hit by Sweet Scent gain a -2 Penalty to Evasion. (Total Evasion may not be lowered to a negative value. )",
+    "effects": "Targets hit by Sweet Scent gain a -2 Penalty to Evasion. (Total Evasion may not be lowered to a negative value.)",
     "contestType": "Cute",
     "contestEffect": "Excitement",
     "critsOn": null
@@ -9705,7 +9705,7 @@
     "damageBase": "",
     "damageClass": "Status",
     "range": "Self, Healing",
-    "effects": "The user regains Hit Points equal to half of its full Hit Point value. If it is Sunny, the user gains 2/3 of its full Hit Point value instead. If it is Rainy, Sand Storming or Hailing the user gains 1/4 of their full Hit Point value instead.",
+    "effects": "The user regains Hit Points equal to half of its full Hit Point value. If it is Sunny, the user gains 2/3 of its full Hit Point value instead. If it is Rainy, Sandstorming or Hailing the user gains 1/4 of their full Hit Point value instead.",
     "contestType": "Smart",
     "contestEffect": "Reflective Appeal",
     "critsOn": null
@@ -10082,7 +10082,7 @@
     "damageBase": 7,
     "damageClass": "Physical",
     "range": "Melee, 1 Target",
-    "effects": "Thunder Fang Paralyzes or Flinches on 18- 19 during Accuracy Check; flip a coin to determine whether the foe gets Paralyzed or Flinches. On 20 during Accuracy Check, the foe is Paralyzed and Flinched.",
+    "effects": "Thunder Fang Paralyzes or Flinches on 18-19 during Accuracy Check; flip a coin to determine whether the foe gets Paralyzed or Flinches. On 20 during Accuracy Check, the foe is Paralyzed and Flinched.",
     "contestType": "Smart",
     "contestEffect": "Steady Performance",
     "critsOn": null
