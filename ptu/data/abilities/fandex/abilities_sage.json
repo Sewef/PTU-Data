@@ -6,13 +6,13 @@
   },
   {
     "Name": "Allure",
-    "Frequency": "At-Will – Swift Action",
+    "Frequency": "At-Will — Swift Action",
     "Target": "Pokémon or Trainer of the opposite gender within 5 meters",
     "Effect": "Lower the target’s Evasion by 1. You may target a specific foe only once per Scene with Allure."
   },
   {
     "Name": "Brave Heart",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "A foe within 5 meters uses a Move or Ability to raise its Combat Stages",
     "Effect": "The user’s Attack raises by the same number of Combat Stages granted by the opponent’s Move or Ability."
   },
@@ -23,13 +23,13 @@
   },
   {
     "Name": "Content",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user ends its turn without having used a Physical or Special Attack",
     "Effect": "The user gains a tick of Temporary Hit Points."
   },
   {
     "Name": "Conundrum",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user is hit with a Melee Attack",
     "Effect": "The attacking foe becomes [[status:Confusion]](Confused)."
   },
@@ -45,7 +45,7 @@
   },
   {
     "Name": "Feedback",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user is hit by a damaging non-Melee Attack",
     "Effect": "The attacker loses Hit Points equal to a Tick of Hit Points."
   },
@@ -71,13 +71,13 @@
   },
   {
     "Name": "Mooch",
-    "Frequency": "Scene x2 – Free Action",
+    "Frequency": "Scene x2 — Free Action",
     "Trigger": "An adjacent Trainer or Pokémon turns in a Digestion Buff",
     "Effect": "The user also gains the effects of that Buff. "
   },
   {
     "Name": "Orbital Tide",
-    "Frequency": "Scene x3 – Free Action",
+    "Frequency": "Scene x3 — Free Action",
     "Effect": "The Field is treated as Warped for one full round."
   },
   {
@@ -92,12 +92,12 @@
   },
   {
     "Name": "Pollution",
-    "Frequency": "Scene x3 – Free Action",
+    "Frequency": "Scene x3 — Free Action",
     "Effect": "The Weather changes to Acid Rain for one full round. Bonus: The user is immune to Hit Point loss from Acid Rain."
   },
   {
     "Name": "Psych Out",
-    "Frequency": "At-Will – Swift Action",
+    "Frequency": "At-Will — Swift Action",
     "Target": "Pokémon or Trainer within 5 meters",
     "Effect": "Lower the target’s Special Attack by 1 Combat Stage. You may target a specific foe only once per Scene with Psych Out."
   },
@@ -108,13 +108,13 @@
   },
   {
     "Name": "Scavenger",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user’s damaging attack causes a foe to Faint",
     "Effect": "The user removes one Injury from themselves and gains Hit Points equal to 25% of their Max Hit Points."
   },
   {
     "Name": "Siphon",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user hits with a single-target damaging Attack that does not restore Hit Points",
     "Effect": "After the target takes damage, the user gains Hit Points equal to half of the damage they dealt to the target. This effect triggers [[ability:Liquid Ooze]]."
   },
@@ -130,12 +130,12 @@
   },
   {
     "Name": "Sunbathe",
-    "Frequency": "Daily x5 – Swift Action",
+    "Frequency": "Daily x5 — Swift Action",
     "Effect": "The user gains a Tick of Hit Points. Sunbathe may only be used while the user is under 50% Hit Points or in Sunny Weather."
   },
   {
     "Name": "Team Player",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "An ally within 3m gains one or more Combat Stages from a Move or Ability",
     "Effect": "The Ally gains an additional Combat Stage in one of the stats that a Combat Stage was gained in, and the user gains a Combat Stage in the same stat as the additional one that was granted to the ally."
   }

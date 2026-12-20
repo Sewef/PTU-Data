@@ -112,7 +112,7 @@
               {
                 "Name": "Reckless Advance",
                 "Tags": "[Orders][Stratagem]",
-                "Frequency": "Bind 2 AP – Standard Action",
+                "Frequency": "Bind 2 AP — Standard Action",
                 "Target": "Your Pokémon",
                 "Effect": "While this Feature is Bound, increase the damage rolls of the target's damaging melee attacks by +8, and these attacks [[status:Tripped]](Trip) targets on Accuracy Rolls of 18+. When the target of [[feature:Reckless Advance]] hits with a damaging melee attack, they become [[status:Vulnerable]] for one full round.",
                 "Source": "Core"
@@ -120,7 +120,7 @@
               {
                 "Name": "Strike Again!",
                 "Tags": "[Orders]",
-                "Frequency": "Scene – Standard Action",
+                "Frequency": "Scene — Standard Action",
                 "Target": "Your Pokémon",
                 "Effect": "The target may immediately take an additional Standard Action to use an At-Will attack.",
                 "Source": "Core"
@@ -138,7 +138,7 @@
               {
                 "Name": "Trick Shot",
                 "Tags": "[Orders][Stratagem]",
-                "Frequency": "Bind 2 AP – Standard Action",
+                "Frequency": "Bind 2 AP — Standard Action",
                 "Target": "Your Pokémon",
                 "Effect": "While this Feature is Bound, decrease the Accuracy Roll of the target's damaging ranged attacks by -2. The Critical Hit range of those attacks is increased by +3. This Feature does not affect Moves without an AC value.",
                 "Source": "Core"
@@ -146,7 +146,7 @@
               {
                 "Name": "Long Shot",
                 "Tags": "[Orders]",
-                "Frequency": "Scene x2 – Standard Action",
+                "Frequency": "Scene x2 — Standard Action",
                 "Target": "Your Pokémon",
                 "Effect": "The target's damaging ranged attacks have their range doubled until the end of their next turn, and deal X additional damage. X is equal to the distance in meters that the attack traveled. [[feature:Long Shot]] does not increase the size of area of effect attacks. If attacks altered by [[feature:Long Shot]] are Critical Hits, add the value of the Damage Dice Roll an additional time to the total damage.",
                 "Source": "Core"
@@ -164,7 +164,7 @@
               {
                 "Name": "Capricious Whirl",
                 "Tags": "[Orders][Stratagem]",
-                "Frequency": "Bind 2 AP – Standard Action",
+                "Frequency": "Bind 2 AP — Standard Action",
                 "Target": "Your Pokémon",
                 "Effect": "While this Feature is Bound, the target has a +3 bonus to its Evasion but deals 5 less damage with all damaging attacks.",
                 "Source": "Core"
@@ -172,7 +172,7 @@
               {
                 "Name": "Dazzling Dervish",
                 "Tags": "[Orders]",
-                "Frequency": "Scene x2 – Standard Action",
+                "Frequency": "Scene x2 — Standard Action",
                 "Target": "Your Pokémon",
                 "Effect": "Until the end of their next turn, the target adds their non-stat Evasion to their Movement Capabilities and whenever they attack a foe or Shift through a square occupied by a foe, that foe suffers a -3 penalty to all rolls until the end of their next turn. This effect may only affect a foe once per round.",
                 "Source": "Core"
@@ -190,7 +190,7 @@
               {
                 "Name": "Brace for Impact",
                 "Tags": "[Orders][Stratagem]",
-                "Frequency": "Bind 2 AP – Standard Action",
+                "Frequency": "Bind 2 AP — Standard Action",
                 "Target": "Your Pokémon",
                 "Effect": "While this Feature is Bound, once a round, when the target uses a self-targeting Status Move, they may gain 5 Damage Reduction until the end of their next turn. They may also activate this effect as a Standard Action.",
                 "Source": "Core"
@@ -198,7 +198,7 @@
               {
                 "Name": "Sentinel Stance",
                 "Tags": "[Orders]",
-                "Frequency": "Scene x2 – Standard Action",
+                "Frequency": "Scene x2 — Standard Action",
                 "Target": "Your Pokémon",
                 "Effect": "Until the end of your next turn, the target may attempt to Intercept attacks for allies as a Shift Action. If they do so, they gain 10 Damage Reduction against the attack. If the target is also under the effect of [[feature:Brace for Impact]], they may gain 5 Damage Reduction from it as if they had used a self-targeting Status Move.",
                 "Source": "Core"
@@ -216,7 +216,7 @@
               {
                 "Name": "Pinpoint Strike",
                 "Tags": "[Orders][Stratagem]",
-                "Frequency": "Bind 2 AP – Standard Action",
+                "Frequency": "Bind 2 AP — Standard Action",
                 "Target": "Your Pokémon",
                 "Effect": "Increase the Accuracy and Effect Range of the target's damaging attacks by +2. These attacks deal 5 less damage, before applying weakness and resistance.",
                 "Source": "Core"
@@ -224,7 +224,7 @@
               {
                 "Name": "Perfect Aim",
                 "Tags": "[Orders]",
-                "Frequency": "Scene x2 – Standard Action",
+                "Frequency": "Scene x2 — Standard Action",
                 "Target": "Your Pokémon",
                 "Effect": "The next damaging attack the target performs before the end of your next turn automatically hits and ignores Defensive Abilities but deals damage as if it were resisted one step further than normal. You may still roll to trigger any Effect Ranges or Critical Hits. All targets of the attack may not activate any Blessings in response, and the attack may not be Intercepted or avoided in any way (ex: with [[ability:Dodge]], [[keyword:Shield]] Moves, etc).",
                 "Source": "Core"
@@ -556,13 +556,13 @@
               },
               {
                 "Name": "Devitalizing Throw",
-                "Frequency": "1 AP – Free Action",
+                "Frequency": "1 AP — Free Action",
                 "Trigger": "A Pokémon escapes from a Poké Ball you threw",
                 "Effect": "Choose One Effect: The triggering target becomes [[status:Slowed]]; the triggering target loses one Combat Stage in a Stat of your choice; or the triggering target suffers a -3 penalty to their next Save Roll."
               },
               {
                 "Name": "Fast Pitch",
-                "Frequency": "1 AP – Standard Action, Priority (Advanced)",
+                "Frequency": "1 AP — Standard Action, Priority (Advanced)",
                 "Effect": "You immediately throw a Poké Ball."
               },
               {
@@ -578,21 +578,21 @@
               {
                 "Name": "Catch Combo",
                 "Prerequisites": "3 of Acrobatics, Athletics, Stealth, Survival, Guile, or Perception Skills at Expert Rank",
-                "Frequency": "Daily – Free Action",
+                "Frequency": "Daily — Free Action",
                 "Trigger": "Your Pokémon's attack faints a Wild Pokémon.",
                 "Effect": "You may immediately throw a Poké Ball against the triggering Wild Pokémon, and it may be Captured even though it is knocked out. Calculate Capture Rate as if the target had 1 HP. If the Capture Attempt fails, the Pokémon is knocked out as normal."
               },
               {
                 "Name": "False Strike",
                 "Prerequisites": "3 of Acrobatics, Athletics, Stealth, Survival, Guile, or Perception at Expert Rank",
-                "Frequency": "Scene x2 – Free Action",
+                "Frequency": "Scene x2 — Free Action",
                 "Trigger": "You or your Pokémon's attack faints a Wild Pokémon.",
                 "Effect": "The Wild Pokémon is instead lowered to 1 Hit Point."
               },
               {
                 "Name": "Relentless Pursuit",
                 "Prerequisites": "3 of Acrobatics, Athletics, Stealth, Survival, Guile, or Perception Skills at Expert Rank",
-                "Frequency": "2 AP – Free Action, Interrupt",
+                "Frequency": "2 AP — Free Action, Interrupt",
                 "Trigger": "A foe attempts to run away",
                 "Effect": "Before the target moves from its starting location, one of your Pokémon on the field may immediately Shift and use a Struggle Attack as an [[keyword:Interrupt]]. If this attack hits, the target is [[status:Tripped]]."
               }
@@ -662,13 +662,13 @@
               },
               {
                 "Name": "Devitalizing Throw",
-                "Frequency": "1 AP – Free Action",
+                "Frequency": "1 AP — Free Action",
                 "Trigger": "A Pokémon escapes from a Poké Ball you threw",
                 "Effect": "Choose One Effect: The triggering target becomes [[status:Slowed]]; the triggering target loses one Combat Stage in a Stat of your choice; or the triggering target suffers a -3 penalty to their next Save Roll."
               },
               {
                 "Name": "Fast Pitch",
-                "Frequency": "1 AP – Standard Action, Priority (Advanced)",
+                "Frequency": "1 AP — Standard Action, Priority (Advanced)",
                 "Effect": "You immediately throw a Poké Ball."
               },
               {
@@ -684,21 +684,21 @@
               {
                 "Name": "Catch Combo",
                 "Prerequisites": "3 of Acrobatics, Athletics, Stealth, Survival, Guile, or Perception Skills at Expert Rank",
-                "Frequency": "Daily – Free Action",
+                "Frequency": "Daily — Free Action",
                 "Trigger": "Your Pokémon's attack faints a Wild Pokémon.",
                 "Effect": "You may immediately throw a Poké Ball against the triggering Wild Pokémon, and it may be Captured even though it is knocked out. Calculate Capture Rate as if the target had 1 HP. If the Capture Attempt fails, the Pokémon is knocked out as normal."
               },
               {
                 "Name": "False Strike",
                 "Prerequisites": "3 of Acrobatics, Athletics, Stealth, Survival, Guile, or Perception at Expert Rank",
-                "Frequency": "Scene x2 – Free Action",
+                "Frequency": "Scene x2 — Free Action",
                 "Trigger": "You or your Pokémon's attack faints a Wild Pokémon.",
                 "Effect": "The Wild Pokémon is instead lowered to 1 Hit Point."
               },
               {
                 "Name": "Relentless Pursuit",
                 "Prerequisites": "3 of Acrobatics, Athletics, Stealth, Survival, Guile, or Perception Skills at Expert Rank",
-                "Frequency": "2 AP – Free Action, Interrupt",
+                "Frequency": "2 AP — Free Action, Interrupt",
                 "Trigger": "A foe attempts to run away",
                 "Effect": "Before the target moves from its starting location, one of your Pokémon on the field may immediately Shift and use a Struggle Attack as an [[keyword:Interrupt]]. If this attack hits, the target is [[status:Tripped]]."
               }
@@ -1961,19 +1961,19 @@
               },
               {
                 "Name": "Escape Artist",
-                "Frequency": "1 AP – Free Action",
+                "Frequency": "1 AP — Free Action",
                 "Trigger": "Your Pokémon targets an adjacent foe with a Status-Class Move",
                 "Effect": "The triggering Move cannot provoke an Attack of Opportunity, and your Pokémon may immediately perform a Disengage Maneuver as a Free Action. [[feature:Escape Artist]] may only be activated once per Scene per Pokémon."
               },
               {
                 "Name": "Shell Game",
-                "Frequency": "Scene x2 – Special",
+                "Frequency": "Scene x2 — Special",
                 "Target": "Allied Hazards",
                 "Effect": "Your Pokémon may activate [[feature:Shell Game]] when placing Hazards as a Free Action or otherwise as a Standard Action. Choose one type of [[keyword:Hazard]] and move all allied instances of that [[keyword:Hazard]] up to X meters, where X is equal to half your Guile Rank; they do not have to remain contiguous. You may use [[feature:Shell Game]] to place Hazards of different types on the same square or create layers of [[move:Toxic Spikes]]."
               },
               {
                 "Name": "Impromptu Trick",
-                "Frequency": "1 AP – Free Action",
+                "Frequency": "1 AP — Free Action",
                 "Trigger": "A foe triggers an Attack of Opportunity from your Pokémon",
                 "Effect": "Your Pokémon may use a Move with the [[keyword:Hazard]] Keyword or an At-Will or EOT Frequency Status-Class Move targeting that foe instead of a Struggle Attack."
               }
@@ -3663,7 +3663,7 @@
           {
             "Name": "Assault Armor",
             "Prerequisites": "[[feature:Polished Shine]], Expert Athletics or Intimidate",
-            "Frequency": "Scene x2 – Free Action",
+            "Frequency": "Scene x2 — Free Action",
             "Trigger": "Your Pokémon hits with a Steel-Type attack",
             "Effect": "Your Pokémon may add its Defense Stat to their Damage Roll in place of the attack's normal offensive stat.",
             "Source": "Core"
@@ -5493,7 +5493,7 @@
               {
                 "Name": "Wrestlemania",
                 "Prerequisites": "[[ability:Guts]] Ability",
-                "Frequency": "1 AP – Swift Action",
+                "Frequency": "1 AP — Swift Action",
                 "Trigger": "You begin your turn with Dominance in a Grapple",
                 "Effect": "This turn, you may perform two different Grappling Effects as a Full Action instead of just one."
               }
@@ -5666,7 +5666,7 @@
               {
                 "Name": "Heightened Intensity",
                 "Prerequisites": "[[ability:Inner Focus]] Ability",
-                "Frequency": "2 AP – Shift Action",
+                "Frequency": "2 AP — Shift Action",
                 "Effect": "You may use [[move:Focus Energy]] as a Free Action."
               }
             ]
@@ -5838,7 +5838,7 @@
               {
                 "Name": "Pummeling Momentum",
                 "Prerequisites": "[[ability:Iron Fist]] Ability",
-                "Frequency": "1 AP – Free Action",
+                "Frequency": "1 AP — Free Action",
                 "Trigger": "You hit a foe with a Move affected by [[ability:Iron Fist]]",
                 "Effect": "You Tag the triggering foe and gain a +1 bonus to your Accuracy Rolls and Evasion against that foe. Each subsequent time that you hit the Tagged foe with a Move affected by [[ability:Iron Fist]], this bonus increases by +1, to a maximum of your Combat Rank. If you ever spend a turn without successfully hitting your Tagged foe, the foe loses their Tag and the bonus is lost."
               }
@@ -6011,7 +6011,7 @@
               {
                 "Name": "Bend Like the Willow",
                 "Prerequisites": "[[ability:Limber]] Ability",
-                "Frequency": "2 AP – Free Action, Interrupt",
+                "Frequency": "2 AP — Free Action, Interrupt",
                 "Trigger": "An adjacent foe initiates a Disarm, Grapple, [[keyword:Push]], or Trip Maneuver against you, and either misses or fails the Opposed Check.",
                 "Effect": "You may attempt the same Combat Maneuver against the triggering foe as a Free Action."
               }
@@ -6184,7 +6184,7 @@
               {
                 "Name": "Soft Landing",
                 "Prerequisites": "[[ability:Reckless]] Ability",
-                "Frequency": "1 AP – Free Action",
+                "Frequency": "1 AP — Free Action",
                 "Trigger": "You take fall damage, or miss with [[move:Jump Kick]] or [[move:High Jump Kick]]",
                 "Effect": "When taking fall damage, calculate the result as if you had fallen X meters less, where X is half your Combat Rank. If you miss with [[move:Jump Kick]] or [[move:High Jump Kick]], you lose no Hit Points as a result."
               }
@@ -6357,7 +6357,7 @@
               {
                 "Name": "Whirlwind Strikes",
                 "Prerequisites": "[[ability:Technician]]",
-                "Frequency": "1 AP – Full Action",
+                "Frequency": "1 AP — Full Action",
                 "Effect": "You may use [[move:Rock Smash]], targeting against any number of adjacent foes. You do not count as Flanked for one full round."
               }
             ]
@@ -6395,19 +6395,19 @@
             "Mechanic: Songs": "Musician Songs can be triggered one of four ways. Regardless of the Area of Effect, Songs always affect the user.\n» When using a Move with the [[keyword:Sonic]] keyword, Songs may be triggered as a Swift Action, and the Song's Area of Effect is the same as the triggering Move's.\n» When using a [[feature:Dance Move]], Songs may be triggered as a Shift Action with an Area of Effect of Burst 2.\n» As a Standard Action, you may trigger one Song, with an Area of Effect of Burst 4.\n» As a Full Action, you may trigger two Songs, each with an Area of Effect of Burst 4.",
             "Song of Courage": {
               "Name": "Song of Courage",
-              "Frequency": "1 AP – Special",
+              "Frequency": "1 AP — Special",
               "Trigger": "Song",
               "Effect": "All Allies in the Area of Effect gain a +2 Bonus to Skill Checks and Save Checks until the end of your next turn."
             },
             "Song of Might": {
               "Name": "Song of Might",
-              "Frequency": "1 AP – Special",
+              "Frequency": "1 AP — Special",
               "Trigger": "Song",
               "Effect": "All Allies in the Area of Effect gain a +5 Bonus to Damage Rolls until the end of your next turn."
             },
             "Song of Life": {
               "Name": "Song of Life",
-              "Frequency": "1 AP – Special",
+              "Frequency": "1 AP — Special",
               "Trigger": "Song",
               "Effect": "All Allies in the Area of Effect gain 5 Damage Reduction until the end of your next turn."
             }
@@ -7232,7 +7232,7 @@
             "Name": "Telekinetic Burst",
             "Tags": "[+Special Attack]",
             "Prerequisites": "[[feature:PK Combat]], Expert Focus",
-            "Frequency": "1 AP – Swift Action",
+            "Frequency": "1 AP — Swift Action",
             "Effect": "You perform a Disarm, Trip, or Push Maneuver using your [[capability:Telekinetic]] Capability."
           },
           {
@@ -7567,7 +7567,7 @@
             "Name": "Frenzy",
             "Tags": "[+HP]",
             "Prerequisites": "[[feature:Berserker]], Adept Combat",
-            "Frequency": "Scene x2 – Free Action",
+            "Frequency": "Scene x2 — Free Action",
             "Condition": "You must currently be Enraged to use this Feature",
             "Effect": "You may immediately take your turn with [[keyword:Priority]]. If you do, you are instantly cured of [[status:Slowed]] and [[status:Stuck]], and for the rest of this turn gain a +2 Bonus to Critical Hit Range, +2 Bonus to Movement Speed, and +2 Bonus to Acrobatics, Athletics, Combat, and Intimidate Checks."
           },
@@ -8495,7 +8495,7 @@
             "Name": "Bottled Lightning",
             "Tags": "[+Speed]",
             "Prerequisites": "[[feature:Storm Wizard]] Rank 1, Adept Focus",
-            "Frequency": "2 AP – Standard Action",
+            "Frequency": "2 AP — Standard Action",
             "Target": "An item made of conductive material",
             "Effect": "Choose one of your Electric Type Moves with a target. You Charge the target item with this Move. [[feature:Bottled Lightning]] counts as using the Move for frequency purposes. You may expend this [[move:Charge]] as a Swift Action on your turn to use the Move the item was charged with, originating from the item. If a Pokémon or Trainer touches a Charged item, you may instead activate this Swift Action as if it had the [[keyword:Priority]] keyword. At the end of a Scene, all items lose their [[move:Charge]], and you may only have X items Charged at a time where X is half your Focus Rank."
           },
@@ -9828,12 +9828,12 @@
               {
                 "Name": "Call to Arms",
                 "Target": "A Metal Weapon",
-                "Frequency": "At-Will – Extended Action",
+                "Frequency": "At-Will — Extended Action",
                 "Effect": "You create a Steelheart Bond with the target Weapon. You may only have one Steelheart Bond at a time; if you create a new Bond, all old Bonds are lost. As a Shift Action, you may beckon your Steelheart Bonded Weapon to your hands if it is within 10 meters. If it is being held by someone else who does not want to let go of the weapon, make an Athletics or Focus vs Athletics Opposed Check. If you win, they their lose grip on your Weapon and it flies to your hand as normal."
               },
               {
                 "Name": "Unlimited Steel Works",
-                "Frequency": "At-Will – Extended Action",
+                "Frequency": "At-Will — Extended Action",
                 "Target": "Your Steelheart Bond Weapon",
                 "Effect": "You may replace the Move(s) granted by the target Weapon with any other standard Weapon Moves, within Limitations. Weapons may still only grant one Adept and one Master Move at a maximum."
               }
@@ -9991,7 +9991,7 @@
             "Name": "Corrupt Reality",
             "Tags": "[+Special Defense]",
             "Prerequisites": "[[feature:Glitch Bender]], Adept Perception, Occult Education, or Focus",
-            "Frequency": "Scene – Free Action",
+            "Frequency": "Scene — Free Action",
             "Target": "Any roll made by a foe",
             "Effect": "You may force the foe to reroll that roll."
           },

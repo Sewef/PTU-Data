@@ -6,13 +6,13 @@
   },
   {
     "Name": "Absorb Force",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Effect": "The user takes damage as if the attack was resisted one step further.",
     "Bonus": "The user gains 5 Damage Reduction against Physical Attacks"
   },
   {
     "Name": "Accelerate",
-    "Frequency": "Scene x2 – Free Action",
+    "Frequency": "Scene x2 — Free Action",
     "Effect": "The user may use a damaging Move to which they add STAB as a Priority Move. If the Move hits, the user adds half their Speed Stat to the Damage Roll. If the Move already had Priority, the attack gains a +4 Bonus to Accuracy."
   },
   {
@@ -22,24 +22,24 @@
   },
   {
     "Name": "Aerilate",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user uses a Normal-Type damaging Move",
     "Effect": "The Move is changed to be Flying-Type."
   },
   {
     "Name": "Aftermath",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user becomes [[status:Fainted]]",
     "Effect": "The user creates a Burst 1. Everything in the Burst loses three Ticks of Hit Points."
   },
   {
     "Name": "Air Lock",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Effect": "The weather is set to normal as long as the Pokémon with Air Lock wants it to remain that way. The user may continue to sustain this effect as a Swift Action each round."
   },
   {
     "Name": "Ambush",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Effect": "The user may activate this Ability to use a Move with a Damage Base of 6 (before applying STAB or other modifiers) or lower as if it had the [[keyword:Priority]] keyword. If it hits, the target is [[status:Flinch]](Flinched) and has a -2 penalty to Accuracy Rolls for 1 full round."
   },
   {
@@ -55,18 +55,18 @@
   },
   {
     "Name": "Anger Point",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Effect": "When the Pokémon receives a Critical Hit, they become [[status:Rage]](Enraged) and gain +6 Attack Combat Stages."
   },
   {
     "Name": "Anger Shell",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user becomes [[status:Rage]](Enraged) for the first time in a Scene, or receives one or more Injuries",
     "Effect": "The user receives +1 Attack, Special Attack, and Speed Combat Stages, but loses -1 Defense and Special Defense Combat Stages."
   },
   {
     "Name": "Anticipation",
-    "Frequency": "At-Will – Swift Action",
+    "Frequency": "At-Will — Swift Action",
     "Target": "Pokémon or Trainers",
     "Effect": "The target reveals if they have any Moves that are Super-Effective against the Pokémon with Anticipation. You may not target a Pokémon or Trainer more than once per encounter with Anticipation. Anticipation only reveals whether the opponent does or does not have those moves, not the specific moves themselves."
   },
@@ -77,13 +77,13 @@
   },
   {
     "Name": "Arena Trap",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Target": "Pokémon or Trainers",
     "Effect": "Once Arena Trap is activated, all foes within 5 meters of the user are considered [[status:Slowed]] and [[status:Trapped]]. This does not affect targets of the Flying Type, or with a Levitate, Sky, or Burrow Speed of 4 or higher. The user may end the effect as a Free Action, and the effect ends if the user is [[status:Fainted]] or returned to a Poké Ball."
   },
   {
     "Name": "Armor Tail",
-    "Frequency": "Scene x2 – Swift Action",
+    "Frequency": "Scene x2 — Swift Action",
     "Effect": "Create a Ranged 4, Blast 3. Foes in this Area may not declare Priority or Interrupt Moves outside their own Initiatives for 1 full round. While this effect persists, whenever a foe enters or leaves the Blast area, the user may make an Attack of Opportunity against them, ignoring Range, but following other restrictions.",
     "Bonus": "The user's Struggle Attacks may be Psychic-Typed."
   },
@@ -94,7 +94,7 @@
   },
   {
     "Name": "Aura Break",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "The foe reveals its abilities. Pick one ability; any Damage Bonuses (either Damage Base increases or Damage Roll bonuses) granted by the ability instead become Damage Penalties of the same value."
   },
   {
@@ -104,12 +104,12 @@
   },
   {
     "Name": "Bad Dreams",
-    "Frequency": "At-Will – Swift Action",
+    "Frequency": "At-Will — Swift Action",
     "Effect": "All Sleeping targets within 5 meters lose a Tick of Hit Points. If at least one target lost Hit Points this way, the user gains a tick of Temporary Hit Points."
   },
   {
     "Name": "Ball Fetch",
-    "Frequency": "Scene – Free Action, Reaction",
+    "Frequency": "Scene — Free Action, Reaction",
     "Trigger": "A Pokémon is Released onto the battlefield",
     "Effect": "The user may move up to their speed as a Free Action. They must end this movement closer to the triggering Pokémon."
   },
@@ -120,7 +120,7 @@
   },
   {
     "Name": "Battery",
-    "Frequency": "Scene x2 – Swift Action",
+    "Frequency": "Scene x2 — Swift Action",
     "Effect": "The target's next Special Attack deals +2d6+4 damage. If that attack is Electric-Typed, it deals +3d6+6 more damage instead."
   },
   {
@@ -130,7 +130,7 @@
   },
   {
     "Name": "Beads of Ruin",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "Blessing – Any user affected by Beads of Ruin may activate it when dealing Special Damage to deal damage one step more effectively against one target of their attack. Beads of Ruin may be activated 2 times, then disappears."
   },
   {
@@ -140,18 +140,18 @@
   },
   {
     "Name": "Beast Boost",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user's Damaging Attack causes an opponent to Faint",
     "Effect": "The user receives +1 Combat Stage in their highest non-HP stat."
   },
   {
     "Name": "Beautiful",
-    "Frequency": "Scene – Standard Action",
+    "Frequency": "Scene — Standard Action",
     "Effect": "The user may activate Beautiful to either gain +2 Beauty Dice in a Contest, or to gain +1 Special Attack Combat Stage and cure all allies within 5 meters of the [[status:Rage]](Enraged) Condition."
   },
   {
     "Name": "Berserk",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user drops to half HP or below for the first time in an encounter, or becomes [[status:Rage]](Enraged)",
     "Effect": "The user receives +1 Special Attack Combat Stage."
   },
@@ -172,7 +172,7 @@
   },
   {
     "Name": "Blessed Touch",
-    "Frequency": "Scene – Standard Action",
+    "Frequency": "Scene — Standard Action",
     "Target": "An adjacent ally below 50% of their maximum Hit Points",
     "Effect": "The target gains three Ticks of temporary Hit Points, and their next Move cannot miss."
   },
@@ -189,13 +189,13 @@
   },
   {
     "Name": "Bodyguard",
-    "Frequency": "Scene x2 – Free Action",
+    "Frequency": "Scene x2 — Free Action",
     "Trigger": "An adjacent Ally is hit by an attack",
     "Effect": "The user and the triggering Ally switch places, and the user becomes the target of the triggering attack instead, taking damage from the attack as if resisted one step further. If switching places would not move the triggering Ally out of the area-of-effect of a Burst, Blast, Cone, or Line, this Ability does not prevent the ally from being hit. [[abilitykeyword:Defensive]]."
   },
   {
     "Name": "Bone Lord",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user hits with [[move:Bone Club]], [[move:Bonemerang]], or [[move:Bone Rush]]",
     "Effect": "[[abilitykeyword:Connection]] – [[move:Bonemerang]]. Once per Scene per Move, the following Moves may be used as if they had the following bonuses: \n- [[move:Bone Club]]: [[move:Bone Club]]'s target loses 1 Defense and Special Attack CS. - Bonemerang: Has a Range of Line 6 but loses the [[keyword:Double Strike]] keyword - Bone Rush: [[move:Bone Rush]] automatically ‘hits' four times (as per the [[keyword:Five Strike]] keyword)."
   },
@@ -206,7 +206,7 @@
   },
   {
     "Name": "Box Step",
-    "Frequency": "At-Will – Swift Action",
+    "Frequency": "At-Will — Swift Action",
     "Trigger": "The user makes a damaging attack while at positive Speed Combat Stages",
     "Effect": "After the move resolves, set Speed Combat Stages to default. For each Combat Stage lost this way, one target of the triggering attack loses a tick of HP, and the user gains +1 Evasion until the end of their next turn."
   },
@@ -222,13 +222,13 @@
   },
   {
     "Name": "Bully",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user hits a target for Super-Effective Damage with a Melee Move",
     "Effect": "The target of the attack is pushed 2 Meters, becomes [[status:Tripped]], and gains an Injury."
   },
   {
     "Name": "Burning Blaze",
-    "Frequency": "Scene x2 – Free Action",
+    "Frequency": "Scene x2 — Free Action",
     "Trigger": "The user hits a target with an Electric-Type Move",
     "Effect": "The triggering target is [[status:Burned]].",
     "Bonus": "While in Sunny Weather, the user may also activate Moves as if in Rainy Weather."
@@ -240,7 +240,7 @@
   },
   {
     "Name": "Celebrate",
-    "Frequency": "At-Will – Swift Action",
+    "Frequency": "At-Will — Swift Action",
     "Trigger": "The user hits a foe with a damaging attack",
     "Effect": "The user may immediately Disengage as a Free Action.",
     "Bonus": "Whenever the user Disengages for any reason, they may Shift 2 meters instead of 1."
@@ -252,12 +252,12 @@
   },
   {
     "Name": "Cherry Power",
-    "Frequency": "Daily – Swift Action",
+    "Frequency": "Daily — Swift Action",
     "Effect": "The user gains 15 Temporary Hit Points, and is cured of all Persistent Status Afflictions."
   },
   {
     "Name": "Chilling Neigh",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user causes a foe to Faint with a damaging attack",
     "Effect": "The user's Attack is raised by 1 Combat Stage. In addition, all foes within 3m of the user take a -2 penalty to evasion for one full round."
   },
@@ -268,7 +268,7 @@
   },
   {
     "Name": "Clay Cannons",
-    "Frequency": "At-Will – Swift Action",
+    "Frequency": "At-Will — Swift Action",
     "Effect": "Until the end of the round, the user may originate any Ranged Move they use from any square within 2 meters of itself."
   },
   {
@@ -278,7 +278,7 @@
   },
   {
     "Name": "Cloud Nine",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Effect": "The weather of the field is set to normal."
   },
   {
@@ -288,7 +288,7 @@
   },
   {
     "Name": "Color Change",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user is hit by a Move",
     "Effect": "The user's Type changes to match the Type of the triggering Move."
   },
@@ -299,19 +299,19 @@
   },
   {
     "Name": "Comatose",
-    "Frequency": "At-Will – Standard Action",
+    "Frequency": "At-Will — Standard Action",
     "Effect": "The user falls [[status:Sleep]](Asleep), and regains a Tick of Hit Points.",
     "Bonus": "The user may act normally while [[status:Sleep]](Asleep) and ignores all other penalties from being [[status:Sleep]](Asleep). While [[status:Sleep]](Asleep), the user does not make Save Checks to wake up, and wakes up from being hit only if they want to."
   },
   {
     "Name": "Combo Striker",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user rolls a natural 1, 10, or 11 on an attack roll",
     "Effect": "After the triggering attack is resolved, the user may use a Struggle Attack as a Free Action. Note: Yes, Struggle Attacks made due to Combo Striker may trigger Combo Striker."
   },
   {
     "Name": "Commander",
-    "Frequency": "At-Will – Swift Action",
+    "Frequency": "At-Will — Swift Action",
     "Target": "An adjacent Ally",
     "Effect": "The user Attaches to the target. While Attached, the user occupies the target's square and replaces their Movement capabilities with the target's. Once per Round, the user and target may Intercept attacks for each other as a Free Action.",
     "Bonus": "If the user is at least Level 30, while Attached, the target may use [[move:Order Up]] as though it were on their Move List.",
@@ -329,12 +329,12 @@
   },
   {
     "Name": "Confidence",
-    "Frequency": "Scene – Standard Action",
+    "Frequency": "Scene — Standard Action",
     "Effect": "Choose a Combat Stat. All allies within 5 meters of the user gain +1 CS in the Chosen Stat."
   },
   {
     "Name": "Conqueror",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user causes a foe to Faint by using a damaging Physical or Special Attack",
     "Effect": "The user's Attack, Special Attack, and Speed gain +1 Combat Stage."
   },
@@ -355,18 +355,18 @@
   },
   {
     "Name": "Corrosive Toxins",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Effect": "[[abilitykeyword:Connection]] - [[move:Toxic]]. The user may activate this Ability when using [[move:Toxic]] to allow the Move to ignore Immunity to the Status Affliction, Blessings, and the effects of Abilities that may prevent Hit Point loss from being [[status:Badly Poisoned]] (such as [[ability:Magic Guard]] or [[ability:Poison Heal]])."
   },
   {
     "Name": "Costar",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Target": "An ally within 3 meters with positive Combat Stages",
     "Effect": "The user's Combat Stages are changed to match the target's Combat Stages."
   },
   {
     "Name": "Cotton Down",
-    "Frequency": "Scene – Free Action, Reaction",
+    "Frequency": "Scene — Free Action, Reaction",
     "Trigger": "The user is hit by an attack",
     "Effect": "All Pokémon in a Burst 1 around the user have their speed lowered by 1 CS, and are [[status:Slowed]] for one full round."
   },
@@ -377,7 +377,7 @@
   },
   {
     "Name": "Cruelty",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Trigger": "The user hits a foe with a damaging attack",
     "Effect": "After Damage is Resolved, the foe gains an Injury. The user is then informed of the total number of Injuries currently on the target, and may use that number to \"purchase\" the effects listed below. \n» 1 Injury: The target loses 2 Hit Points. May be \"purchased\" multiple times. \n» 1 Injury: The target is [[status:Slowed]]. \n» 2 Injuries: Until the end of the encounter, the target may not gain Hit Points or Temporary Hit Points from any source. This effect ends if the target is switched out or Takes a Breather."
   },
@@ -388,30 +388,30 @@
   },
   {
     "Name": "Cud Chew",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "The effect of a consumable item used by the user earlier in the encounter is used again as if it had not been destroyed. The item is still gone."
   },
   {
     "Name": "Curious Medicine",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "All allies within 2m of the user have their CS reset to their default values.",
     "Special": "The user may instead trigger this as a Free Action Reaction when entering the field."
   },
   {
     "Name": "Cursed Body",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user is hit by a Damaging Move.",
     "Effect": "The Move becomes [[status:Disabled]]."
   },
   {
     "Name": "Cute Charm",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Target": "An adjacent foe",
     "Effect": "The target becomes Infatuated with the user."
   },
   {
     "Name": "Cute Tears",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user is hit by a Damaging Attack",
     "Effect": "The attacking foe loses 2 Combat Stages in the Attack Stat used by the triggering Move."
   },
@@ -423,13 +423,13 @@
   },
   {
     "Name": "Dancer",
-    "Frequency": "Scene x2 – Free Action",
+    "Frequency": "Scene x2 — Free Action",
     "Trigger": "Someone within 10 meters uses a Status-Class Dance Move",
     "Effect": "The user may immediately use the triggering Move as a Free Action."
   },
   {
     "Name": "Danger Syrup",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user is hit by an attack",
     "Effect": "[[abilitykeyword:Connection]] - [[move:Sweet Scent]]. When this Ability is activated the user may use [[move:Sweet Scent]] as a Free Action, ignoring Frequency. Whenever the user hits a foe with [[move:Sweet Scent]], that foe is Blinded for 1 full round."
   },
@@ -445,19 +445,19 @@
   },
   {
     "Name": "Dazzling",
-    "Frequency": "Scene x2 – Swift Action",
+    "Frequency": "Scene x2 — Swift Action",
     "Effect": "For the rest of the Scene, the target's Initiative is lowered by 10 and cannot use Priority Moves.",
     "Bonus": "Interrupt Moves may not be declared in response to the user's actions."
   },
   {
     "Name": "Deadly Poison",
-    "Frequency": "Daily – Free Action",
+    "Frequency": "Daily — Free Action",
     "Trigger": "The user [[status:Poisoned]](Poisons) a target",
     "Effect": "The target is [[status:Badly Poisoned]] instead."
   },
   {
     "Name": "Decoy",
-    "Frequency": "Scene – Full Action",
+    "Frequency": "Scene — Full Action",
     "Effect": "The user uses the Move \"[[move:Follow Me]]\" as if it was on their Move List, and their Evasion is raised by +2 until the end of their next turn."
   },
   {
@@ -477,12 +477,12 @@
   },
   {
     "Name": "Defy Death",
-    "Frequency": "At-Will – Swift Action",
+    "Frequency": "At-Will — Swift Action",
     "Effect": "The user instantly removes up to three injuries, and gains a Tick of Hit Points for each injury removed this way. Defy Death may be used to cure up to three Injuries per day. Injuries removed this way do not count towards the total number of injuries that can be healed per day."
   },
   {
     "Name": "Delayed Reaction",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user is hit by a direct damaging attack",
     "Effect": "Halve the damage taken by the user. At the end of the user's next turn, the user loses Hit Points equal to the other half of the damage. For example, if the user is hit for 11 damage and triggers this Ability, the user would take 5 damage upon being hit and 6 damage at the end of its next turn. [[abilitykeyword:Defensive]]."
   },
@@ -493,7 +493,7 @@
   },
   {
     "Name": "Designer",
-    "Frequency": "At-Will – Extended Action",
+    "Frequency": "At-Will — Extended Action",
     "Effect": "The user is adept at crafting clothes for itself out of common leaves. When activating this ability to create a leaf suit, the user may choose two Types; the user resists the chosen types one step further while wearing that suit. The user may only have one leaf suit at a time, and creating a new suit destroys the old one."
   },
   {
@@ -503,7 +503,7 @@
   },
   {
     "Name": "Dig Away",
-    "Frequency": "Daily – Free Action",
+    "Frequency": "Daily — Free Action",
     "Effect": "[[abilitykeyword:Connection]] - [[move:Dig]]. When hit by a Move, this Pokémon may activate this Feature to use [[move:Dig]], frequency allowing, as an interrupt to avoid the attack and shift underground immediately. This consumes a command as normal. The terrain must allow for Dig to be used."
   },
   {
@@ -513,57 +513,57 @@
   },
   {
     "Name": "Discipline",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Effect": "If the user gains initiative and is [[status:Confusion]](Confused), [[status:Rage]](Enraged), Infatuated, or [[status:Flinch]](Flinched), they may activate Discipline to cure themselves of any of these conditions."
   },
   {
     "Name": "Disguise",
-    "Frequency": "Daily – Free Action",
+    "Frequency": "Daily — Free Action",
     "Trigger": "The user is hit by a Damaging Move.",
     "Effect": "The triggering attack instead misses and has no effect. The user then gains +1 CS in a Stat of their choice. [[abilitykeyword:Defensive]]."
   },
   {
     "Name": "Dodge",
-    "Frequency": "Daily – Free Action",
+    "Frequency": "Daily — Free Action",
     "Trigger": "The user is hit by a Damaging Move",
     "Effect": "The triggering Move instead misses. [[abilitykeyword:Defensive]]."
   },
   {
     "Name": "Download",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Target": "Pokémon or Trainers",
     "Effect": "The target must reveal whether its Defense or Special Defense Stats are lower. If the Defense Stat is lower, the user gains a +1 Attack CS. If the Special Defense Stat is lower, the user instead gains +1 Special Attack CS. If both are tied, the user gains +1 CS to any Stat of their choice."
   },
   {
     "Name": "Dragon's Maw",
-    "Frequency": "Scene x2 – Free Action",
+    "Frequency": "Scene x2 — Free Action",
     "Trigger": "The user hits with a damaging Dragon-Type Move",
     "Effect": "One target hit by the attack becomes one stage more vulnerable to the attack (applied after all other modifiers). Immune targets are treated as initially double-resistant for the purposes of this Ability, and may be damaged normally."
   },
   {
     "Name": "Dream Smoke",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user is hit by a Melee Attack",
     "Effect": "The attacking foe falls [[status:Sleep]](Asleep)."
   },
   {
     "Name": "Dreamspinner",
-    "Frequency": "Scene x3 – Swift Action",
+    "Frequency": "Scene x3 — Swift Action",
     "Effect": "All Sleeping Foes within 3 meters lose a Tick of Hit Points, and the user gains a Tick of Temporary Hit Points."
   },
   {
     "Name": "Drizzle",
-    "Frequency": "Scene x3 – Swift Action",
+    "Frequency": "Scene x3 — Swift Action",
     "Effect": "The Weather changes to be Rainy for 1 full round."
   },
   {
     "Name": "Drought",
-    "Frequency": "Scene x3 – Swift Action",
+    "Frequency": "Scene x3 — Swift Action",
     "Effect": "The Weather changes to be Sunny for 1 full round."
   },
   {
     "Name": "Drown Out",
-    "Frequency": "Scene x2 – Free Action",
+    "Frequency": "Scene x2 — Free Action",
     "Trigger": "A foe uses a Move with the [[keyword:Sonic]] keyword",
     "Effect": "The triggering Move fails and has no effect."
   },
@@ -589,7 +589,7 @@
   },
   {
     "Name": "Effect Spore",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user is hit by a Melee Attack",
     "Effect": "Roll 1d6. On a result of 1 or 2, the attacker is [[status:Poisoned]]. On a result of 3 or 4, the attacker is [[status:Paralysis]](Paralyzed). On a result of 5 or 6, the attacker falls [[status:Sleep]](Asleep)."
   },
@@ -600,24 +600,24 @@
   },
   {
     "Name": "Electric Surge",
-    "Frequency": "Scene x3 – Swift Action",
+    "Frequency": "Scene x3 — Swift Action",
     "Effect": "The Field becomes Electrified, as if affected by the Move [[move:Electric Terrain]], for one full round."
   },
   {
     "Name": "Electrodash",
-    "Frequency": "Scene x2 – Swift Action",
+    "Frequency": "Scene x2 — Swift Action",
     "Effect": "The user may make a Sprint Action as a Free Action.",
     "Bonus": "The user may free itself from the [[status:Stuck]] condition as a Shift Action. The user does not provoke Attacks of Opportunity when Sprinting."
   },
   {
     "Name": "Electromorphosis",
-    "Frequency": "Scene – Swift Action, Reaction",
+    "Frequency": "Scene — Swift Action, Reaction",
     "Trigger": "An adjacent foe hits the user with a damaging Move",
     "Effect": "[[abilitykeyword:Connection]] – [[move:Charge]]. The user may use [[move:Charge]] as a Free Action."
   },
   {
     "Name": "Embody Aspect",
-    "Frequency": "At-Will – Extended Action",
+    "Frequency": "At-Will — Extended Action",
     "Effect": "The user may change between its four different Formes by changing masks, changing its Types and granting an Ability. [[abilitykeyword:Innate]].",
     "table": {
       "type": "table",
@@ -654,13 +654,13 @@
   },
   {
     "Name": "Emergency Exit",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Effect": "When the user's Hit Points drop below half their maximum, their trainer may immediately recall the user and send out another Pokémon as a Free Action. If the user hasn't taken their turn yet, their replacement may act this round. [[abilitykeyword:Defensive]].",
     "Bonus": "The user is immune to being [[status:Trapped]]."
   },
   {
     "Name": "Empower",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "The user may use a self-targeting Status-Class Move as a Free Action."
   },
   {
@@ -685,7 +685,7 @@
   },
   {
     "Name": "Fade Away",
-    "Frequency": "Scene – Standard Action, Interrupt",
+    "Frequency": "Scene — Standard Action, Interrupt",
     "Effect": "The user becomes Invisible until the beginning of their next turn, and may immediately Shift. This Ability may be activated as an Interrupt when hit by a Physical attack; the user may declare the use of Fade Away to avoid all damage and/or effects of the move. [[abilitykeyword:Defensive]]."
   },
   {
@@ -701,7 +701,7 @@
   },
   {
     "Name": "Fashion Designer",
-    "Frequency": "Daily – Extended Action",
+    "Frequency": "Daily — Extended Action",
     "Effect": "The user knows how to make useful accessories from mere common leaves. The user may craft one of the consumable Held Items below by activating this ability.\nLucky Leaf - Grass Type Booster for one encounter.\nTasty Reeds - Bug Type Booster for one encounter.\nDew Cup - Same Effect as an [[item:Occa Berry]].\nThorn Mantle - Same Effect as a [[item:Coba Berry]].\nChewy Cluster - Same Effect as [[item:Leftovers]].\nDecorative Twine – Roll +2d6 on any Move during a Contest."
   },
   {
@@ -716,19 +716,19 @@
   },
   {
     "Name": "Flame Body",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user is hit by a Melee Attack",
     "Effect": "The attacking foe becomes [[status:Burned]]."
   },
   {
     "Name": "Flame Tongue",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user hits a foe with Lick.",
     "Effect": "[[abilitykeyword:Connection]] – [[move:Lick]]. The foe hit with Lick gains an Injury and becomes [[status:Burned]]."
   },
   {
     "Name": "Flare Boost",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "The user gains +3 Attack and Special Attack Combat Stages. Flare Boost may only be used while [[status:Burned]]."
   },
   {
@@ -738,13 +738,13 @@
   },
   {
     "Name": "Flavorful Aroma",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user uses [[move:Aromatic Mist]]",
     "Effect": "[[abilitykeyword:Connection]] – [[move:Aromatic Mist]]. All allies affected by [[move:Aromatic Mist]] gain +1 to Accuracy Rolls and +5 to Damage Rolls for one full round."
   },
   {
     "Name": "Flower Gift",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "Flower Gift may only be used if the Weather is Sunny or if the user is under 50% Hit Points. When activated, the user may pick two Stats, gaining +2 Combat Stages in each Stat. All targets within 2 meters also gain +1 Combat Stage in each of the chosen Stats."
   },
   {
@@ -769,7 +769,7 @@
   },
   {
     "Name": "Flutter",
-    "Frequency": "At-Will – Shift Action",
+    "Frequency": "At-Will — Shift Action",
     "Effect": "The user gains +3 Evasion until the end of their next turn, and cannot be Flanked."
   },
   {
@@ -789,18 +789,18 @@
   },
   {
     "Name": "Forest Lord",
-    "Frequency": "Scene x2 – Shift Action",
+    "Frequency": "Scene x2 — Shift Action",
     "Effect": "This turn, the user may originate a Move they gain STAB on from any fully grown tree within 10 meters. Moves performed this way gain a +2 Bonus on their Accuracy Roll."
   },
   {
     "Name": "Forewarn",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Target": "Pokémon or Trainers",
     "Effect": "The Move with the highest Damage Dice Roll known by the targeted foe is revealed. If there is a tie, all tied Moves are revealed. The Moves revealed gain a -2 Penalty during Accuracy Checks when used by the target for the rest of the encounter."
   },
   {
     "Name": "Fox Fire",
-    "Frequency": "Scene – Standard Action",
+    "Frequency": "Scene — Standard Action",
     "Effect": "[[abilitykeyword:Connection]] - [[move:Ember]]. The user creates 3 Fire Wisps. Whenever the user is targeted by a foe within 6 meters, they may spend a Fire Wisp to use the Move [[move:Ember]] against that foe as a Free Action after the triggering Move is resolved."
   },
   {
@@ -810,13 +810,13 @@
   },
   {
     "Name": "Friend Guard",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "An adjacent Ally takes Damage",
     "Effect": "The damage is resisted one step further. [[abilitykeyword:Defensive]]."
   },
   {
     "Name": "Frighten",
-    "Frequency": "Scene x2 – Swift Action",
+    "Frequency": "Scene x2 — Swift Action",
     "Target": "Pokémon or Trainer within 5m",
     "Effect": "The target immediately Shifts 3m away from the user using their highest usable movement capability, and towards their Trainer if possible. The target is then [[status:Slowed]] for 1 full round. You may target a specific foe only once per Scene with Frighten."
   },
@@ -832,7 +832,7 @@
   },
   {
     "Name": "Full Guard",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Trigger": "You take Damage while having Temporary Hit Points",
     "Effect": "You resist the triggering Damage one step further.",
     "Bonus": "Whenever you take Super-Effective Damage and you have no Temporary Hit Points, you gain a tick of Temporary Hit Points. [[abilitykeyword:Defensive]]."
@@ -844,7 +844,7 @@
   },
   {
     "Name": "Fungus Lord",
-    "Frequency": "Scene – Shift Action",
+    "Frequency": "Scene — Shift Action",
     "Effect": "The user creates [[move:Grassy Terrain]] in a Burst 2 that lasts until the end of the Scene. Any creatures in those squares are affected as if by the Field Move [[move:Grassy Terrain]], rather than any other Field Move.",
     "Bonus": "The user may originate a Move they gain STAB on from any square that is [[move:Grassy Terrain]]."
   },
@@ -861,18 +861,18 @@
   },
   {
     "Name": "Galvanize",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user uses a Normal-Type damaging Move",
     "Effect": "The Move is changed to be Electric-Type."
   },
   {
     "Name": "Gentle Vibe",
-    "Frequency": "Scene – Standard Action",
+    "Frequency": "Scene — Standard Action",
     "Effect": "All targets in the burst, including the user, have their Combat Stages reset, and are cured of any Volatile Status ailments."
   },
   {
     "Name": "Giver",
-    "Frequency": "Scene x2 – Swift Action",
+    "Frequency": "Scene x2 — Swift Action",
     "Effect": "[[abilitykeyword:Connection]] - [[move:Present]]. After rolling to determine Present's Damage Base, you may choose to ignore the roll and act as if you had rolled a 1 or a 5.",
     "Bonus": "The user may know any number of TM and Tutor Moves, instead of a maximum of three."
   },
@@ -889,56 +889,56 @@
   },
   {
     "Name": "Good As Gold",
-    "Frequency": "At-Will – Swift Action",
+    "Frequency": "At-Will — Swift Action",
     "Trigger": "The user attacks a foe",
     "Effect": "For one full round, if the triggering foe uses an Attack that doesn't target the user, that foe becomes [[status:Slowed]] for one full round. If the foe then is adjacent to the user, they instead become [[status:Stuck]].",
     "Bonus": "The user is immune to Status Moves used by foes. [[abilitykeyword:Defensive]]."
   },
   {
     "Name": "Gooey",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user is hit by a Melee Attack",
     "Effect": "The triggering attacker has their Speed lowered by 1 Combat Stage."
   },
   {
     "Name": "Gore",
-    "Frequency": "Scene x2 – Swift Action",
+    "Frequency": "Scene x2 — Swift Action",
     "Trigger": "The user uses [[move:Horn Attack]]",
     "Effect": "[[abilitykeyword:Connection]] - [[move:Horn Attack]]. [[move:Horn Attack]] gains the [[keyword:Double Strike]] keyword, and pushes its target 2 meters."
   },
   {
     "Name": "Gorilla Tactics",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Trigger": "The user uses a Move",
     "Effect": "The user gains a +10 bonus to damage rolls until the end of the Scene, including on the triggering Move. However, until the end of the Scene, they may only use Moves that they have already used in this Scene before triggering this Ability (the triggering Move is included in those usable)."
   },
   {
     "Name": "Grass Pelt",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "The user gains two ticks worth of Temporary Hit Points.",
     "Bonus": "When standing on any grassy or leafy terrain that is either Slow or Rough Terrain, the user gains +5 Damage Reduction. [[abilitykeyword:Defensive]]."
   },
   {
     "Name": "Grassy Surge",
-    "Frequency": "Scene x3 – Swift Action",
+    "Frequency": "Scene x3 — Swift Action",
     "Effect": "The Field becomes Grassy, as if affected by the Move [[move:Grassy Terrain]], for one full round."
   },
   {
     "Name": "Grim Neigh",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user causes a foe to Faint with a damaging attack",
     "Effect": "The user's Special Attack is raised by 1 Combat Stage. In addition, all foes within 3m of the user take a -2 penalty to Accuracy for one full round."
   },
   {
     "Name": "Guard Dog",
-    "Frequency": "Scene – Free Action, Reaction",
+    "Frequency": "Scene — Free Action, Reaction",
     "Trigger": "A foe directly lowers the user's CS (including Accuracy and Effect Range, but not including things like Status Afflictions).",
     "Effect": "The user's CS are instead raised by the same amount they would have been lowered.",
     "Bonus": "The user is immune to Push effects, and the effects of Roar. [[abilitykeyword:Defensive]]."
   },
   {
     "Name": "Gulp Missile",
-    "Frequency": "Scene x2 – Free Action",
+    "Frequency": "Scene x2 — Free Action",
     "Trigger": "The user uses [[move:Stockpile]], [[move:Surf]], or [[move:Dive]]",
     "Effect": "[[abilitykeyword:Connection]] – [[move:Stockpile]]. The next time the user is damaged, it rolls an AC 4 Physical Attack against the attacker, even if the user Faints. On a hit, the target loses 2 ticks of HP. In addition, if the hit roll was successful, on an even roll the target is [[status:Paralysis]](Paralyzed); on an odd roll, the target instead loses 1 Defense CS."
   },
@@ -949,7 +949,7 @@
   },
   {
     "Name": "Hadron Engine",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Trigger": "The user uses a Special Move",
     "Effect": "The triggering Move gains [[keyword:Smite]] for this use. After resolving, create [[move:Electric Terrain]] in a Blast 5, centered on the user, that lasts until the end of the Encounter. Any combatants in those squares are affected as if by the Field Move [[move:Electric Terrain]], rather than any other Field Move.",
     "Bonus": "The squares in a Burst 1 around the user count as [[move:Electric Terrain]]."
@@ -961,7 +961,7 @@
   },
   {
     "Name": "Harvest",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Effect": "Whenever the user trades in a Digestion Buff from a Berry, flip a coin. On heads, the user gains all the benefits of the Digestion Buff, but the Buff is not used up. On tails, the Buff is consumed normally. While in Sunny Weather, the Buff is never consumed. The user may trade in a Digestion Buff up to once per turn during an encounter, but only until they flip \"Tails\"."
   },
   {
@@ -971,25 +971,25 @@
   },
   {
     "Name": "Haunting Elegy",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user uses a Move with the [[keyword:Sonic]] keyword",
     "Effect": "The triggering Move may be originated from any square within 3 meters of the user and may become Ghost Typed. If the Move was a Status Class Move, you may treat it as a Special Move with DB1. This ability may not be used with [[move:Perish Song]]."
   },
   {
     "Name": "Hay Fever",
-    "Frequency": "At-Will – Swift Action",
+    "Frequency": "At-Will — Swift Action",
     "Trigger": "The user uses a Status Move; or the user ends their turn while [[status:Sleep]](Asleep).",
     "Effect": "The user creates a Burst 2 or Close Blast 3 of allergenic pollen. All Trainers and Pokémon in the burst that are not Bug, Grass, or Poison Typed lose a Tick of Hit Points. This Ability cannot be activated in Rainy Weather, Sandstorms, or if it is Hailing."
   },
   {
     "Name": "Healer",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Target": "An Adjacent Pokémon or Trainer",
     "Effect": "The target is cured of all Status conditions."
   },
   {
     "Name": "Heat Mirage",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user uses a Fire-Type Move",
     "Effect": "The user's Evasion is increased by +3 until the beginning of their next turn."
   },
@@ -1005,7 +1005,7 @@
   },
   {
     "Name": "Heliovolt",
-    "Frequency": "At-Will – Swift Action",
+    "Frequency": "At-Will — Swift Action",
     "Trigger": "The user uses an Electric-Type Move",
     "Effect": "For 1 full round, the user gains +1 Evasion and is considered to be in Sunny Weather."
   },
@@ -1026,13 +1026,13 @@
   },
   {
     "Name": "Horde Break",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user changes from School Form to Solo Form",
     "Effect": "The user is cured of all Status Conditions."
   },
   {
     "Name": "Hospitality",
-    "Frequency": "Scene x2 – Free Action",
+    "Frequency": "Scene x2 — Free Action",
     "Trigger": "The user uses a Move",
     "Effect": "The triggering Move may gain the [[keyword:Friendly]] Keyword. After resolving, choose an ally that is adjacent to any target of the triggering move. The chosen Ally gains 2 ticks of temporary Hit Points. You may expend both uses of this Ability at once to choose an additional Ally."
   },
@@ -1053,7 +1053,7 @@
   },
   {
     "Name": "Hydration",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "The user is cured of one Status Affliction. Hydration's Frequency is ignored if used during Rainy Weather."
   },
   {
@@ -1068,7 +1068,7 @@
   },
   {
     "Name": "Ice Body",
-    "Frequency": "Daily x5 – Swift Action",
+    "Frequency": "Daily x5 — Swift Action",
     "Effect": "The user gains a Tick of Hit Points. Ice Body may only be used while the user is under 50% Hit Points or in Hailing Weather.",
     "Bonus": "The user is immune to Hit Point loss from Hail"
   },
@@ -1079,7 +1079,7 @@
   },
   {
     "Name": "Ice Jet",
-    "Frequency": "Scene – Shift Action",
+    "Frequency": "Scene — Shift Action",
     "Effect": "The user creates an area of Snow in a Burst 2 around themselves, as per the Move [[move:Snowscape]], which lasts until the end of the user's next round. The user may also choose to Shift as though they had a speed of Sky 6, and does not provoke Attacks of Opportunity when moving this way. This movement may be made before or after creating the Snowstorm.",
     "Bonus": "The user adds +1 to their Jump Capabilities."
   },
@@ -1090,7 +1090,7 @@
   },
   {
     "Name": "Ice Shield",
-    "Frequency": "Scene – Standard Action, Interrupt",
+    "Frequency": "Scene — Standard Action, Interrupt",
     "Effect": "The user places up to 3 segments of Ice Wall; each segment must be continuous with another segment, and at least one must be adjacent to the user. These Ice Walls count as Blocking Terrain and last until the end of the encounter or until they are destroyed. Each Ice Wall segment is 2 meters tall, 1 meter wide, and 2 centimeters thick. Each segment has 10 Hit Points, 5 Damage Reduction, and takes damage as if it was Ice-Type."
   },
   {
@@ -1120,7 +1120,7 @@
   },
   {
     "Name": "Innards Out",
-    "Frequency": "Scene x2 – Free Action",
+    "Frequency": "Scene x2 — Free Action",
     "Trigger": "The user is hit by a Damaging Attack",
     "Effect": "The user resists the triggering attack one step further. After the attack is resolved, a foe within 2 meters loses Hit Points equal to twice the amount of Hit Points lost by the user from the triggering attack, even if the triggering attack caused the user to Faint."
   },
@@ -1136,12 +1136,12 @@
   },
   {
     "Name": "Interference",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "The accuracy of all foes within 3 meters is reduced by -2 for 1 full round."
   },
   {
     "Name": "Intimidate",
-    "Frequency": "Scene x2 – Swift Action",
+    "Frequency": "Scene x2 — Swift Action",
     "Target": "A Pokémon or Trainer within 5m",
     "Effect": "The target is [[status:Flinch]](Flinched) and loses 1 Combat Stage in your choice of Attack or Special Attack. You may target a specific foe only once per Scene with Intimidate."
   },
@@ -1152,7 +1152,7 @@
   },
   {
     "Name": "Iron Barbs",
-    "Frequency": "At-Will – Free Action, Reaction",
+    "Frequency": "At-Will — Free Action, Reaction",
     "Trigger": "The user is hit by a damaging Melee Attack",
     "Effect": "The attacker loses Hit Points equal to Tick of Hit Points."
   },
@@ -1163,20 +1163,20 @@
   },
   {
     "Name": "Juicy Energy",
-    "Frequency": "Daily – Free Action",
+    "Frequency": "Daily — Free Action",
     "Trigger": "The user trades in a Berry Juice Food Buff",
     "Effect": "Instead of gaining 30 Hit Points, the user gains Hit Points equal to their Level."
   },
   {
     "Name": "Justified",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user is hit by a damaging Dark Type Move or an Attack of Opportunity",
     "Effect": "The user may raise its Attack or Special Attack by +1 Combat Stage.",
     "Bonus": "The user always gains a +4 bonus to Skill Checks made to Intercept."
   },
   {
     "Name": "Kampfgeist",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user takes Bug, Dark, or Rock-Type Damage",
     "Effect": "The triggering damage is resisted one step further.",
     "Bonus": "The user gains STAB on Fighting-Type Moves."
@@ -1188,7 +1188,7 @@
   },
   {
     "Name": "Klutz",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user hits with a Melee Attack",
     "Effect": "Choose one of the target's Held Items or Accessory Slot Items. It is knocked to the ground.",
     "Bonus": "The Pokémon ignores the effects of all held Items in its possession. The user may drop Held Items At-Will as a Free Action during their turn, even if they have Status Afflictions that prevent them from taking actions."
@@ -1210,17 +1210,17 @@
   },
   {
     "Name": "Leaf Gift",
-    "Frequency": "Daily – Extended Action",
+    "Frequency": "Daily — Extended Action",
     "Effect": "The user is adept at crafting clothes for itself out of common leaves. As an extended action, the user may craft a Leaf Suit listed below by activating this Ability; each suit has different effects on the user. The user may only wear one Leaf Suit at a time; building a new suit destroys previous suits. Nourishing Suit - Effect: Grants the [[ability:Sun Blanket]] and [[ability:Leaf Guard]] Abilities. Heavy Suit - Effect: Grants the Sturdy and [[ability:Overcoat]] Abilities. Vibrant Suit - Effect: Grants the Chlorophyll and Photosynthesis Abilities."
   },
   {
     "Name": "Leaf Guard",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "The user is cured of one Status Affliction. Leaf Guard's Frequency is ignored if used during Sunny Weather."
   },
   {
     "Name": "Leaf Rush",
-    "Frequency": "Scene x2 – Free Action, Priority",
+    "Frequency": "Scene x2 — Free Action, Priority",
     "Effect": "The user may activate Leaf Rush to use a Grass-Type Move with Priority. If the Move is a Damaging Move, the user adds half their Speed Stat to the Damage Roll.",
     "Note": "This Ability was replaced by Accelerate in the Sun and Moon Pokédex."
   },
@@ -1241,7 +1241,7 @@
   },
   {
     "Name": "Life Force",
-    "Frequency": "Daily x3 – Swift Action",
+    "Frequency": "Daily x3 — Swift Action",
     "Effect": "The user gains two Ticks of Hit Points."
   },
   {
@@ -1251,12 +1251,12 @@
   },
   {
     "Name": "Lightning Kicks",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Effect": "The user may activate this Ability to use any Move with \"Kick\" in the name as a Priority Move, and gain a +4 Bonus to the attack's Accuracy Roll."
   },
   {
     "Name": "Lightning Rod",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "A ranged Electric Type Move is used within 10 Meters of the user.",
     "Effect": "The Move is turned into a 1-Target Move and is re-directed at the user without fail, and cannot miss. This negates Lock-On or [[move:Mind Reader]]. The user's Special Attack is then raised by +1 Combat Stage.",
     "Bonus": "The user is immune to the damage and effects of Electric Type attacks. [[abilitykeyword:Defensive]]."
@@ -1273,7 +1273,7 @@
   },
   {
     "Name": "Lingering Aroma",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Target": "All foes and allies within 2 meters",
     "Effect": "Foes within range are pushed 1 meter towards the user. Allies within Range gain Lingering Aroma until the end of the Scene or until they are switched out, if they don't already have it."
   },
@@ -1284,7 +1284,7 @@
   },
   {
     "Name": "Liquid Voice",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user uses a Move with the [[keyword:Sonic]] keyword",
     "Effect": "The triggering move loses the [[keyword:Sonic]] keyword, but gains the [[keyword:Friendly]] keyword and becomes Water Typed. If the Move was a Status Class Move, you may treat it as a Special Move with DB1."
   },
@@ -1295,12 +1295,12 @@
   },
   {
     "Name": "Lullaby",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Effect": "[[abilitykeyword:Connection]] - [[move:Sing]]. Whenever the user uses the Move \"[[move:Sing]]\", they may activate this Feature. The user then picks a Pokémon or Trainer being targeted by Sing; Sing automatically hits that target."
   },
   {
     "Name": "Lunchbox",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user trades in a Food Buff",
     "Effect": "The user gains a Tick of Temporary Hit Points. These Temporary Hit Points stack with any Temporary Hit Points granted by the triggering Food Buff."
   },
@@ -1311,13 +1311,13 @@
   },
   {
     "Name": "Maelstrom Pulse",
-    "Frequency": "Scene x2 – Free Action, Priority",
+    "Frequency": "Scene x2 — Free Action, Priority",
     "Effect": "The user may activate Maelstrom Pulse to use a Water-Type Move with Priority. If the Move is a Damaging Move, the user adds half their Speed Stat to the Damage Roll.",
     "Note": "This Ability was replaced by Accelerate in the Sun and Moon Pokédex."
   },
   {
     "Name": "Magic Bounce",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user is hit by a Status Move",
     "Effect": "The user may reflect the Move back to the attacker. This Ability may be used to change the placement and affiliation of any Hazards being set within 10 meters of the user as well. [[abilitykeyword:Defensive]]."
   },
@@ -1328,7 +1328,7 @@
   },
   {
     "Name": "Magician",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user hits a foe with a damaging Single-Target attack",
     "Effect": "The user takes the target's Held Item. This Ability may not be triggered if the user is already holding a Held Item."
   },
@@ -1340,7 +1340,7 @@
   },
   {
     "Name": "Magnet Pull",
-    "Frequency": "Scene x3 – Swift Action",
+    "Frequency": "Scene x3 — Swift Action",
     "Target": "A Steel-Type Pokémon within 6 meters",
     "Effect": "Pick Two Effects: \n- The target is pushed or pulled X meters directly away or towards the user. X is up to 6 meters minus the target's [[keyword:Weight Class]]. \n- Until the end of the user's next turn, the target may not move more than 6 meters away from the user. \n- Until the end of the user's next turn, the target may not move closer than 3 meters to the user."
   },
@@ -1356,7 +1356,7 @@
   },
   {
     "Name": "Memory Wipe",
-    "Frequency": "Scene – Special",
+    "Frequency": "Scene — Special",
     "Effect": "If used as a Swift Action, the last Move used by the target becomes [[status:Disabled]]. If used as a Standard Action, the target is [[status:Flinch]](Flinched) and [[status:Paralysis]](Paralyzed). If used as an Extended Action that takes about 1 minute, it can erase up to 10 minutes that have occurred within the last 30 minutes from the target's memory."
   },
   {
@@ -1366,13 +1366,13 @@
   },
   {
     "Name": "Migraine",
-    "Frequency": "Scene x2 – Free Action",
+    "Frequency": "Scene x2 — Free Action",
     "Trigger": "The user hits with [[move:Confusion]] while at 50% Hit Points or less",
     "Effect": "[[abilitykeyword:Connection]] - [[move:Confusion]]. Confusion automatically gives its target the Confusion Affliction and is a Critical Hit."
   },
   {
     "Name": "Mimicry",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Effect": "The user changes their Type to match the field. Pick one type from the following table. If two or more rows are relevant (such as because of Weather), pick one. Your GM may provide additional options should they choose (for instance, an Ethereal Forest may provide Psychic and Fairy options.)",
     "Note": "This table may be used for Camouflage, too.",
     "table": {
@@ -1469,12 +1469,12 @@
   },
   {
     "Name": "Mini-Noses",
-    "Frequency": "Daily – Standard Action",
+    "Frequency": "Daily — Standard Action",
     "Effect": "The user detaches up to three Mini-Noses from themselves and places them adjacent to them on the battlefield. These Mini-Noses have HP equal to the user's level but otherwise uses their user's stats. Each Mini-Nose has a Levitate Speed of 4. The user may Shift them each round on their turn, and they may originate any Ranged Move from one of the Mini-Noses instead of themselves if they choose. If a Mini-Nose is reduced to 0 HP, it is destroyed and takes a full 24 hours to regrow, one at a time. If the user has less than three grown Mini-Noses, then this ability can only place as many on the field as are available. All Mini-Noses deactivate, but are not destroyed, if the user is [[status:Fainted]]. Mini-Noses cannot be made to Shift more than 5 meters away from the user; if they are forced farther away, they will automatically Shift toward the user on the user's turn."
   },
   {
     "Name": "Minus",
-    "Frequency": "Scene x2 – Free Action, Reaction",
+    "Frequency": "Scene x2 — Free Action, Reaction",
     "Trigger": "A foe within 10m has Combat Stages lowered",
     "Effect": "The target loses an additional Combat Stage in one stat lowered by the triggering effect."
   },
@@ -1485,18 +1485,18 @@
   },
   {
     "Name": "Mirror Armor",
-    "Frequency": "At-Will – Free Action, Reaction",
+    "Frequency": "At-Will — Free Action, Reaction",
     "Trigger": "A foe's Move or Ability directly lowers the user's CS (including Effect Ranges, but not including things like Status)",
     "Effect": "The user's CS are instead not lowered, and the triggering foe's CS in the affected stats are instead lowered the same amount the user's would have been."
   },
   {
     "Name": "Missile Launch",
-    "Frequency": "Scene x2 – Standard Action",
+    "Frequency": "Scene x2 — Standard Action",
     "Effect": "[[abilitykeyword:Connection]] – [[move:Dragon Darts]]. The user places two Dreepy Tokens within 6m. The user may move all Dreepy Tokens it controls 4m as a Swift Action. A Dreepy Token can freely enter other creatures' squares as part of this movement, which destroys the token, and causes the creature to suffer an AC2 DB 5 Physical Dragon-Type attack as if from the user of Missile Launch. Dreepy Tokens may be targeted. They have the same evasions as the user, and any damage destroys them (including from Smite damage)."
   },
   {
     "Name": "Misty Surge",
-    "Frequency": "Scene x3 – Swift Action",
+    "Frequency": "Scene x3 — Swift Action",
     "Effect": "The Field becomes Misty, as if affected by the Move [[move:Misty Terrain]], for one full round."
   },
   {
@@ -1526,7 +1526,7 @@
   },
   {
     "Name": "Mouthful",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Trigger": "The user hits a smaller foe with a Melee Move",
     "Effect": "[[abilitykeyword:Connection]] – [[move:Order Up]]. The user may attempt a Grapple as a Free Action; this Grapple automatically hits, but still requires an opposed Skill Check.",
     "Bonus": "While dominant in a Grapple, the user does not suffer the usual penalties for being in a Grapple."
@@ -1543,7 +1543,7 @@
   },
   {
     "Name": "Mud Shield",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "The user gains two ticks worth of Temporary Hit Points.",
     "Bonus": "When standing on any muddy or dirty terrain that is either Slow or Rough Terrain, the user gains +5 Damage Reduction. [[abilitykeyword:Defensive]]."
   },
@@ -1554,24 +1554,24 @@
   },
   {
     "Name": "Multitype",
-    "Frequency": "At-Will - Free Action",
+    "Frequency": "At-Will — Free Action",
     "Effect": "The user changes its Elemental Type to any of the Elemental Types. Multitype cannot be copied or disabled."
   },
   {
     "Name": "Mummy",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user is hit by a Melee Attack",
     "Effect": "Disable one of the user's Abilities for the rest of the Scene or until they are switched out."
   },
   {
     "Name": "Mycelium Might",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "A Round of Initiative ends",
     "Effect": "The user may target a foe with a Status-Class Move as a Free Action. The foe's Abilities are ignored for this Move, Grass-Types are affected even if the Move has the [[keyword:Powder]] keyword, and Blessings or Interrupts cannot be activated in response."
   },
   {
     "Name": "Natural Cure",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Effect": "Whenever the user is returned to its Poké Ball or Takes A Breather, it may activate Natural Cure to cure itself of all Persistent Status Afflictions."
   },
   {
@@ -1606,7 +1606,7 @@
   },
   {
     "Name": "Noble Steed",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Effect": "The user may use a 1-Target Damaging Move this turn as though it had the [[keyword:Pass]] keyword.",
     "Bonus": "Whenever you Shift through a square occupied by an ally that is equal or smaller in size, you can move the ally with you. Allies moved this way do not provoke Attacks of Opportunity. At the end of the Shift, the user chooses if the ally is released in an adjacent square or if the ally begins mounting the user. In addition, the user's Pass moves gain the [[keyword:Friendly]] Keyword."
   },
@@ -1627,18 +1627,18 @@
   },
   {
     "Name": "Omen",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "Choose a Pokémon or Trainer within 5 meters. The target's Accuracy is lowered by 2."
   },
   {
     "Name": "Opportunist",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The Combat Stages of a foe are raised",
     "Effect": "The Combat Stages of either the user or an adjacent ally are raised the same amount."
   },
   {
     "Name": "Orichalcum Pulse",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Trigger": "The user uses a Physical Move",
     "Effect": "The triggering Move gains [[keyword:Smite]] for this use. After resolving, create Prehistoric Weather in a Blast 5, centered on the user, that lasts until the end of the Encounter. Any combatants in those squares are affected by Prehistoric Weather, rather than any other Weather Effect. Prehistoric Weather counts as Sunny Weather for the purposes of any Abilities, Features or Moves, but Fire-type Moves gain a +10 damage bonus instead. Additionally, Combatants in Prehistoric Weather are immune to [[status:Frozen]].",
     "Bonus": "The squares in a Burst 1 around the user count as Prehistoric Weather."
@@ -1665,7 +1665,7 @@
   },
   {
     "Name": "Pack Hunt",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "An adjacent foe is damaged by an ally's Melee Attack",
     "Effect": "The user may make a Physical Attack with an AC of 5 against the triggering foe. If the attack hits, the foe loses a Tick of Hit Points."
   },
@@ -1676,7 +1676,7 @@
   },
   {
     "Name": "Parry",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user is hit by a Melee Attack",
     "Effect": "The attack instead misses. [[abilitykeyword:Defensive]]."
   },
@@ -1692,7 +1692,7 @@
   },
   {
     "Name": "Perish Body",
-    "Frequency": "Daily – Standard Action, Reaction",
+    "Frequency": "Daily — Standard Action, Reaction",
     "Trigger": "The user is hit with a Melee attack",
     "Effect": "The triggering creature and the user each receive a Perish Count of 3. At the beginning of each of the target's turns, their Perish count is lowered by 1. Once a Perish Count reaches 0, set the Pokémon's Hit Points to 0. A Perish Count disappears if a target returns to their Poké Ball, Takes a Breather, or is knocked out. Perish Body never causes Massive Damage. [[abilitykeyword:Defensive]]."
   },
@@ -1703,44 +1703,44 @@
   },
   {
     "Name": "Pickpocket",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user is hit by an opponent with a Melee Attack",
     "Effect": "If the opponent has a Held Item and the user does not, the user takes the Held Item the opponent is holding."
   },
   {
     "Name": "Pickup",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Target": "A combatant within 5 meters that is holding an Item.",
     "Effect": "Choose an Item the target is holding. The user gains a faux copy of the Item. This copy has the same effects as the Item copied, but disappears at the end of the Encounter. If the Item was a consumable, the original is also destroyed at the same time if it wasn't consumed by then.",
     "Bonus": "Grants [[capability:Scavenger]]"
   },
   {
     "Name": "Pixilate",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user uses a Normal-Type damaging Move",
     "Effect": "The Move is changed to be Fairy-Type."
   },
   {
     "Name": "Plus",
-    "Frequency": "Scene x2 – Free Action, Reaction",
+    "Frequency": "Scene x2 — Free Action, Reaction",
     "Trigger": "An ally within 10m has Combat Stages raised",
     "Effect": "The target gains an additional Combat Stage in one stat raised by the triggering effect."
   },
   {
     "Name": "Poison Heal",
-    "Frequency": "Daily – Free Action",
+    "Frequency": "Daily — Free Action",
     "Trigger": "The user becomes [[status:Poisoned]]",
     "Effect": "For the rest of the encounter, while [[status:Poisoned]] or [[status:Badly Poisoned]], the user gains a Tick of Hit Points at the beginning of each turn instead of losing any Hit Points from [[status:Poisoned]](Poison). At the end of the encounter, the user is cured of the Poison Status. Additionally, the user does not have any Combat Stages lowered from being [[status:Poisoned]]."
   },
   {
     "Name": "Poison Point",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user is hit by a Melee Move",
     "Effect": "The attacking foe is [[status:Poisoned]]."
   },
   {
     "Name": "Poison Puppeteer",
-    "Frequency": "At-Will – Swift Action",
+    "Frequency": "At-Will — Swift Action",
     "Target": "A [[status:Poisoned]] or [[status:Badly Poisoned]] foe within 3m",
     "Effect": "The target is Pushed 3m in any direction of the user's choice. If this movement is stopped by Blocking Terrain, the target becomes [[status:Confusion]](Confused). If this movement is stopped by another foe, choose that foe or the target to become [[status:Poisoned]] or [[status:Confusion]](Confused)."
   },
@@ -1761,7 +1761,7 @@
   },
   {
     "Name": "Power Construct",
-    "Frequency": "Daily – Swift Action",
+    "Frequency": "Daily — Swift Action",
     "Effect": "The user changes to Complete Forme until the end of the Scene, and gains Temporary Hit Points equal to half of the maximum hit points that Complete Forme would have. The user cannot gain Temporary Hit Points from other sources while in Complete Forme.",
     "Special": "The user can only use Power Construct while below 50% HP. The user still uses the HP total and HP Maximum of the Forme that it was in (10% or 50% Forme) before entering Complete Forme. Both Formes must still follow BSR."
   },
@@ -1772,18 +1772,18 @@
   },
   {
     "Name": "Power of Alchemy",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Effect": "The Pokémon gains an Ability known by the Target for the remainder of the encounter, or until it is [[status:Fainted]]."
   },
   {
     "Name": "Prankster",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "The user may use a Status Move targeting foes as a Free Action. This Move cannot benefit from Priority.",
     "Bonus": "The user may use Status Moves as Priority (Advanced)."
   },
   {
     "Name": "Pressure",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "All foes within 3 meters become [[status:Suppressed]]."
   },
   {
@@ -1793,7 +1793,7 @@
   },
   {
     "Name": "Prime Fury",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "The user becomes [[status:Rage]](Enraged), and gains +1 Combat Stage in each of Attack and Special Attack."
   },
   {
@@ -1803,19 +1803,19 @@
   },
   {
     "Name": "Probability Control",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Target": "Any roll made by yourself or an ally.",
     "Effect": "The user may reroll any roll, or have any ally reroll any roll that has been made. This leaves discoverable Psychic residue."
   },
   {
     "Name": "Propeller Tail",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "The user may make a Sprint Maneuver as a Free Action.",
     "Bonus": "The user may not be Intercepted, nor may any Abilities, Moves, or Features be activated to change the user's target. Any of those existing effects (such as [[move:Follow Me]]) fail."
   },
   {
     "Name": "Protean",
-    "Frequency": "At-Will – Swift Action",
+    "Frequency": "At-Will — Swift Action",
     "Trigger": "The user uses a Move",
     "Effect": "The user's Type changes to match the Type of the triggering Move. This Ability resolves before the Move is resolved (And thus you may apply STAB, and trigger other Features and Abilities appropriately)."
   },
@@ -1826,18 +1826,18 @@
   },
   {
     "Name": "Psionic Screech",
-    "Frequency": "Scene x2 – Free Action",
+    "Frequency": "Scene x2 — Free Action",
     "Trigger": "The user uses a Flying-Type Move",
     "Effect": "The Move is changed to be the Psychic Type. Any targets hit by the attack are [[status:Flinch]](Flinched)."
   },
   {
     "Name": "Psychic Surge",
-    "Frequency": "Scene x3 – Swift Action",
+    "Frequency": "Scene x3 — Swift Action",
     "Effect": "The Field becomes Weird, as if affected by the Move [[move:Psychic Terrain]], for one full round."
   },
   {
     "Name": "Pumpkingrab",
-    "Frequency": "Scene – Standard Action",
+    "Frequency": "Scene — Standard Action",
     "Effect": "The user automatically Grapples an adjacent foe and gains dominance."
   },
   {
@@ -1868,24 +1868,24 @@
   },
   {
     "Name": "Queenly Majesty",
-    "Frequency": "Scene x2 – Free Action",
+    "Frequency": "Scene x2 — Free Action",
     "Trigger": "An adjacent foe uses a Priority Move or an Interrupt action",
     "Effect": "[[abilitykeyword:Connection]] – [[move:Stomp]]. The user may attack the triggering foe with Stomp as a Free Action Interrupt.",
     "Bonus": "The user cannot be targeted by Interrupt Moves and Interrupts may not be declared in response to the user's actions."
   },
   {
     "Name": "Quick Cloak",
-    "Frequency": "At-Will – Standard Action",
+    "Frequency": "At-Will — Standard Action",
     "Effect": "Burmy quickly builds a cloak out of nearby materials; using leaves and twigs will give it a Grass Plant Cloak, using sand and rocks will give it a Ground Sandy Cloak, and using trash or scrap will give it a Steel Trash Cloak. While in a Cloak, Burmy gains the Type associated with the Cloak as a secondary Typing, which will become permanent upon evolution into Wormadam. Cloaks are destroyed if Burmy is hit for Super-Effective Damage, or if Burmy makes a new Cloak."
   },
   {
     "Name": "Quick Curl",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Effect": "[[abilitykeyword:Connection]] - [[move:Defense Curl]]. The user may activate this Ability to use [[move:Defense Curl]] as a Standard Action Interrupt and gain +10 Damage Reduction for 1 full round."
   },
   {
     "Name": "Quick Draw",
-    "Frequency": "Scene – Free Action, Interrupt",
+    "Frequency": "Scene — Free Action, Interrupt",
     "Trigger": "A foe uses a Move, and the user has not acted this round",
     "Effect": "The user immediately uses a Move on the triggering foe as a Standard Action Interrupt (this Move must still obey Frequency and Range). If this Move hits, the foe also gains a -2 penalty to their attack roll for the triggering attack, unless the foe cannot [[status:Flinch]].",
     "Bonus": "The user cannot be [[status:Flinch]](Flinched). [[abilitykeyword:Defensive]]."
@@ -1933,7 +1933,7 @@
   },
   {
     "Name": "RKS System",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Effect": "If the user is hit by a damaging attack, they may calculate damage as if they were Normal-Type instead. If they were already Normal-Type, they instead resist the damage one step further.",
     "Bonus": "The user's Type changes to match the Type of their held Memory Disc."
   },
@@ -1949,17 +1949,17 @@
   },
   {
     "Name": "Rain Dish",
-    "Frequency": "Daily x5 – Swift Action",
+    "Frequency": "Daily x5 — Swift Action",
     "Effect": "The user gains a Tick of Hit Points. Rain Dish may only be used while the user is under 50% Hit Points or in Rainy Weather."
   },
   {
     "Name": "Rally",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "The user and all allies within 10 meters may immediately Disengage 1 Meter as a free Action. Rally does not work on sleeping, paralyzed, stuck, fainted, or otherwise incapacitated allies."
   },
   {
     "Name": "Rattled",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user is hit by a Bug, Dark, or Ghost Type Move",
     "Effect": "The user's Speed is raised by +1 Combat Stage, and may immediately Disengage as a Free Action."
   },
@@ -1970,7 +1970,7 @@
   },
   {
     "Name": "Receiver",
-    "Frequency": "Special – Free Action",
+    "Frequency": "Special — Free Action",
     "Effect": "Each effect below may be used once per scene when triggered: • When an ally faints, the user selects one of their Abilities. The user gains that Ability until the end of the encounter. • When the user faints, they may grant use of one of their Basic Abilities to an ally on the field for the rest of the encounter."
   },
   {
@@ -1981,30 +1981,30 @@
   },
   {
     "Name": "Refreshing Veil",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Effect": "[[abilitykeyword:Connection]] – [[move:Aqua Ring]]. Whenever the user activates [[move:Aqua Ring]], they may activate this Feature to cure themselves of all Persistent Status Effects."
   },
   {
     "Name": "Refrigerate",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user uses a Normal-Type damaging Move",
     "Effect": "The Move is changed to be Ice-Type."
   },
   {
     "Name": "Regal Challenge",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Target": "Pokémon or Trainer within 5 Meters",
     "Effect": "Ask the target if they will show deference or defiance. If they choose Deference, the target loses their next Shift action and loses 3 CS in the Stat of the user's choice. If they choose Defiance, the user gains a +10 Bonus to all Damage Rolls for the rest of the Scene."
   },
   {
     "Name": "Regenerator",
-    "Frequency": "Daily x2 – Free Action",
+    "Frequency": "Daily x2 — Free Action",
     "Trigger": "The user is recalled into a Poké Ball, or Takes a Breather",
     "Effect": "The user gains Hit Points equal to 1/3rd of its maximum Hit Points. Regenerator may be activated only once per Scene."
   },
   {
     "Name": "Revelation",
-    "Frequency": "Scene x2 – Free Action",
+    "Frequency": "Scene x2 — Free Action",
     "Trigger": "Someone within 10 meters uses a Damaging Dance Move",
     "Effect": "The user may immediately use the triggering Move as a Standard Action interrupt.",
     "Bonus": "Whenever the user uses a Dance Move, they gain +2 to Accuracy Rolls until the end of their next turn."
@@ -2031,7 +2031,7 @@
   },
   {
     "Name": "Rocket",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "A Round Begins",
     "Effect": "The user may take their turn at the top of the round. Priority, Interrupt, or Reaction Moves or Abilities cannot be declared in response to the user's turn.",
     "Bonus": "The user's Sky capability is increased by +2"
@@ -2044,12 +2044,12 @@
   },
   {
     "Name": "Root Down",
-    "Frequency": "At-Will – Shift Action",
+    "Frequency": "At-Will — Shift Action",
     "Effect": "[[abilitykeyword:Connection]] - [[move:Ingrain]]. While the user has the Ingrain Coat, they may activate this Ability to gain 5 Damage Reduction."
   },
   {
     "Name": "Rough Skin",
-    "Frequency": "At-Will – Free Action, Reaction",
+    "Frequency": "At-Will — Free Action, Reaction",
     "Trigger": "The user is hit by a damaging Melee Attack",
     "Effect": "The attacker loses a tick of Hit Points."
   },
@@ -2077,13 +2077,13 @@
   },
   {
     "Name": "Sand Spit",
-    "Frequency": "Scene – Free Action, Reaction",
+    "Frequency": "Scene — Free Action, Reaction",
     "Trigger": "The user is damaged by an attack from a foe within 2m",
     "Effect": "[[abilitykeyword:Connection]] – [[move:Sand Attack]]. The user attacks the triggering foe with [[move:Sand Attack]] as a Free Action."
   },
   {
     "Name": "Sand Stream",
-    "Frequency": "Scene x3 – Swift Action",
+    "Frequency": "Scene x3 — Swift Action",
     "Effect": "The Weather changes to a Sandstorm for 1 full round.",
     "Bonus": "The user is immune to Hit Point loss from Sandstorms."
   },
@@ -2099,7 +2099,7 @@
   },
   {
     "Name": "Schooling",
-    "Frequency": "Daily – Free Action",
+    "Frequency": "Daily — Free Action",
     "Effect": "The user changes to Schooling Forme, and gains Temporary Hit Points equal to half of its own maximum Hit Points. The user cannot gain Temporary Hit Points from other sources while in Schooling Forme. When the user is below half Maximum HP and has no Temporary Hit Points left, they change back into Solo Forme.",
     "Bonus": "The user has two sets of base stats; Solo and Schooling. The HP of both forms must be the same."
   },
@@ -2110,7 +2110,7 @@
   },
   {
     "Name": "Screen Cleaner",
-    "Frequency": "Daily – Standard Action",
+    "Frequency": "Daily — Standard Action",
     "Effect": "All Blessings on the field, both ally and enemy, are removed.",
     "Bonus": "The user is immune to non-Blocking Hazards, and destroys them when moving over them. Blocking Hazards are treated instead as Slow Terrain for the purposes of movement only (the user may still not target through them), and are destroyed if moved through."
   },
@@ -2121,14 +2121,14 @@
   },
   {
     "Name": "Seed Sower",
-    "Frequency": "Scene – Free Action, Reaction",
+    "Frequency": "Scene — Free Action, Reaction",
     "Trigger": "The user is damaged by a foe within 2m",
     "Effect": "[[abilitykeyword:Connection]] – [[move:Leech Seed]]. The user may use [[move:Leech Seed]] as a Free Action on the triggering foe. This attack cannot miss.",
     "Bonus": "The user counts as in [[move:Grassy Terrain]] when targeting foes affected by [[move:Leech Seed]]."
   },
   {
     "Name": "Sequence",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user uses an Electric Attack",
     "Effect": "For every Electric-Type Pokémon adjacent to the user, the triggering Attack deals an additional +3 Damage."
   },
@@ -2144,7 +2144,7 @@
   },
   {
     "Name": "Shackle",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "Shackle creates a Burst 3. All foes in the burst have their movement capabilities halved until the end of their next turn."
   },
   {
@@ -2154,13 +2154,13 @@
   },
   {
     "Name": "Shadow Tag",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Target": "An adjacent Trainer or Pokémon",
     "Effect": "The target's shadow becomes pinned to the target's current spot for 5 turns. During this time, the target is [[status:Slowed]] and [[status:Trapped]], and cannot move more than 5 meters from the spot their shadow is pinned to; even being Pushed and other forced movement effects cannot force the target to Move more than 5 meters from that spot."
   },
   {
     "Name": "Sharpness",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user uses a Move with the [[keyword:Slice]] keyword",
     "Effect": "The triggering Move ignores non-Speed Evasion, any DR, and the target's positive CS. Blessings may not be activated against it. After the Move is resolved, the user may Disengage up to 3m into any square adjacent to a target, as a Free Action.",
     "Bonus": "The user increases the Damage Base of Moves with the [[keyword:Slice]] keyword by +2.",
@@ -2168,7 +2168,7 @@
   },
   {
     "Name": "Shed Skin",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "The user is cured of one of [[status:Paralysis]], Freezing, [[status:Burned]](Burns), Poison, or [[status:Sleep]]."
   },
   {
@@ -2183,12 +2183,12 @@
   },
   {
     "Name": "Shell Cannon",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Effect": "When Blastoise uses [[move:Aqua Jet]], [[move:Dive]], [[move:Flash Cannon]], [[move:Hydro Cannon]], [[move:Hydro Pump]], Tackle, Waterfall, [[move:Water Gun]], and [[move:Water Spout]] they may activate this Ability to gain +2 to their Accuracy Roll and deals +4 Bonus Damage with Damage Rolls. When using [[move:Aqua Jet]], [[move:Dive]], Tackle, or Waterfall, Blastoise must shift in a straight line to their target to activate this Ability, but their Overland and Swim Speeds are increased by +2 when doing so."
   },
   {
     "Name": "Shell Shield",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Effect": "[[abilitykeyword:Connection]] - [[move:Withdraw]]. The user may activate this Ability to use [[move:Withdraw]] as a Standard Action Interrupt and gain +10 Damage Reduction for 1 full round."
   },
   {
@@ -2203,7 +2203,7 @@
   },
   {
     "Name": "Showdown Mode",
-    "Frequency": "Scene – Swift Action, Priority (Limited)",
+    "Frequency": "Scene — Swift Action, Priority (Limited)",
     "Effect": "The user enters Showdown Mode. While in Showdown Mode, the user's Melee Moves gain a +2 bonus to Critical Hit Range, deal bonus damage equal to the user's Tick Value, and after dealing damage with them, the user loses a Tick of Hit Points. The user may exit Showdown Mode as a Free Action."
   },
   {
@@ -2218,19 +2218,19 @@
   },
   {
     "Name": "Skill Link",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user hits with a Move with the [[keyword:Five Strike]] keyword.",
     "Effect": "The Triggering Move automatically hits 5 Times."
   },
   {
     "Name": "Sleight of Hand",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user attacks with a damaging Move that cannot miss.",
     "Effect": "The triggering Move instead has an AC of 2, but one legal target is [[status:Flinch]](Flinched) on a successful hit. A target can only be flinched once per Scene by this effect. This effect must be declared before making the attack."
   },
   {
     "Name": "Slick Trail",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "The user leaves behind [[keyword:Slick Hazards]] in every square they move into this Turn, including the one their movement starts on.",
     "Bonus": "The user may ignore [[keyword:Slick Hazards]] and does not have to stop shifting or become [[status:Vulnerable]] from them."
   },
@@ -2256,12 +2256,12 @@
   },
   {
     "Name": "Snow Warning",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Effect": "The Weather changes to Hail for 5 rounds. As a static effect the user is not damaged by Hail."
   },
   {
     "Name": "Snuggle",
-    "Frequency": "Scene – Standard Action",
+    "Frequency": "Scene — Standard Action",
     "Effect": "The user and the target each gain two ticks of Temporary Hit Points."
   },
   {
@@ -2271,7 +2271,7 @@
   },
   {
     "Name": "Solar Power",
-    "Frequency": "Scene x2 - Swift Action",
+    "Frequency": "Scene x2 — Swift Action",
     "Trigger": "The user rolls Damage",
     "Effect": "The user loses a Tick of Hit Points, and gains a bonus to the triggering damage roll equal to 5 + their Tick Value. Solar Power may be activated ignoring Frequency while in Sunny Weather."
   },
@@ -2282,7 +2282,7 @@
   },
   {
     "Name": "Sonic Courtship",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user uses [[move:Attract]]",
     "Effect": "[[abilitykeyword:Connection]] - [[move:Attract]]. The user may use [[move:Attract]] as if it had a range of \"Burst 3, [[keyword:Sonic]], [[keyword:Friendly]]\"."
   },
@@ -2298,19 +2298,19 @@
   },
   {
     "Name": "Soul Heart",
-    "Frequency": "Scene x2 – Free Action",
+    "Frequency": "Scene x2 — Free Action",
     "Trigger": "A combatant in the encounter Faints",
     "Effect": "The user receives +2 Special Attack Combat Stages and gains a tick of Temporary Hit Points."
   },
   {
     "Name": "Soulstealer",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user's attack causes a foe to Faint",
     "Effect": "The user removes one Injury from themselves and gains Hit Points equal to 25% of their Max Hit Points. If the triggering attack killed its target, the user instead removes all Injuries and recovers Hit Points equal to 50% of the user's Max Hit Points."
   },
   {
     "Name": "Sound Lance",
-    "Frequency": "Scene x2 – Swift Action",
+    "Frequency": "Scene x2 — Swift Action",
     "Trigger": "The user uses [[move:Supersonic]]",
     "Effect": "[[abilitykeyword:Connection]] – [[move:Supersonic]]. The target of Supersonic loses Hit Points equal to the user's Special Attack. This occurs even if Supersonic misses."
   },
@@ -2331,7 +2331,7 @@
   },
   {
     "Name": "Spinning Dance",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user is targeted by an attack, but is missed",
     "Effect": "If not [[status:Fainted]], [[status:Paralysis]](Paralyzed), or [[status:Sleep]](Asleep), the user gains +1 Evasion and may immediately Shift 1 meter."
   },
@@ -2342,18 +2342,18 @@
   },
   {
     "Name": "Splendorous Rider",
-    "Frequency": "Scene x2 – Swift Action",
+    "Frequency": "Scene x2 — Swift Action",
     "Effect": "The user may pick a Move from their Mount's known Moves that they do not already know. For the rest of the user's Turn, they may use that Move as though it was one of their own Moves. Note that this does not remove any frequency limitations – a Daily Move that the Mount knows may not be used more than once. This Ability may not be copied or transferred."
   },
   {
     "Name": "Spray Down",
-    "Frequency": "Scene x2 – Free Action",
+    "Frequency": "Scene x2 — Free Action",
     "Trigger": "The user hits an airborne target with a ranged 1-target attack",
     "Effect": "The triggering attack's target is knocked down to ground level, and loses all Sky or Levitate Speeds for 3 turns. During this time, they may be hit by Ground-Type Moves even if normally immune."
   },
   {
     "Name": "Sprint",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Trigger": "The user uses the Sprint Action during Combat",
     "Effect": "The user gains +2 Speed Combat Stages.",
     "Bonus": "The user's Overland Speed is increased by +2."
@@ -2370,14 +2370,14 @@
   },
   {
     "Name": "Stalwart",
-    "Frequency": "Scene – Free Action, Reaction",
+    "Frequency": "Scene — Free Action, Reaction",
     "Trigger": "The user receives Massive Damage",
     "Effect": "The user's Attack, Special Attack, Defense, and Special Defense all increase by 1 CS.",
     "Bonus": "The user may not be Intercepted, nor may any Abilities, Moves, or Features be activated to change the user's target. Any of those existing effects (such as [[move:Follow Me]]) fail."
   },
   {
     "Name": "Stamina",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user is hit by a Damaging Attack",
     "Effect": "The user receives +1 Defense Combat Stage. [[abilitykeyword:Defensive]]."
   },
@@ -2388,43 +2388,43 @@
   },
   {
     "Name": "Starlight",
-    "Frequency": "Daily – Swift Action",
+    "Frequency": "Daily — Swift Action",
     "Effect": "The user may activate Starlight while exposed to moonlight or starlight to become Luminous. As a Swift Action, the user may expend the Luminous condition to gain +2 Special Defense CS and +2 Evasion for the rest of the Scene."
   },
   {
     "Name": "Starswirl",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "[[abilitykeyword:Connection]] – [[move:Rapid Spin]]. The user may activate this Ability to use [[move:Rapid Spin]] as a Swift Action."
   },
   {
     "Name": "Static",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user is hit by a Melee Attack",
     "Effect": "The attacking foe becomes [[status:Paralysis]](Paralyzed)."
   },
   {
     "Name": "Steadfast",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user would be [[status:Flinch]](Flinched)",
     "Effect": "The user's Speed is raised by +1 Combat Stage.",
     "Bonus": "The user's Initiative is increased by +5."
   },
   {
     "Name": "Steam Engine",
-    "Frequency": "Scene x2 – Swift Action, Reaction",
+    "Frequency": "Scene x2 — Swift Action, Reaction",
     "Trigger": "The user is hit by a damaging Fire-Type or Water-Type Move, or begins their turn in Rainy Weather",
     "Effect": "[[abilitykeyword:Connection]] – [[move:Smokescreen]]. The user may use [[move:Smokescreen]] as a Free Action, ignoring frequency, centered on the user."
   },
   {
     "Name": "Steelworker",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user takes damage while adjacent to its Anchor",
     "Effect": "The user calculates damage as if it was only Steel-Typed.",
     "Bonus": "The user gains STAB on Steel-Type Moves that originate from its Anchor."
   },
   {
     "Name": "Stellar Blast",
-    "Frequency": "At-Will – Swift Action",
+    "Frequency": "At-Will — Swift Action",
     "Trigger": "The user hits a foe with a Move",
     "Effect": "[[abilitykeyword:Connection]] – [[move:Tera Blast]]. Choose a Type of the triggering foe. The user then Radiates that Type until the end of the Encounter or they begin Radiating another Type. While Radiating, the user and all allies within a Burst 2 around them receive a +10 Damage Bonus when using Moves of that Type.",
     "Bonus": "While Radiating a Type, the user may use [[move:Tera Blast]] as that Type. This does not change whether or not they gain STAB. Additionally, when using [[move:Tera Blast]] against a target that has changed Forme, it is one step more effective. This may not cause the Effectiveness to be raised above Doubly Super Effective.",
@@ -2438,19 +2438,19 @@
   },
   {
     "Name": "Sticky Smoke",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Effect": "[[abilitykeyword:Connection]] - [[move:Smokescreen]]. All targets that begin or end their turn in the target's Smokescreen have their Accuracy lowered by -1. This penalty may occur multiple times. This stacks with the usual penalties from Smokescreen."
   },
   {
     "Name": "Storm Drain",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "A ranged Water-Type Move is used within 10 Meters of the user.",
     "Effect": "The Move is turned into a 1-Target Move and is re-directed at the user without fail, and cannot miss. This negates Lock-On or [[move:Mind Reader]]. The user's Special Attack is then raised by +1 Combat Stage.",
     "Bonus": "The user is immune to the damage and effects of Water Type attacks. [[abilitykeyword:Defensive]]."
   },
   {
     "Name": "Strange Tempo",
-    "Frequency": "At-Will – Special",
+    "Frequency": "At-Will — Special",
     "Effect": "While [[status:Confusion]](Confused), the user may choose either to 1) As a Free Action, not to roll for Confusion, instead acting normally or 2) As a Standard Action, cure themselves of [[status:Confusion]] and gain +2 Combat Stages to the Stat of their choice."
   },
   {
@@ -2465,26 +2465,26 @@
   },
   {
     "Name": "Suction Cups",
-    "Frequency": "At-Will – Shift Action",
+    "Frequency": "At-Will — Shift Action",
     "Effect": "The user gains +5 Damage Reduction for 1 full round.",
     "Bonus": "The user is immune to Push effects. [[abilitykeyword:Defensive]]."
   },
   {
     "Name": "Sumo Stance",
-    "Frequency": "At-Will – Shift Action",
+    "Frequency": "At-Will — Shift Action",
     "Trigger": "The user hits a foe with a Melee Attack",
     "Effect": "The triggering foe is Pushed 1 meter away from the user and the user is immune to Push Effects for 1 full round.",
     "Bonus": "The user's [[keyword:Weight Class]] is increased by +1."
   },
   {
     "Name": "Sun Blanket",
-    "Frequency": "Daily x5 – Swift Action",
+    "Frequency": "Daily x5 — Swift Action",
     "Trigger": "The user gains Initiative.",
     "Effect": "The user gains a Tick of Hit Points. Sun Blanket may only be triggered while the user is under 50% Hit Points or in Sunny Weather."
   },
   {
     "Name": "Sunglow",
-    "Frequency": "Daily – Swift Action",
+    "Frequency": "Daily — Swift Action",
     "Effect": "The user may activate Sunglow while exposed to sunlight to become Radiant. As a Swift Action, the user may expend the Radiant condition to gain +2 Attack CS and +2 Accuracy for the rest of the Scene."
   },
   {
@@ -2499,7 +2499,7 @@
   },
   {
     "Name": "Supremacy",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user hits with a Move that cannot miss",
     "Effect": "Choose a legal target of the triggering Move. That target then reveals its Moves. Choose one of those Moves. That Move becomes [[status:Disabled]] for that target."
   },
@@ -2520,7 +2520,7 @@
   },
   {
     "Name": "Sway",
-    "Frequency": "Scene – Standard Action, Interrupt",
+    "Frequency": "Scene — Standard Action, Interrupt",
     "Trigger": "The user is hit by a damaging Melee attack",
     "Effect": "The triggering attack misses the user and hits the foe that made the attack instead. That foe may then be pushed to any empty square adjacent to the user."
   },
@@ -2536,23 +2536,23 @@
   },
   {
     "Name": "Sword of Ruin",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "Blessing – Any user affected by Sword of Ruin may activate it when dealing Physical Damage to deal damage one step more effectively against one target of their attack. Sword of Ruin may be activated 2 times, then disappears."
   },
   {
     "Name": "Symbiosis",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "The user chooses a Held Item they are holding. If the target is willing, they also gain the effects of the chosen item for the rest of the Scene. Items that are activated at a frequency may be activated independently by the user and the target."
   },
   {
     "Name": "Synchronize",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user is [[status:Paralysis]](Paralyzed), [[status:Frozen]], [[status:Burned]], [[status:Poisoned]], or put to [[status:Sleep]].",
     "Effect": "The foe which caused the Status Condition is given the same Status they inflicted."
   },
   {
     "Name": "Tablets of Ruin",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "Blessing – Any user affected by Tablets of Ruin may activate it when receiving Physical Damage to resist the damage one step. Tablets of Ruin may be activated 2 times, then disappears."
   },
   {
@@ -2562,13 +2562,13 @@
   },
   {
     "Name": "Tangling Hair",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user is hit by a Melee Attack",
     "Effect": "The attacker receives -1 Speed Combat Stage and is [[status:Slowed]] until the end of its next turn."
   },
   {
     "Name": "Targeting System",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Effect": "[[abilitykeyword:Connection]] – [[move:Lock-On]]. The user may activate this Ability to use [[move:Lock-On]] as a Swift Action."
   },
   {
@@ -2588,21 +2588,21 @@
   },
   {
     "Name": "Tera Cudgel",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user hits a target with [[move:Ivy Cudgel]].",
     "Effect": "[[abilitykeyword:Connection]] – [[move:Ivy Cudgel]]. Tera Cudgel's Effect depends on the user's current [[ability:Embody Aspect]] Forme. [[abilitykeyword:Innate]].",
     "Forme Effect": "\n- Teal Mask: The user may choose to have the attack deal damage as though it were one step less Effective; if they do so, they may then Disengage 3m and attack a different target with Ivy Cudgel as a Free Action, ignoring Frequency, dealing damage as though it were one step less Effective.\n- Wellspring Mask: The triggering target becomes Thornbound by the user until the end of the user's next turn. Thornbound characters suffer a -2 Accuracy and -10 damage penalty when targeting characters other than the user, and are treated as Slowed when Shifting away from the user.\n- Hearthflame Mask: The triggering target is Slowed for one full Round and all foes cardinally adjacent to it become Burned. If the user has not used their Shift Action this turn, they may expend it to additionally have the target become Stuck and all foes adjacent to them Slowed for one full Round.\n- Cornerstone Mask: The user may create 5 squares of Rocks. Each square must be cardinally adjacent to another square, and at least one must be adjacent to the user. Rocks count as Blocking Terrain against foes' Ranged Attacks, and deal a Tick of Hit Point Loss to grounded foes who step onto them. This Hit Point Loss applies only once per turn. Rocks disappear at the start of the user's next turn."
   },
   {
     "Name": "Tera Shell",
-    "Frequency": "Scene – Free Action, Interrupt",
+    "Frequency": "Scene — Free Action, Interrupt",
     "Trigger": "The user is hit by a Move",
     "Effect": "The user becomes the Type of their choice as long as that Type resists the Type of the triggering Move, until the end of the encounter. Replace all other Types.",
     "Special": "When the user changes type, they never change on what Moves they gain STAB. If they would gain STAB on a Move they did not before, they instead gain a +10 Damage Bonus."
   },
   {
     "Name": "Teraform Zero",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user starts their turn while having changed Type, or Radiating a Type.",
     "Effect": "[[abilitykeyword:Connection]] – [[move:Tera Starstorm]]. All Weather and Terrain effects currently on the Field end, and the user may choose any Weather Effect to replace them. The user may then change their Type to the one associated with the chosen Weather. Additionally, choose one and create the chosen Terrain anywhere within a Burst 4: \n» Three continuous squares of Blocking Terrain. \n» Two Blasts 3 of Slow Terrain \n» Two Blasts 3 of Rough Terrain",
     "Bonus": "When using [[move:Tera Starstorm]], it always changes to match the user's Type."
@@ -2614,7 +2614,7 @@
   },
   {
     "Name": "Thermal Exchange",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user is hit by a Fire-Type Move.",
     "Effect": "The user receives +1 Attack Combat Stage.",
     "Bonus": "The user is immune to [[status:Burned]](Burns). [[abilitykeyword:Defensive]]."
@@ -2636,7 +2636,7 @@
   },
   {
     "Name": "Tingle",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user hits an adjacent target foe with a 1-Target Move",
     "Effect": "The target loses a Tick of Hit Points and takes a -5 penalty to Damage Rolls for 1 full round."
   },
@@ -2657,7 +2657,7 @@
   },
   {
     "Name": "Tonguelash",
-    "Frequency": "Scene x2 – Free Action",
+    "Frequency": "Scene x2 — Free Action",
     "Trigger": "The user hits a target with Lick",
     "Effect": "[[abilitykeyword:Connection]] – [[move:Lick]]. Lick automatically [[status:Paralysis]](Paralyzes) and [[status:Flinch]](Flinches) its target.",
     "Bonus": "The user may use [[move:Lick]] as if it was Normal-Typed."
@@ -2679,47 +2679,47 @@
   },
   {
     "Name": "Toxic Boost",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "The user gains +3 Attack and Special Attack Combat Stages. Toxic Boost may only be used while [[status:Poisoned]] or [[status:Badly Poisoned]]. Special: If the user has the Immunity Ability, they can still become [[status:Poisoned]] and [[status:Badly Poisoned]] but do not lose Hit Points from these conditions."
   },
   {
     "Name": "Toxic Chain",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Trigger": "The user [[status:Poisoned]](Poisons) a foe",
     "Effect": "Choose another foe, they become [[status:Poisoned]], and it and the triggering foe become Chained to each other. Whenever a foe is damaged, every foe Chained to them becomes [[status:Vulnerable]] for one full round."
   },
   {
     "Name": "Toxic Debris",
-    "Frequency": "Scene x2 – Free Action",
+    "Frequency": "Scene x2 — Free Action",
     "Trigger": "The Target is hit by a damaging Physical Move",
     "Effect": "[[abilitykeyword:Connection]] – [[move:Toxic Spikes]]. The user may use the Move [[move:Toxic Spikes]] as a Free Action Reaction, ignoring frequency, targeting all tiles in a Burst 1 around the user."
   },
   {
     "Name": "Toxic Nourishment",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "The target is cured of their Poison and the user gains 3 ticks of Temporary Hit Points."
   },
   {
     "Name": "Trace",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Target": "A Trainer or Pokémon within 10 meters",
     "Effect": "The Pokémon gains an Ability known by the Target for the remainder of the encounter, or until it is [[status:Fainted]]."
   },
   {
     "Name": "Transistor",
-    "Frequency": "Scene x2 – Free Action",
+    "Frequency": "Scene x2 — Free Action",
     "Trigger": "The user hits with a damaging Electric-Type Move",
     "Effect": "One target hit by the attack becomes one stage more vulnerable to the attack (applied after all other modifiers). Immune targets are treated as initially double-resistant for the purposes of this Ability, and may be damaged normally."
   },
   {
     "Name": "Transporter",
-    "Frequency": "Daily x3 – Free Action",
+    "Frequency": "Daily x3 — Free Action",
     "Trigger": "You Teleport",
     "Effect": "[[abilitykeyword:Connection]] – [[move:Teleport]].\nChoose one effect: You activate Teleporter as if your Teleporter value were three times its normal value; or you may take one willing adjacent Pokémon or Trainer along with you as you teleport so long as you are touching them when you activate Transporter. You may expend two uses of Transporter at once to choose both effects."
   },
   {
     "Name": "Treasure Hoard",
-    "Frequency": "At-Will – Swift Action",
+    "Frequency": "At-Will — Swift Action",
     "Effect": "The user leaves their chest behind in an adjacent square, changing from Chest Forme to Roaming Forme. The chest counts as Blocking Terrain, and may not be moved. When next to their chest, the user may activate this ability again to remove the chest from the field and revert to Chest Forme. When the user faints or is recalled, the chest disappears and they revert to Chest Forme.",
     "Bonus": "While in Chest Forme, the user receives +5 Damage Reduction. While in Roaming Forme, the user does not provoke Attacks of Opportunity and gains +3 Overland."
   },
@@ -2740,7 +2740,7 @@
   },
   {
     "Name": "Turboblaze",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user damages a foe",
     "Effect": "The damaged foe's Abilities are disabled for the remainder of the encounter."
   },
@@ -2781,7 +2781,7 @@
   },
   {
     "Name": "Unnerve",
-    "Frequency": "At-Will – Swift Action",
+    "Frequency": "At-Will — Swift Action",
     "Target": "A Pokémon or Trainer within 6m",
     "Effect": "The target cannot trade in Food Buffs or gain positive Combat Stages until the user targets a different foe with this Ability, and becomes [[status:Suppressed]]. Any target may only be [[status:Suppressed]] by this Ability once per Scene."
   },
@@ -2797,7 +2797,7 @@
   },
   {
     "Name": "Variable Transmission",
-    "Frequency": "Daily – Extended Action",
+    "Frequency": "Daily — Extended Action",
     "Trigger": "The user is having a [Training] Feature applied by its Trainer.",
     "Effect": "[[abilitykeyword:Connection]] – See Below. The user may choose one of the following Types. Until that [Training] Feature no longer applies, the user gains STAB on Moves of that Type and grants the Ability associated with that Type, as well as letting the user learn the Move of that Type as if it was a Move with the [[abilitykeyword:Connection]] keyword for this Ability. [[abilitykeyword:Innate]].",
     "table": {
@@ -2843,12 +2843,12 @@
   },
   {
     "Name": "Vessel of Ruin",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "Blessing – Any user affected by Vessel of Ruin may activate it when receiving Special Damage to resist the damage one step. Vessel of Ruin may be activated 2 times, then disappears."
   },
   {
     "Name": "Vicious",
-    "Frequency": "Scene – Special",
+    "Frequency": "Scene — Special",
     "Trigger": "The user uses [[move:Hone Claws]]",
     "Effect": "[[abilitykeyword:Connection]] – [[move:Hone Claws]]. When this Ability is activated, choose one effect; the user gains another Standard Action this round; or the user increase their Critical Hit Range on all attacks by +2 for the remainder of the encounter."
   },
@@ -2859,7 +2859,7 @@
   },
   {
     "Name": "Vigor",
-    "Frequency": "Daily – Free Action",
+    "Frequency": "Daily — Free Action",
     "Trigger": "The user uses [[move:Endure]]",
     "Effect": "[[abilitykeyword:Connection]] – [[move:Endure]]. When this Ability is activated, after being set to 1 Hit Point, the user gains a Tick of Hit Points. Furthermore, if the Move that triggered Endure gave the user an Injury from Massive Damage, the user does not gain that Injury. [[abilitykeyword:Defensive]]."
   },
@@ -2875,7 +2875,7 @@
   },
   {
     "Name": "Voodoo Doll",
-    "Frequency": "Daily – Free Action",
+    "Frequency": "Daily — Free Action",
     "Trigger": "The user uses the Move [[move:Curse]] as a Ghost Type",
     "Effect": "[[abilitykeyword:Connection]] - [[move:Curse]]. Choose an additional target within 8 meters of the user to become [[status:Cursed]]."
   },
@@ -2886,13 +2886,13 @@
   },
   {
     "Name": "Wandering Spirit",
-    "Frequency": "Scene – Free Action, Reaction",
+    "Frequency": "Scene — Free Action, Reaction",
     "Trigger": "The user is hit by a Melee attack",
     "Effect": "The user exchanges Wandering Spirit with a random Ability of the opposing Pokémon, as per the Move [[move:Skill Swap]]."
   },
   {
     "Name": "Wash Away",
-    "Frequency": "Daily – Free Action",
+    "Frequency": "Daily — Free Action",
     "Trigger": "The user hits with a Water Type Move",
     "Effect": "Before the Move \"hits\", all Combat Stages on targets hit by the Move are reset to their default (usually 0), and all coats on the targets, except ones placed by [[move:Water Sport]], are destroyed."
   },
@@ -2909,7 +2909,7 @@
   },
   {
     "Name": "Water Compaction",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user is hit by a Water Type Move",
     "Effect": "The user receives +2 Defense Combat Stages. [[abilitykeyword:Defensive]]."
   },
@@ -2920,7 +2920,7 @@
   },
   {
     "Name": "Weak Armor",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user takes Physical damage.",
     "Effect": "The user may lower its Defense by 1 Combat Stage, and gain +1 Speed Combat Stage. This is done after the triggering damage is resolved."
   },
@@ -2931,7 +2931,7 @@
   },
   {
     "Name": "Weeble",
-    "Frequency": "At-Will – Standard Action, Reaction",
+    "Frequency": "At-Will — Standard Action, Reaction",
     "Trigger": "The user is hit by a damaging attack",
     "Effect": "The user may make an AC4 Physical Attack against an adjacent target. If the attack hits, the target loses Hit Points equal to 1/3rd of the damage taken by the user from the attack that triggered Weeble."
   },
@@ -2967,14 +2967,14 @@
   },
   {
     "Name": "Wind Power",
-    "Frequency": "Scene – Swift Action, Reaction",
+    "Frequency": "Scene — Swift Action, Reaction",
     "Trigger": "A foe or ally within 4m uses a Move with the [[keyword:Wind]] keyword",
     "Effect": "[[abilitykeyword:Connection]] – [[move:Charge]]. The user may use [[move:Charge]] as a Free Action.",
     "Wind Moves": "Air Cutter, Bleakwind Storm, Blizzard, Fairy Wind, Gust, Heat Wave, Hurricane, Icy Wind, Ominous Wind, Petal Blizzard, Sandsear Storm, Sandstorm, Silver Wind, Springtide Storm, Tailwind, Twister, Whirlwind, Wildbolt Storm"
   },
   {
     "Name": "Wind Rider",
-    "Frequency": "At-Will – Free Action, Reaction",
+    "Frequency": "At-Will — Free Action, Reaction",
     "Trigger": "A foe or ally within 4m uses a Move with the [[keyword:Wind]] keyword",
     "Effect": "The user may Disengage as a Free Action. Once per Scene, the user may also gain +1 CS in either Attack or Special Attack.",
     "Bonus": "Whenever the user Disengages for any reason, they may Shift 2 meters instead of 1. Additionally, they are immune to the damage and effects of Moves with the [[keyword:Wind]] keyword. [[abilitykeyword:Defensive]]."
@@ -2996,12 +2996,12 @@
   },
   {
     "Name": "Wistful Melody",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Effect": "[[abilitykeyword:Connection]] – [[move:Sing]]. Whenever the user uses [[move:Sing]], they may activate to his Ability to cause targets that are targeted by Sing have their Attack and Special Attack lowered by -2 CS each, whether Sing successfully hits that target or not. This Ability does not affect targets with the [[ability:Soundproof]] Ability."
   },
   {
     "Name": "Wobble",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user is hit by a damaging attack",
     "Effect": "The user may use either Counter or [[move:Mirror Coat]] as a Reaction, ignoring Frequency."
   },
@@ -3017,17 +3017,17 @@
   },
   {
     "Name": "Zen Mode",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "The user changes into Zen Mode forme for the rest of the Scene, and may use the Moves \"[[move:Flamethrower]]\" and \"[[move:Psychic]]\" as if they were on its Move List."
   },
   {
     "Name": "Zen Snowed",
-    "Frequency": "Scene – Swift Action",
+    "Frequency": "Scene — Swift Action",
     "Effect": "The user changes into [[ability:Zen Mode]] forme for the rest of the Scene, and may use the Moves \"[[move:Ice Punch]]\" and \"[[move:Fire Punch]]\" as if they were on its Move List."
   },
   {
     "Name": "Zero to Hero",
-    "Frequency": "Scene – Shift Action",
+    "Frequency": "Scene — Shift Action",
     "Special": "The user has two sets of Base Stats and Abilities; Zero and Hero. The HP of both forms must be the same.",
     "Trigger": "An ally is [[status:Fainted]] by a foe",
     "Effect": "The user is removed from the field. When they gain Initiative the next time, choose an ally or the triggering foe. The user reappears on a square adjacent to the chosen target in Hero forme. The user returns to Zero forme when combat ends. [[abilitykeyword:Innate]]."

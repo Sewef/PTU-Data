@@ -6,24 +6,24 @@
   },
   {
     "Name": "Atomize",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user uses a Normal-Type damaging Move",
     "Effect": "The Move is changed to be Nuclear-Type."
   },
   {
     "Name": "Bloodlust",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user damages an opponent with aMelee Attack",
     "Effect": "The user gains a tick of temporary Hit Points."
   },
   {
     "Name": "Chernobyl",
-    "Frequency": "Scene x2 – Swift Action",
+    "Frequency": "Scene x2 — Swift Action",
     "Effect": "The Weather changes to be Nuclear Fallout for 1 full round."
   },
   {
     "Name": "Deep Freeze",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "The user is hit with a Melee Attack",
     "Effect": "The attacking foe becomes [[status:Frozen]]. The foe is automatically cured of the [[status:Frozen]] Condition after 1 full round."
   },
@@ -44,7 +44,7 @@
   },
   {
     "Name": "Infuriate",
-    "Frequency": "Scene x2 – Free Action",
+    "Frequency": "Scene x2 — Free Action",
     "Trigger": "The user is damaged by a Physical Move",
     "Effect": "The user gains +1 Attack CS."
   },
@@ -60,13 +60,13 @@
   },
   {
     "Name": "Petrify",
-    "Frequency": "At-Will – Swift Action",
+    "Frequency": "At-Will — Swift Action",
     "Target": "Pokémon or Trainer within 5 meters",
     "Effect": "Lower the target’s Speed 1 Combat Stage. You may target a specific foe only once per Scene with Petrify. "
   },
   {
     "Name": "Quick Charge",
-    "Frequency": "Scene – Free Action",
+    "Frequency": "Scene — Free Action",
     "Trigger": "A Round begins",
     "Effect": "The user may take their turn at the top of the round. Priority, Interrupt, or Reaction Moves or Abilities cannot be declared in response to the user’s turn Bonus: The user’s Overland capability is increased by +2."
   },
@@ -82,7 +82,7 @@
   },
   {
     "Name": "Sharp Coral",
-    "Frequency": "At-Will – Free Action",
+    "Frequency": "At-Will — Free Action",
     "Trigger": "The user is hit by a damaging attack",
     "Effect": "The user gains -1 CS in the Defense hit by the attack. If this was in Defense, it gains +1 Attack CS. If this was in Special Defense, it gains +1 Special Attack CS."
   },
@@ -93,7 +93,7 @@
   },
   {
     "Name": "Stormbringer",
-    "Frequency": "Scene x3 – Swift Action",
+    "Frequency": "Scene x3 — Swift Action",
     "Effect": "The Weather changes to be a Thunderstorm for 1 full round."
   }
 ]
