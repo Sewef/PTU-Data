@@ -10940,7 +10940,7 @@
       },
       "Genders": "50.0% Male / 50.0% Female",
       "Diet": "Omnivore",
-      "Habitat": "Cave, Forest, Grassland, Mountain",
+      "Habitat": "Cave, Forest, Grassland, Mountain, Urban",
       "Egg Groups": "Field",
       "Average Hatch Rate": "7 Days"
     },
@@ -18509,7 +18509,7 @@
     "Skills": {
       "Athletics": "2d6+1",
       "Acrobatics": "2d6",
-      "Combat": "3d6",
+      "Combat": "3d6-1",
       "Stealth": "3d6+1",
       "Perception": "2d6",
       "Focus": "2d6"
@@ -20788,7 +20788,7 @@
     "Skills": {
       "Athletics": "2d6+1",
       "Acrobatics": "2d6",
-      "Combat": "3d6",
+      "Combat": "3d6-1",
       "Stealth": "3d6+1",
       "Perception": "2d6",
       "Focus": "2d6"
@@ -34147,7 +34147,7 @@
       "Athletics": "3d6",
       "Acrobatics": "2d6",
       "Combat": "3d6",
-      "Stealth": "3d6",
+      "Stealth": "3d6-3",
       "Perception": "1d6",
       "Focus": "4d6"
     },
@@ -34731,7 +34731,7 @@
       "Underdog"
     ],
     "Skills": {
-      "Athletics": "2d6",
+      "Athletics": "2d6-1",
       "Acrobatics": "2d6",
       "Combat": "2d6",
       "Stealth": "2d6",
@@ -64390,7 +64390,7 @@
       "Combat": "2d6",
       "Stealth": "2d6",
       "Perception": "4d6",
-      "Focus": "2d6"
+      "Focus": "2d6-2"
     },
     "Moves": {
       "Level Up Move List": [
@@ -65087,7 +65087,7 @@
       "Combat": "3d6",
       "Stealth": "2d6",
       "Perception": "6d6",
-      "Focus": "2d6"
+      "Focus": "2d6-3"
     },
     "Moves": {
       "Level Up Move List": [
@@ -96146,7 +96146,7 @@
       "Combat": "4d6+2",
       "Stealth": "3d6+2",
       "Perception": "3d6",
-      "Focus": "3d6"
+      "Focus": "3d6-2"
     },
     "Moves": {
       "Level Up Move List": [
@@ -133631,7 +133631,7 @@
     "Skills": {
       "Athletics": "3d6+2",
       "Acrobatics": "5d6+3",
-      "Combat": "4d6",
+      "Combat": "4d6-1",
       "Stealth": "4d6",
       "Perception": "3d6",
       "Focus": "3d6"
@@ -134362,7 +134362,7 @@
       "Athletics": "1d6",
       "Acrobatics": "2d6",
       "Combat": "2d6",
-      "Stealth": "1d6",
+      "Stealth": "1d6-1",
       "Perception": "3d6",
       "Focus": "2d6"
     },
@@ -135098,7 +135098,7 @@
       "Athletics": "3d6",
       "Acrobatics": "2d6+2",
       "Combat": "2d6",
-      "Stealth": "1d6",
+      "Stealth": "1d6-2",
       "Perception": "4d6",
       "Focus": "3d6"
     },
@@ -139085,7 +139085,7 @@
     "Skills": {
       "Athletics": "3d6",
       "Acrobatics": "3d6+1",
-      "Combat": "2d6",
+      "Combat": "2d6-1",
       "Stealth": "3d6",
       "Perception": "3d6+1",
       "Focus": "3d6+2"
@@ -151999,7 +151999,7 @@
       "Athletics": "2d6",
       "Acrobatics": "3d6",
       "Combat": "2d6",
-      "Stealth": "2d6",
+      "Stealth": "2d6-1",
       "Perception": "2d6+1",
       "Focus": "2d6"
     },
@@ -164464,7 +164464,7 @@
     "Skills": {
       "Athletics": "2d6",
       "Acrobatics": "2d6",
-      "Combat": "3d6",
+      "Combat": "3d6-1",
       "Stealth": "2d6",
       "Perception": "4d6",
       "Focus": "3d6"
@@ -167239,7 +167239,7 @@
       "Athletics": "5d6+2",
       "Acrobatics": "4d6",
       "Combat": "4d6+2",
-      "Stealth": "3d6",
+      "Stealth": "3d6-2",
       "Perception": "3d6",
       "Focus": "3d6+2"
     },
@@ -229586,7 +229586,7 @@
     ],
     "Skills": {
       "Athletics": "2d6",
-      "Acrobatics": "4d6",
+      "Acrobatics": "4d6-1",
       "Combat": "3d6",
       "Stealth": "4d6",
       "Perception": "3d6+2",
@@ -230821,7 +230821,7 @@
     "Skills": {
       "Athletics": "3d6+1",
       "Acrobatics": "2d6",
-      "Combat": "3d6",
+      "Combat": "3d6-1",
       "Stealth": "1d6+1",
       "Perception": "2d6",
       "Focus": "3d6"
@@ -251772,7 +251772,7 @@
       "Athletics": "5d6",
       "Acrobatics": "2d6",
       "Combat": "2d6",
-      "Stealth": "1d6",
+      "Stealth": "1d6-3",
       "Perception": "2d6",
       "Focus": "4d6"
     },
@@ -262532,7 +262532,7 @@
       "Athletics": "4d6+2",
       "Acrobatics": "5d6+3",
       "Combat": "1d6",
-      "Stealth": "2d6+1",
+      "Stealth": "2d6+1 (6d6+3 when in sky)",
       "Perception": "4d6+1",
       "Focus": "3d6+1"
     },
@@ -295460,7 +295460,7 @@
       },
       "Genders": "0.0% Male / 100.0% Female",
       "Diet": "Omnivore",
-      "Habitat": "Beach, Forest, Grassland, Mountain",
+      "Habitat": "Beach, Forest, Grassland, Mountain, Ocean",
       "Egg Groups": "None",
       "Average Hatch Rate": "75 Days"
     },
@@ -296509,7 +296509,7 @@
       },
       "Genders": "100.0% Male / 0.0% Female",
       "Diet": "Omnivore",
-      "Habitat": "Beach, Forest, Grassland, Mountain",
+      "Habitat": "Beach, Forest, Grassland, Mountain, Ocean",
       "Egg Groups": "None",
       "Average Hatch Rate": "75 Days"
     },
@@ -314511,7 +314511,7 @@
       "Mega Evolution": {
         "Icon": "398-mega",
         "Type": [
-          "Fightning",
+          "Fighting",
           "Flying"
         ],
         "Ability": "Contrary",
@@ -323371,7 +323371,7 @@
     ],
     "Skills": {
       "Athletics": "1d6+2",
-      "Acrobatics": "2d6",
+      "Acrobatics": "2d6-1",
       "Combat": "1d6",
       "Stealth": "3d6",
       "Perception": "3d6",
@@ -323523,7 +323523,7 @@
     ],
     "Skills": {
       "Athletics": "2d6",
-      "Acrobatics": "3d6",
+      "Acrobatics": "3d6-1",
       "Combat": "2d6",
       "Stealth": "4d6",
       "Perception": "4d6",
@@ -324153,7 +324153,7 @@
     ],
     "Skills": {
       "Athletics": "2d6",
-      "Acrobatics": "3d6",
+      "Acrobatics": "3d6-1",
       "Combat": "2d6",
       "Stealth": "4d6",
       "Perception": "4d6",
@@ -324778,7 +324778,7 @@
     ],
     "Skills": {
       "Athletics": "2d6",
-      "Acrobatics": "3d6",
+      "Acrobatics": "3d6-1",
       "Combat": "2d6",
       "Stealth": "4d6",
       "Perception": "4d6",
@@ -369571,7 +369571,7 @@
       "Athletics": "4d6",
       "Acrobatics": "4d6+2",
       "Combat": "3d6+2",
-      "Stealth": "3d6",
+      "Stealth": "3d6-2",
       "Perception": "4d6+2",
       "Focus": "3d6"
     },
@@ -416049,7 +416049,7 @@
     "Skills": {
       "Athletics": "4d6+3",
       "Acrobatics": "1d6",
-      "Combat": "4d6",
+      "Combat": "4d6-1",
       "Stealth": "2d6",
       "Perception": "4d6",
       "Focus": "5d6+2"
@@ -418196,7 +418196,7 @@
     "Skills": {
       "Athletics": "3d6",
       "Acrobatics": "2d6",
-      "Combat": "2d6",
+      "Combat": "2d6+1",
       "Stealth": "3d6+1",
       "Perception": "2d6+1",
       "Focus": "2d6+1"
@@ -456402,7 +456402,7 @@
     "Skills": {
       "Athletics": "2d6",
       "Acrobatics": "2d6+2",
-      "Combat": "2d6",
+      "Combat": "2d6-1",
       "Stealth": "3d6",
       "Perception": "2d6",
       "Focus": "2d6"
@@ -460427,7 +460427,7 @@
       "Athletics": "4d6+2",
       "Acrobatics": "3d6+2",
       "Combat": "4d6+2",
-      "Stealth": "3d6",
+      "Stealth": "3d6-1",
       "Perception": "3d6",
       "Focus": "3d6+2"
     },
@@ -467060,7 +467060,7 @@
     "Skills": {
       "Athletics": "3d6+1",
       "Acrobatics": "2d6",
-      "Combat": "3d6",
+      "Combat": "3d6-1",
       "Stealth": "2d6",
       "Perception": "3d6+1",
       "Focus": "3d6+1"
@@ -467517,7 +467517,7 @@
     "Skills": {
       "Athletics": "4d6+1",
       "Acrobatics": "2d6",
-      "Combat": "4d6",
+      "Combat": "4d6-2",
       "Stealth": "2d6",
       "Perception": "4d6+1",
       "Focus": "4d6+1"
@@ -480990,7 +480990,7 @@
       "Athletics": "5d6",
       "Acrobatics": "3d6",
       "Combat": "4d6+2",
-      "Stealth": "2d6",
+      "Stealth": "2d6-1",
       "Perception": "3d6",
       "Focus": "3d6+2"
     },
@@ -483531,7 +483531,7 @@
         "Type": [
           "Unchanged"
         ],
-        "Ability": "Unseen First",
+        "Ability": "Unseen Fist",
         "Stats": {
           "Attack": 4,
           "Defense": 3,
@@ -489660,7 +489660,7 @@
       "Acrobatics": "2d6",
       "Combat": "2d6",
       "Stealth": "2d6+1",
-      "Perception": "1d6",
+      "Perception": "1d6-1",
       "Focus": "2d6"
     },
     "Moves": {
@@ -492610,7 +492610,7 @@
     ],
     "Skills": {
       "Athletics": "3d6",
-      "Acrobatics": "3d6",
+      "Acrobatics": "3d6-1",
       "Combat": "3d6",
       "Stealth": "1d6+2",
       "Perception": "4d6+1",
@@ -532724,7 +532724,7 @@
     ],
     "Skills": {
       "Athletics": "2d6",
-      "Acrobatics": "1d6",
+      "Acrobatics": "1d6-1",
       "Combat": "2d6",
       "Stealth": "3d6+1",
       "Perception": "3d6+1",
@@ -538978,7 +538978,7 @@
       "Athletics": "6d6+2",
       "Acrobatics": "3d6",
       "Combat": "5d6+2",
-      "Stealth": "1d6",
+      "Stealth": "1d6-1",
       "Perception": "2d6",
       "Focus": "2d6"
     },
