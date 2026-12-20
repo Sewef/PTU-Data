@@ -2640,12 +2640,15 @@
         {
           "Level": 24,
           "Move": "U-Turn",
-          "Type": "Normal"
+          "Type": "Bug"
         },
         {
           "Level": 28,
           "Move": "Liquidation",
-          "Type": "Normal"
+          "Type": "Water",
+          "Tags": [
+            "Stab"
+          ]
         },
         {
           "Level": 32,
@@ -3007,12 +3010,15 @@
         {
           "Level": 30,
           "Move": "U-Turn",
-          "Type": "Normal"
+          "Type": "Bug"
         },
         {
           "Level": 36,
           "Move": "Liquidation",
-          "Type": "Normal"
+          "Type": "Water",
+          "Tags": [
+            "Stab"
+          ]
         },
         {
           "Level": 42,
@@ -3349,12 +3355,15 @@
         {
           "Level": 30,
           "Move": "U-Turn",
-          "Type": "Normal"
+          "Type": "Bug"
         },
         {
           "Level": 38,
           "Move": "Liquidation",
-          "Type": "Normal"
+          "Type": "Water",
+          "Tags": [
+            "Stab"
+          ]
         },
         {
           "Level": 46,
@@ -13581,7 +13590,7 @@
         {
           "Level": 18,
           "Move": "Agility",
-          "Type": "Normal"
+          "Type": "Psychic"
         },
         {
           "Level": 24,
@@ -16815,7 +16824,7 @@
         {
           "Level": 1,
           "Move": "Play Nice",
-          "Type": "Fairy"
+          "Type": "Normal"
         },
         {
           "Level": 5,
@@ -19378,7 +19387,7 @@
         {
           "Level": "Evo",
           "Move": "Decorate",
-          "Type": "Normal"
+          "Type": "Fairy"
         },
         {
           "Level": 5,
@@ -41790,7 +41799,7 @@
         {
           "Level": 28,
           "Move": "Detect",
-          "Type": "Normal"
+          "Type": "Fighting"
         },
         {
           "Level": 32,
@@ -42194,7 +42203,7 @@
         {
           "Level": 28,
           "Move": "Detect",
-          "Type": "Normal"
+          "Type": "Fighting"
         },
         {
           "Level": 32,
@@ -42742,7 +42751,7 @@
         {
           "Level": 28,
           "Move": "Detect",
-          "Type": "Normal"
+          "Type": "Fighting"
         },
         {
           "Level": 32,
@@ -46433,7 +46442,7 @@
         {
           "Level": 60,
           "Move": "Disable",
-          "Type": "Ghost"
+          "Type": "Normal"
         },
         {
           "Level": 66,

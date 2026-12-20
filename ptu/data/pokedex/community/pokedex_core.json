@@ -16390,7 +16390,7 @@
         {
           "Level": 37,
           "Move": "Lucky Chant",
-          "Type": "Psychic"
+          "Type": "Normal"
         },
         {
           "Level": 40,
@@ -17136,7 +17136,7 @@
         {
           "Level": 37,
           "Move": "Lucky Chant",
-          "Type": "Psychic"
+          "Type": "Normal"
         },
         {
           "Level": 40,
@@ -53557,7 +53557,10 @@
         {
           "Level": 17,
           "Move": "Psyshock",
-          "Type": "Normal"
+          "Type": "Psychic",
+          "Tags": [
+            "Stab"
+          ]
         },
         {
           "Level": 19,
@@ -74862,10 +74865,7 @@
         {
           "Level": 78,
           "Move": "Sheer Cold",
-          "Type": "Ice",
-          "Tags": [
-            "Stab"
-          ]
+          "Type": "Ice"
         }
       ],
       "TM/HM Move List": [
@@ -81755,12 +81755,12 @@
         {
           "Level": 27,
           "Move": "Crunch",
-          "Type": "Normal"
+          "Type": "Dark"
         },
         {
           "Level": 29,
           "Move": "Chip Away",
-          "Type": "Dark"
+          "Type": "Normal"
         },
         {
           "Level": 34,
@@ -112622,7 +112622,10 @@
         {
           "Level": 44,
           "Move": "Punishment",
-          "Type": "Steel"
+          "Type": "Dark",
+          "Tags": [
+            "Stab"
+          ]
         },
         {
           "Level": 47,
@@ -155389,7 +155392,7 @@
         {
           "Level": 46,
           "Move": "Heavy Slam",
-          "Type": "Eteel"
+          "Type": "Steel"
         }
       ],
       "TM/HM Move List": [
@@ -173565,7 +173568,10 @@
         {
           "Level": 26,
           "Move": "Earth Power",
-          "Type": "Rock"
+          "Type": "Ground",
+          "Tags": [
+            "Stab"
+          ]
         },
         {
           "Level": 29,
@@ -201291,7 +201297,7 @@
         {
           "Level": 36,
           "Move": "Telekinesis",
-          "Type": "Normal"
+          "Type": "Psychic"
         },
         {
           "Level": 41,
@@ -201325,7 +201331,7 @@
         {
           "Level": 61,
           "Move": "Memento",
-          "Type": "Psychic"
+          "Type": "Dark"
         },
         {
           "Level": 24,
@@ -208415,7 +208421,7 @@
         {
           "Level": 41,
           "Move": "Slack Off",
-          "Type": "Fire"
+          "Type": "Normal"
         },
         {
           "Level": 47,
@@ -211784,10 +211790,7 @@
         {
           "Level": 41,
           "Move": "Final Gambit",
-          "Type": "Normal",
-          "Tags": [
-            "Stab"
-          ]
+          "Type": "Fighting"
         }
       ],
       "TM/HM Move List": [
@@ -212259,10 +212262,7 @@
         {
           "Level": 48,
           "Move": "Final Gambit",
-          "Type": "Normal",
-          "Tags": [
-            "Stab"
-          ]
+          "Type": "Fighting"
         }
       ],
       "TM/HM Move List": [
@@ -212669,10 +212669,7 @@
         {
           "Level": 57,
           "Move": "Final Gambit",
-          "Type": "Normal",
-          "Tags": [
-            "Stab"
-          ]
+          "Type": "Fighting"
         }
       ],
       "TM/HM Move List": [
@@ -214726,7 +214723,10 @@
         {
           "Level": 45,
           "Move": "Wild Charge",
-          "Type": "Charge"
+          "Type": "Electric",
+          "Tags": [
+            "Stab"
+          ]
         }
       ],
       "TM/HM Move List": [
@@ -244549,7 +244549,10 @@
         {
           "Level": 44,
           "Move": "Punishment",
-          "Type": "Steel"
+          "Type": "Dark",
+          "Tags": [
+            "Stab"
+          ]
         },
         {
           "Level": 47,
@@ -251378,7 +251381,7 @@
         {
           "Level": 58,
           "Move": "Scary Face",
-          "Type": "Psychic"
+          "Type": "Normal"
         }
       ],
       "TM/HM Move List": [
@@ -259749,7 +259752,7 @@
         {
           "Level": 50,
           "Move": "Hydro Pump",
-          "Type": "Dragon",
+          "Type": "Water",
           "Tags": [
             "Stab"
           ]
@@ -282450,7 +282453,7 @@
         {
           "Level": 47,
           "Move": "Endeavor",
-          "Type": "NormalOne"
+          "Type": "Normal"
         }
       ],
       "TM/HM Move List": [
@@ -325403,7 +325406,10 @@
         {
           "Level": 61,
           "Move": "Aura Sphere",
-          "Type": "Psychic"
+          "Type": "Fighting",
+          "Tags": [
+            "Stab"
+          ]
         }
       ],
       "TM/HM Move List": [
@@ -325936,7 +325942,10 @@
         {
           "Level": 70,
           "Move": "Aura Sphere",
-          "Type": "Psychic"
+          "Type": "Fighting",
+          "Tags": [
+            "Stab"
+          ]
         }
       ],
       "TM/HM Move List": [
@@ -339471,10 +339480,7 @@
         {
           "Level": 67,
           "Move": "Fissure",
-          "Type": "Ground",
-          "Tags": [
-            "Stab"
-          ]
+          "Type": "Ground"
         }
       ],
       "TM/HM Move List": [
@@ -339984,10 +339990,7 @@
         {
           "Level": 67,
           "Move": "Fissure",
-          "Type": "Ground",
-          "Tags": [
-            "Stab"
-          ]
+          "Type": "Ground"
         }
       ],
       "TM/HM Move List": [
@@ -343798,7 +343801,10 @@
         {
           "Level": 40,
           "Move": "Signal Beam",
-          "Type": "Normal"
+          "Type": "Bug",
+          "Tags": [
+            "Stab"
+          ]
         },
         {
           "Level": 44,
@@ -346629,7 +346635,7 @@
         {
           "Level": 30,
           "Move": "Light Screen",
-          "Type": "Normal"
+          "Type": "Psychic"
         },
         {
           "Level": 34,
@@ -347135,7 +347141,7 @@
         {
           "Level": 30,
           "Move": "Light Screen",
-          "Type": "Normal"
+          "Type": "Psychic"
         },
         {
           "Level": 30,
@@ -357412,7 +357418,7 @@
         {
           "Level": 35,
           "Move": "Reflect",
-          "Type": "Fairy"
+          "Type": "Psychic"
         },
         {
           "Level": 40,
@@ -365232,10 +365238,7 @@
         {
           "Level": 35,
           "Move": "Bulldoze",
-          "Type": "Electric",
-          "Tags": [
-            "Stab"
-          ]
+          "Type": "Ground"
         },
         {
           "Level": 40,
@@ -365697,10 +365700,7 @@
         {
           "Level": 35,
           "Move": "Bulldoze",
-          "Type": "Electric",
-          "Tags": [
-            "Stab"
-          ]
+          "Type": "Ground"
         },
         {
           "Level": 40,
@@ -367259,10 +367259,7 @@
         {
           "Level": 57,
           "Move": "Hyper Beam",
-          "Type": "Ice",
-          "Tags": [
-            "Stab"
-          ]
+          "Type": "Normal"
         },
         {
           "Level": 65,
@@ -367829,10 +367826,7 @@
         {
           "Level": 63,
           "Move": "Hyper Beam",
-          "Type": "Ice",
-          "Tags": [
-            "Stab"
-          ]
+          "Type": "Normal"
         },
         {
           "Level": 74,
@@ -376716,7 +376710,7 @@
         {
           "Level": 36,
           "Move": "Sandstorm",
-          "Type": "Ground"
+          "Type": "Rock"
         },
         {
           "Level": 43,
