@@ -58,7 +58,7 @@
       {
         "Name": "Love Ball",
         "Modifier": "0",
-        "Special": "-30 / +6 Modifier if the user has an active Pokemon that is of the same evolutionary line as the target, and the opposite gender. Does not work with genderless Pokémon.",
+        "Special": "-30 / +6 Modifier if the user has an active Pokémon that is of the same evolutionary line as the target, and the opposite gender. Does not work with genderless Pokémon.",
         "Price": 800
       },
       {
@@ -124,7 +124,7 @@
       {
         "Name": "Heal Ball",
         "Modifier": "-5 / +1",
-        "Special": "A caught Pokemon will heal to Max HP immediately upon capture.",
+        "Special": "A caught Pokémon will heal to Max HP immediately upon capture.",
         "Price": 800
       },
       {
@@ -289,7 +289,7 @@
       },
       {
         "Name": "Full Restore",
-        "Effect": "Heals a Pokemon for 80 Hit Points and cures any Status Afflictions",
+        "Effect": "Heals a Pokémon for 80 Hit Points and cures any Status Afflictions",
         "Price": 1450
       },
       {
@@ -314,34 +314,34 @@
       },
       {
         "Name": "Revival Herb",
-        "Effect": "Revives Pokemon and sets to 50% Hit Points – Repulsive",
+        "Effect": "Revives Pokémon and sets to 50% Hit Points – Repulsive",
         "Price": 350
       }
     ],
     "X-Items": [
       {
         "Name": "X Attack",
-        "Effect": "Increases the Pokemon's Attack by two Combat Stages",
+        "Effect": "Increases the Pokémon's Attack by two Combat Stages",
         "Price": 350
       },
       {
         "Name": "X Defend",
-        "Effect": "Increases the Pokemon's Defense by two Combat Stages",
+        "Effect": "Increases the Pokémon's Defense by two Combat Stages",
         "Price": 350
       },
       {
         "Name": "X Special",
-        "Effect": "Increases the Pokemon's Special Attack by two Combat Stages",
+        "Effect": "Increases the Pokémon's Special Attack by two Combat Stages",
         "Price": 350
       },
       {
         "Name": "X Sp. Def",
-        "Effect": "Increases the Pokemon's Special Defense by two Combat Stages",
+        "Effect": "Increases the Pokémon's Special Defense by two Combat Stages",
         "Price": 350
       },
       {
         "Name": "X Speed",
-        "Effect": "Increases the Pokemon's Speed by two Combat Stages",
+        "Effect": "Increases the Pokémon's Speed by two Combat Stages",
         "Price": 350
       },
       {
@@ -356,7 +356,7 @@
       },
       {
         "Name": "Guard Spec",
-        "Effect": "Prevents reduction of Combat Stages or Accuracy on the Pokemon for 5 Turns",
+        "Effect": "Prevents reduction of Combat Stages or Accuracy on the Pokémon for 5 Turns",
         "Price": 700
       }
     ],
@@ -1227,7 +1227,7 @@
     "Pokémon Education Books": [
       {
         "Name": "Type Study Manual",
-        "Description": "These Books focus on one particular Pokemon Type.",
+        "Description": "These Books focus on one particular Pokémon Type.",
         "Rank 1 - Novice Pokémon Education": "You gain a -5 Bonus on Capture Checks against the studied Type.",
         "Rank 2 - Expert Pokémon Education": "When you apply Experience Training, you may choose to give one of your Pokémon of the studied Type +10 Bonus Experience. The same Pokémon cannot be chosen two days in a row.",
         "Source": "Erratum May 2015"
@@ -1327,7 +1327,7 @@
       },
       {
         "Name": "Re-Breather",
-        "Effect": "This small partial face mask allows Trainers and Pokemon to breathe underwater as if they had the Gilled Capability for up to an hour. The Re-Breather is refilled automatically in 5 minutes while in open air.",
+        "Effect": "This small partial face mask allows Trainers and Pokémon to breathe underwater as if they had the Gilled Capability for up to an hour. The Re-Breather is refilled automatically in 5 minutes while in open air.",
         "Price": 4000
       },
       {
@@ -1369,11 +1369,11 @@
       },
       {
         "Name": "Hand Net",
-        "Effect": "A long net, usually on the end of a long stick, these pieces of two-handed Equipment are usually used for bug catching or fishing. As an AC6 Status Attack, you may attempt to net a Small Pokemon using this item. If you hit, you manage to scoop up the Pokemon, trapping them. You may move with the Pokemon, dragging them with you. Pokemon may still attack from the Hand Net using long-range attacks, or try to attack the net itself, potentially breaking it and freeing themselves. Capture Rolls against Pokémon in a net receive a -20 bonus.\nHand Nets with 50 Hit Points cost ₽100; 100 Hit Points cost ₽600; and 200 Hit Points cost ₽1500. Nets aren't broken until all of their Hit Points are depleted."
+        "Effect": "A long net, usually on the end of a long stick, these pieces of two-handed Equipment are usually used for bug catching or fishing. As an AC6 Status Attack, you may attempt to net a Small Pokémon using this item. If you hit, you manage to scoop up the Pokémon, trapping them. You may move with the Pokémon, dragging them with you. Pokémon may still attack from the Hand Net using long-range attacks, or try to attack the net itself, potentially breaking it and freeing themselves. Capture Rolls against Pokémon in a net receive a -20 bonus.\nHand Nets with 50 Hit Points cost ₽100; 100 Hit Points cost ₽600; and 200 Hit Points cost ₽1500. Nets aren't broken until all of their Hit Points are depleted."
       },
       {
         "Name": "Weighted Nets",
-        "Effect": "Weighted Nets are foldable nets used for trapping Pokemon. These two-handed nets, when Equipped, can be thrown at a target as a Standard Action, as a Status Attack with an AC of 8. While a Pokemon is netted, you may pull on the rope attached to the Net to pull the Pokemon 1 Meter towards you as a Standard Action.\nPokemon hit by a weighted net become Slowed as long as the net remains and cannot use Sky or Levitate Speeds except to safely lower themselves back to the ground. A Pokemon may attack the Net to attempt to break free. Capture Rolls against Pokémon in a net receive a -20 bonus.\nWeighted Nets with 50 Hit Points cost ₽500; 80 Hit Points cost ₽850; and 150 Hit Points cost ₽1200."
+        "Effect": "Weighted Nets are foldable nets used for trapping Pokémon. These two-handed nets, when Equipped, can be thrown at a target as a Standard Action, as a Status Attack with an AC of 8. While a Pokémon is netted, you may pull on the rope attached to the Net to pull the Pokémon 1 Meter towards you as a Standard Action.\nPokémon hit by a weighted net become Slowed as long as the net remains and cannot use Sky or Levitate Speeds except to safely lower themselves back to the ground. A Pokémon may attack the Net to attempt to break free. Capture Rolls against Pokémon in a net receive a -20 bonus.\nWeighted Nets with 50 Hit Points cost ₽500; 80 Hit Points cost ₽850; and 150 Hit Points cost ₽1200."
       },
       {
         "Name": "Capture Styler",
@@ -1446,7 +1446,7 @@
       },
       {
         "Name": "Eviolite",
-        "Effect": "Only affects not-fully-evolved Pokemon of a single family, decided when the Eviolite is made. Grants a +5 Bonus to two different Stats, after Combat Stages, decided when the Eviolite is made. Prevents Pokemon from evolving when held. Cannot be used by Trainers.",
+        "Effect": "Only affects not-fully-evolved Pokémon of a single family, decided when the Eviolite is made. Grants a +5 Bonus to two different Stats, after Combat Stages, decided when the Eviolite is made. Prevents Pokémon from evolving when held. Cannot be used by Trainers.",
         "Price": 4000
       },
       {
@@ -1536,7 +1536,7 @@
       },
       {
         "Name": "Shock Collar",
-        "Effect": "Comes with a remote activator, which when pressed, causes the Pokémon or Trainer wearing the shock collar to lose Hit Points equal to 1/6th of their Max Hit Points. This may be used to activate the \"Press\" Feature. Collars that work on Ground Type Pokemon are available for an additional ₽500.",
+        "Effect": "Comes with a remote activator, which when pressed, causes the Pokémon or Trainer wearing the shock collar to lose Hit Points equal to 1/6th of their Max Hit Points. This may be used to activate the \"Press\" Feature. Collars that work on Ground Type Pokémon are available for an additional ₽500.",
         "Price": "₽500 or ₽1000 for Ground Type Collars"
       },
       {
@@ -1745,7 +1745,7 @@
       },
       {
         "Name": "Heart Booster",
-        "Effect": "The Pokemon gains 2 Tutor Points. Use only one per Pokémon.",
+        "Effect": "The Pokémon gains 2 Tutor Points. Use only one per Pokémon.",
         "Price": 9800
       },
       {

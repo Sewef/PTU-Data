@@ -185,7 +185,7 @@
     {
         "name": "Clear Body",
         "frequency": "Static",
-        "effect": "The user's Combat Stages may not be lowered by the effect of foes' Feautres, Abilities, or Moves. Status Affictions may still alter their Combat Stages. Defensive."
+        "effect": "The user's Combat Stages may not be lowered by the effect of foes' Features, Abilities, or Moves. Status Afflictions may still alter their Combat Stages. Defensive."
     },
     {
         "name": "Cloud Nine",
@@ -315,7 +315,7 @@
     {
         "name": "Defeatist",
         "frequency": "Static",
-        "effect": "The user gain a +2d6 Bonus to Damage Rolls while over 50% of its Maximum Hit Points. While at 50% Max Hit Points or lower, the user gains a -5 penalty to Damage Rolls and +10 Initiative."
+        "effect": "The user gains a +2d6 Bonus to Damage Rolls while over 50% of its Maximum Hit Points. While at 50% Max Hit Points or lower, the user gains a -5 penalty to Damage Rolls and +10 Initiative."
     },
     {
         "name": "Defiant",
@@ -467,7 +467,7 @@
     {
         "name": "Flare Boost",
          "frequency": "Scene – Swift Action",
-        "effect": "The user gains +3Attack and Special Attack Combat Stages. Flare Boost may only be used while Burned."
+        "effect": "The user gains +3 Attack and Special Attack Combat Stages. Flare Boost may only be used while Burned."
     },
     {
         "name": "Flash Fire",
@@ -492,7 +492,7 @@
     {
         "name": "Flower Veil",
         "frequency": "Static",
-        "effect": "Grass-Type Pokemon within 5 meters cannot have their Combat Stages lowered."
+        "effect": "Grass-Type Pokémon within 5 meters cannot have their Combat Stages lowered."
     },
     {
         "name": "Flutter",
@@ -527,7 +527,7 @@
     {
         "name": "Fox Fire",
         "frequency": "Scene – Standard Action",
-        "effect": "Connection - Ember. The user creates 3 Fire Wisps. Whenever the user is targeted by a foe within 6 meters, they may spend a Fire Wisp as to use the Move Ember against that foe as a Free Action after the triggering Move is resolved."
+        "effect": "Connection - Ember. The user creates 3 Fire Wisps. Whenever the user is targeted by a foe within 6 meters, they may spend a Fire Wisp to use the Move Ember against that foe as a Free Action after the triggering Move is resolved."
     },
     {
         "name": "Freezing Point",
@@ -628,7 +628,7 @@
     {
         "name": "Heatproof",
         "frequency": "Static",
-        "effect": "The user resists Fire Type movesf one step further, and does not lose Hit Points from the Burn Condition."
+        "effect": "The user resists Fire Type moves one step further, and does not lose Hit Points from the Burn Condition."
     },
     {
         "name": "Heavy Metal",
@@ -870,7 +870,7 @@
     {
         "name": "Magnet Pull",
         "frequency": "Scene x3 – Swift Action",
-        "Effect": "Pick Two Effects; \n- The target is pushed or pulled X meters directly away or towards the user. X is up to 6 meters minus the target's Weight Class. \n- Until the end of the user's next turn, the target may not move more then 6 meters away from the user. \n- Until the end of the user's next turn, the target may not move closer than 3 meters ot the user."
+        "Effect": "Pick Two Effects: \n- The target is pushed or pulled X meters directly away or towards the user. X is up to 6 meters minus the target's Weight Class. \n- Until the end of the user's next turn, the target may not move more than 6 meters away from the user. \n- Until the end of the user's next turn, the target may not move closer than 3 meters to the user."
     },
     {
         "name": "Marvel Scale",
@@ -960,7 +960,7 @@
     },
     {
         "name": "Multitype",
-        "frequency": "At Will – Free Action",
+        "frequency": "At-Will - Free Action",
         "effect": "The user changes its Elemental Type to any of the Elemental Types. Multitype cannot be copied or disabled."
     },
     {
@@ -1088,7 +1088,7 @@
     {
         "name": "Poltergeist",
         "frequency": "Static",
-        "Effect": "Rotom gains an Ability depending on what Form it has taken. If Rotom is level 40 or higher, it also may use a Move based on its Forme as if it that Move was on their Move List. \nStandard Rotom: Levitate - None \nHeat Rotom: Flash Fire - Overheat \nWash Rotom: Water Absorb - Hydro Pump \nFrost Rotom: Winter's Kiss - Blizzard \nFan Rotom: Windveiled - Hurricane \nMow Rotom: Sap Sipper - Leaf Storm"
+        "Effect": "Rotom gains an Ability depending on what Form it has taken. If Rotom is level 40 or higher, it also may use a Move based on its Forme as if that Move was on their Move List. \nStandard Rotom: Levitate - None \nHeat Rotom: Flash Fire - Overheat \nWash Rotom: Water Absorb - Hydro Pump \nFrost Rotom: Winter's Kiss - Blizzard \nFan Rotom: Windveiled - Hurricane \nMow Rotom: Sap Sipper - Leaf Storm"
     },
     {
         "name": "Polycephaly",
@@ -1149,7 +1149,7 @@
     {
         "name": "Quick Curl",
         "frequency": "Scene – Free Action",
-        "effect": "Connection - Defense Curl. The user may activate this Ability to use Defense Curl as an Standard Action Interrupt and gain +10 Damage Reduction for 1 full round."
+        "effect": "Connection - Defense Curl. The user may activate this Ability to use Defense Curl as a Standard Action Interrupt and gain +10 Damage Reduction for 1 full round."
     },
     {
         "name": "Quick Feet",
@@ -1320,7 +1320,7 @@
     {
         "name": "Shell Shield",
         "frequency": "Scene – Free Action",
-        "effect": "Connection - Withdraw. The user may activate this Ability to use Withdraw as an Standard Action Interrupt and gain +10 Damage Reduction for 1 full round."
+        "effect": "Connection - Withdraw. The user may activate this Ability to use Withdraw as a Standard Action Interrupt and gain +10 Damage Reduction for 1 full round."
     },
     {
         "name": "Shield Dust",
@@ -1365,7 +1365,7 @@
     },
     {
         "name": "Solar Power",
-        "frequency": "Scene x2- Swift Action",
+        "frequency": "Scene x2 - Swift Action",
         "trigger": "The user rolls Damage",
         "effect": "The user loses a Tick of Hit Points, and gains a bonus to the triggering damage roll equal to 5 + their Tick Value. Solar Power may be activated ignoring Frequency while in Sunny Weather."
     },
@@ -1455,7 +1455,7 @@
     {
         "name": "Starswirl",
         "frequency": "Scene – Swift Action",
-        "effect": "Connection – Rapid Spin. The user may activate this Ability to user Rapid Spin as a Swift Action."
+        "effect": "Connection – Rapid Spin. The user may activate this Ability to use Rapid Spin as a Swift Action."
     },
     {
         "name": "Steadfast",
@@ -1483,7 +1483,7 @@
         "name": "Storm Drain",
         "frequency": "Scene – Free Action",
         "trigger": "A ranged Water-Type Move is used within 10 Meters of the user.",
-        "effect": "The Move is turned into a 1-Target Move and is re-directed at the user without fail, and cannot miss. This negates Lock-On or Mind Reader. the user's Special Attack is then raised by +1 Combat Stage.",
+        "effect": "The Move is turned into a 1-Target Move and is re-directed at the user without fail, and cannot miss. This negates Lock-On or Mind Reader. The user's Special Attack is then raised by +1 Combat Stage.",
         "bonus": " The user is immune to the damage and effects of Water Type attacks. Defensive."
     },
     {
@@ -1554,7 +1554,7 @@
     {
         "name": "Symbiosis",
          "frequency": "Scene – Swift Action",
-        "effect": "The user choses a Held Item they are holding. If the target is willing, they also gain the effects of the chosen item for the rest of the Scene. Items that are activated at a frequency may be activated independently by the user and the the target."
+        "effect": "The user chooses a Held Item they are holding. If the target is willing, they also gain the effects of the chosen item for the rest of the Scene. Items that are activated at a frequency may be activated independently by the user and the target."
     },
     {
         "name": "Synchronize",
@@ -1580,7 +1580,7 @@
     {
         "name": "Technician",
         "frequency": "Static",
-        "effect": "Moves with a Damage Base of 6 or lower have their Damage Base increased by +2. This bonus always applies to Moves with the Double Strike or Fivestrike Keywords."
+        "effect": "Moves with a Damage Base of 6 or lower have their Damage Base increased by +2. This bonus always applies to Moves with the Double Strike or Five Strike Keywords."
     },
     {
         "name": "Telepathy",
@@ -1905,7 +1905,7 @@
     {
         "name": "Leafy Cloak",
         "frequency": "Static",
-        "effect": "Whenever the user activates Designer, theychoose two of Chlorophyll, Leaf Guard, or Overcoat. Until the user activates Designer again, they gain the chosen Abilities."
+        "effect": "Whenever the user activates Designer, they choose two of Chlorophyll, Leaf Guard, or Overcoat. Until the user activates Designer again, they gain the chosen Abilities."
     },
     {
         "name": "Line Charge",
@@ -1983,6 +1983,6 @@
     {
         "name": "Weird power",
         "frequency": "Static",
-        "effect": "If the user's Attack is higher than its Special Attack, the user may add its Attack Stat to its Special Damage Rolls. If their Special Attack is higher, they user may add its Special Attack Stat to its Physical Damage Rolls. This does not stack with Mixed Power."
+        "effect": "If the user's Attack is higher than its Special Attack, the user may add its Attack Stat to its Special Damage Rolls. If their Special Attack is higher, the user may add its Special Attack Stat to its Physical Damage Rolls. This does not stack with Mixed Power."
     }
 ]

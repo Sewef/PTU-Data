@@ -45,7 +45,7 @@
           {
             "Name": "Tutoring",
             "Prerequisites": "Novice General Education, Special (See Effect)",
-            "Frequency": "One Time Use x 3 — Extended Action",
+            "Frequency": "One Time Use x3 — Extended Action",
             "Effect": "When activating this Feature, select a Move known either by yourself or by 3 Pokémon you own. This Move is Mastered. As an Extended Action, you may have Pokémon spend 2 Tutor Points to learn a Move you have Mastered. Pokémon targeted this way can only learn Moves that they could learn by Level Up, TM, Egg Move, or Move Tutor. You may take [[feature:Tutoring]] multiple times, each time gaining 3 uses of the Feature.",
             "Source": "Core",
             "Category": "Pokémon Raising and Battling"
@@ -338,7 +338,7 @@
             "Prerequisites": "Adept Pokémon Education",
             "Frequency": "At-Will — Standard Action",
             "Target": "A Pokémon",
-            "Effect": "Make a Pokemon Education Check with a DC of 10. If you succeed, you determine the target's Level, Types, Nature, and Abilities.",
+            "Effect": "Make a Pokémon Education Check with a DC of 10. If you succeed, you determine the target's Level, Types, Nature, and Abilities.",
             "Source": "Core",
             "Category": "Other"
           },
@@ -440,8 +440,8 @@
             "Tags": "[Orders]",
             "Prerequisites": "[[feature:Elite Trainer]], Adept Command",
             "Frequency": "Scene x2 — Standard Action",
-            "Target": "Your Pokemon with [Training] Features applied",
-            "Effect": "The bonuses from your Pokemon's [Training] are tripled until the end of your next turn."
+            "Target": "Your Pokémon with [Training] Features applied",
+            "Effect": "The bonuses from your Pokémon's [Training] are tripled until the end of your next turn."
           },
           {
             "Name": "Top Percentage",
@@ -738,7 +738,7 @@
             "Name": "Leadership",
             "Prerequisites": "[[feature:Commander]]",
             "Frequency": "Static",
-            "Effect": "You may use [Orders] that have targets to target any Ally, even if normally those [Orders] would only let you apply the effect to your own Pokemon. Any other conditions still apply."
+            "Effect": "You may use [Orders] that have targets to target any Ally, even if normally those [Orders] would only let you apply the effect to your own Pokémon. Any other conditions still apply."
           },
           {
             "Name": "Battle Conductor",
@@ -1428,14 +1428,14 @@
             "Name": "Bring it On!",
             "Prerequisites": "[[feature:Cheers]]",
             "Frequency": "Scene x2 — Free Action",
-            "Effect": "You may trigger Bring It On! whenever...\n» A Cheered Ally takes Damage, to grant them 5 Damage Reduction agains the triggering Damage.\n» A Cheered Ally makes a Save Check, to let them roll an additional Save Check and use the best result.\n» A Cheered Ally Takes a Breather, to grant them Temporary Hit Points equal to your Charm Rank."
+            "Effect": "You may trigger Bring It On! whenever...\n» A Cheered Ally takes Damage, to grant them 5 Damage Reduction againts the triggering Damage.\n» A Cheered Ally makes a Save Check, to let them roll an additional Save Check and use the best result.\n» A Cheered Ally Takes a Breather, to grant them Temporary Hit Points equal to your Charm Rank."
           },
           {
             "Name": "Go, Fight, Win!",
             "Tags": "[Orders]",
             "Prerequisites": "[[feature:Moment of Action]], [[feature:Cheers]], Expert Charm",
             "Frequency": "2 AP — Standard Action",
-            "Effect": "Choose and perform one of the cheers below. You may perform each Cheer only once per Scene.\n» Show Your Best!: Choose Def or Sp.Def, all allies on the field gain +1 CS in the Chosen Stat.\n» Don't Stop Now!: All allies on the Field gain Temporary Hit Points equal to your Charm Rank.\n» I Believe In You!: All allies on the Field gain a +2 bonus to Evasion for one full Round."
+            "Effect": "Choose and perform one of the cheers below. You may perform each Cheer only once per Scene.\n» Show Your Best!: Choose Def or Sp. Def, all allies on the field gain +1 CS in the Chosen Stat.\n» Don't Stop Now!: All allies on the Field gain Temporary Hit Points equal to your Charm Rank.\n» I Believe In You!: All allies on the Field gain a +2 bonus to Evasion for one full Round."
           },
           {
             "Name": "Keep Fighting!",
@@ -1571,14 +1571,14 @@
             "Prerequisites": "[[feature:Expend Momentum]], [[feature:Effective Methods]], Expert Focus",
             "Frequency": "2 AP — Standard Action",
             "Target": "Your Pokémon under the effects of [[feature:Focused Training]]",
-            "Effect": "Apply one of the following effects. To choose an effect, your Pokémon must have a certain amount of Momentum. ([[feature:Duelist's Manual]] does not spend Momentum).\n» 1 Momentum: Your Pokémon doubles theirbonuses from [[ability:Tolerance]] or [[ability:Exploit]] until the end of their next turn and may change their [[ability:Tolerance]] Ability into [[ability:Exploit]], or vice versa, until the end of their next turn.\n» 2 Momentum: Your Pokémon's next [[keyword:Pass]], Cone, Close Blast, or Burst attack becomes a single target Melee attack, or their next Line or Ranged Blast attack becomes a single target Ranged attack. If this attack hits, the target becomes [[status:Vulnerable]] for one full round and has their Initiative set to 0 until the end of their next turn.\n» 3 Momentum: Your Pokémon may act while ignoring the Confused, [[status:Rage]], [[status:Infatuation]], and Suppressed Volatile Status on their next turn as long as they attempt to attack a Tagged foe. May only be used once per Scene per Pokémon."
+            "Effect": "Apply one of the following effects. To choose an effect, your Pokémon must have a certain amount of Momentum. ([[feature:Duelist's Manual]] does not spend Momentum).\n» 1 Momentum: Your Pokémon doubles their bonuses from [[ability:Tolerance]] or [[ability:Exploit]] until the end of their next turn and may change their [[ability:Tolerance]] Ability into [[ability:Exploit]], or vice versa, until the end of their next turn.\n» 2 Momentum: Your Pokémon's next [[keyword:Pass]], Cone, Close Blast, or Burst attack becomes a single target Melee attack, or their next Line or Ranged Blast attack becomes a single target Ranged attack. If this attack hits, the target becomes [[status:Vulnerable]] for one full round and has their Initiative set to 0 until the end of their next turn.\n» 3 Momentum: Your Pokémon may act while ignoring the Confused, [[status:Rage]], [[status:Infatuation]], and Suppressed Volatile Status on their next turn as long as they attempt to attack a Tagged foe. May only be used once per Scene per Pokémon."
           },
           {
             "Name": "Seize The Moment",
             "Prerequisites": "[[feature:Duelist]], Master Focus",
             "Frequency": "Scene x2 — Free Action",
             "Trigger": "Your Pokémon would gain Momentum while already at 6 Momentum",
-            "Effect": "Your Pokémon loses 6 Momentum, and then gains +1 Momentum. Your Pokémon may immediately make an attack as an [[keyword:Interrupt]], but this attack must target only a Tagged Foe. If the attack misses, it still deals damage as if it had the [[keyword:Smite]] keyword. If the attack hits, it's automatically a Critical Hit. If it would have already been a Critical Hit, your Pokémon gains Hit Points equal to half of its maximum Hit Points. May be used only once per Scene per Pokémon ."
+            "Effect": "Your Pokémon loses 6 Momentum, and then gains +1 Momentum. Your Pokémon may immediately make an attack as an [[keyword:Interrupt]], but this attack must target only a Tagged Foe. If the attack misses, it still deals damage as if it had the [[keyword:Smite]] keyword. If the attack hits, it's automatically a Critical Hit. If it would have already been a Critical Hit, your Pokémon gains Hit Points equal to half of its maximum Hit Points. May be used only once per Scene per Pokémon."
           }
         ]
       }
@@ -1732,7 +1732,7 @@
             "Tags": "[Class][+Speed]",
             "Prerequisites": "[[edge:Mounted Prowess]], [[feature:Agility Training]], Novice Acrobatics or Athletics",
             "Frequency": "Static",
-            "Effect": "While you are Mounted on a Pokemon under the effects of [[feature:Agility Training]], the bonuses from [[feature:Agility Training]] are doubled."
+            "Effect": "While you are Mounted on a Pokémon under the effects of [[feature:Agility Training]], the bonuses from [[feature:Agility Training]] are doubled."
           },
           {
             "Name": "Ramming Speed",
@@ -1837,7 +1837,7 @@
             "Name": "Press On!",
             "Prerequisites": "[[feature:Taskmaster]], Expert Intimidate",
             "Frequency": "Static",
-            "Effect": "Your Hardened Pokemon gain the following benefits, based on your Intimidate Rank\n» Expert: When your Pokemon Faints, you may pay 1 AP. If you do, your Pokemon Faints at -30% Hit Points instead.\n» Master: While acting at 0 Hit Points or less, your Pokemon's Critical Hit, Effect Range, Evasion, Initiative, Damage Reduction, and Resistance Bonuses from being Hardened are doubled.",
+            "Effect": "Your Hardened Pokémon gain the following benefits, based on your Intimidate Rank\n» Expert: When your Pokémon Faints, you may pay 1 AP. If you do, your Pokémon Faints at -30% Hit Points instead.\n» Master: While acting at 0 Hit Points or less, your Pokémon's Critical Hit, Effect Range, Evasion, Initiative, Damage Reduction, and Resistance Bonuses from being Hardened are doubled.",
             "Note": "Pokémon cannot use the Moves [[move:Explosion]], [[move:Endure]], [[move:Pain Split]], or [[move:Self-Destruct]] while they have 0 Hit Points or less. Pokémon with the [[capability:Soulless]] capability cannot benefit from [[feature:Press On!]]"
           },
           {
@@ -1845,7 +1845,7 @@
             "Prerequisites": "[[feature:Savage Strike]], Expert Intimidate",
             "Frequency": "Scene x2 — Free Action",
             "Trigger": "Your Pokémon triggers [[ability:Cruelty]], or scores a Critical Hit with damaging attack.",
-            "Effect": "Your Pokemon may apply the effects of [[ability:Cruelty]] to the attack without expending [[ability:Cruelty]]'s Frequency. [[ability:Cruelty]]'s effects may be purchased as if the foe had additional injuries equal to the number of injuries on the user. [[feature:Desperate Strike]] may be used once per Scene per Pokémon."
+            "Effect": "Your Pokémon may apply the effects of [[ability:Cruelty]] to the attack without expending [[ability:Cruelty]]'s Frequency. [[ability:Cruelty]]'s effects may be purchased as if the foe had additional injuries equal to the number of injuries on the user. [[feature:Desperate Strike]] may be used once per Scene per Pokémon."
           },
           {
             "Name": "Deadly Gambit",
@@ -1942,7 +1942,7 @@
             "Prerequisites": "3 [[feature:Trickster]] Features, Expert Guile",
             "Frequency": "Daily x3 — Free Action",
             "Trigger": "Your Pokémon uses a Status-Class Move that does not target foes.",
-            "Effect": "Choose One: Your Pokémon gains +1 Combat Stage in any Stat in which they haven't gained a Combat Stage this turn; or gains a second Standard Action this round that must be used to make an At-Will action that does not trigger Encore Peformance; or, if they are placing Hazards, they may place an additional two units; or, if they are activating a Weather Effect, it lasts an additional two turns; or, if they are activating a [[keyword:Blessing]], it gains an additional use."
+            "Effect": "Choose One: Your Pokémon gains +1 Combat Stage in any Stat in which they haven't gained a Combat Stage this turn; or gains a second Standard Action this round that must be used to make an At-Will action that does not trigger Encore Performance; or, if they are placing Hazards, they may place an additional two units; or, if they are activating a Weather Effect, it lasts an additional two turns; or, if they are activating a [[keyword:Blessing]], it gains an additional use."
           },
           {
             "Name": "Sleight",
@@ -1969,7 +1969,7 @@
                 "Name": "Shell Game",
                 "Frequency": "Scene x2 – Special",
                 "Target": "Allied Hazards",
-                "Effect": "Your Pokémon may activate [[feature:Shell Game]] when placing Hazards as as Free Action or otherwise as a Standard Action. Choose one type of [[keyword:Hazard]] and move all allied instances of that [[keyword:Hazard]] up to X meters, where X is equal to half your Guile Rank; they do not have to remain contiguous. You may use [[feature:Shell Game]] to place Hazards of different types on the same square or create layers of [[move:Toxic Spikes]]."
+                "Effect": "Your Pokémon may activate [[feature:Shell Game]] when placing Hazards as a Free Action or otherwise as a Standard Action. Choose one type of [[keyword:Hazard]] and move all allied instances of that [[keyword:Hazard]] up to X meters, where X is equal to half your Guile Rank; they do not have to remain contiguous. You may use [[feature:Shell Game]] to place Hazards of different types on the same square or create layers of [[move:Toxic Spikes]]."
               },
               {
                 "Name": "Impromptu Trick",
@@ -2127,7 +2127,7 @@
             "Prerequisites": "[[feature:Stat Ace]] (Special Attack)",
             "Frequency": "1 AP — Free Action",
             "Trigger": "At the end of your Pokémon's turn, their Special Attack Stat is at its default number of Combat Stages or less.",
-            "Effect": "The triggering Pokémon gains +1 Combat Stage to Special Attack. (Note: The \"Default\" of Combat Stages is usually 0)"
+            "Effect": "The triggering Pokémon gains +1 Combat Stage to Special Attack. (Note: The \"Default\" number of Combat Stages is usually 0)"
           },
           {
             "Name": "Stat Training",
@@ -2283,7 +2283,7 @@
             "Prerequisites": "[[feature:Stat Link]] (Speed), [[feature:Stat Training]] (Speed), Master Focus or Command",
             "Frequency": "2 AP — Standard Action",
             "Target": "Your Pokémon",
-            "Effect": "While this Feature is Bound, The target's Movement Capabilities are increased by 1 for each positive Combat Stage they have in Speed, up to a maximum of +3."
+            "Effect": "While this Feature is Bound, the target's Movement Capabilities are increased by 1 for each positive Combat Stage they have in Speed, up to a maximum of +3."
           }
         ]
       }
@@ -2848,8 +2848,8 @@
           {
             "Name": "Type Ace",
             "Tags": "[Class][Branch]",
-            "Prerequisites": "2 Different Fairy-Type Pokémon, Novice Charme or Guile",
-            "Prerequisites (alternative)": "[[edge:Elemental Connection]] (Fairy), 1 Fairy-Type Pokémon, Novice Charme or Guile",
+            "Prerequisites": "2 Different Fairy-Type Pokémon, Novice Charm or Guile",
+            "Prerequisites (alternative)": "[[edge:Elemental Connection]] (Fairy), 1 Fairy-Type Pokémon, Novice Charm or Guile",
             "Frequency": "At-Will — Extended Action",
             "Target": "Your Pokémon with at least 2 Tutor Points remaining.",
             "Effect": "The target loses 2 Tutor Points and learns [[ability:Last Chance]] (Fairy) or [[ability:Type Strategist]] (Fairy). You may target a Pokémon only once with [[feature:Type Ace]]."
@@ -2876,7 +2876,7 @@
             "Name": "Fairy Lights",
             "Prerequisites": "[[feature:Type Ace]] (Fairy)",
             "Frequency": "At-Will — Special",
-            "Effect": "Your Fairy-Type Pokemon may activate [[feature:Fairy Lights]] as a Standard Action to create 3 [[feature:Fairy Lights]] that hover around themselves. Whenever the target is attacked by a foe within 6 meters, they may expend a Fairy Light to either immediately gain a Tick of Temporary Hit Points, or to use the Move [[move:Fairy Wind]] as a Free Action.\nSpecial: [[feature:Fairy Lights]] also provide mild lighting, comparable to a candle. As an extended action your Pokemon can control the lights individually, but they must stay within 6 meters of the Pokemon that created them.",
+            "Effect": "Your Fairy-Type Pokémon may activate [[feature:Fairy Lights]] as a Standard Action to create 3 [[feature:Fairy Lights]] that hover around themselves. Whenever the target is attacked by a foe within 6 meters, they may expend a Fairy Light to either immediately gain a Tick of Temporary Hit Points, or to use the Move [[move:Fairy Wind]] as a Free Action.\nSpecial: [[feature:Fairy Lights]] also provide mild lighting, comparable to a candle. As an extended action your Pokémon can control the lights individually, but they must stay within 6 meters of the Pokémon that created them.",
             "Source": "Core"
           },
           {
@@ -2893,7 +2893,7 @@
             "Tags": "[Orders][Stratagem]",
             "Frequency": "Bind 2 AP — Standard Action",
             "Target": "Your Pokémon",
-            "Effect": "While this Feature is bound, whenever the target uses a 1-Target Move with the [[keyword:Social]] Keyword or a Fairy-Type Status Move, the foe hit by the triggering Move becomes Infatuated with your Pokemon, and immediately Shifts towards your Pokemon, forfeiting their next Shift Action. This may affect a specific foe only once per Scene.",
+            "Effect": "While this Feature is bound, whenever the target uses a 1-Target Move with the [[keyword:Social]] Keyword or a Fairy-Type Status Move, the foe hit by the triggering Move becomes Infatuated with your Pokémon, and immediately Shifts towards your Pokémon, forfeiting their next Shift Action. This may affect a specific foe only once per Scene.",
             "Source": "Core"
           },
           {
@@ -3712,7 +3712,7 @@
             "Name": "Flood!",
             "Prerequisites": "[[feature:Type Ace]] (Water)",
             "Frequency": "At-Will — Free Action",
-            "Effect": "Your Water-Type Pokemon may activate [[feature:Flood!]] as a Shift Action to use a damaging Water-Type Move as if had a range of Line 4 or Close Blast 2 instead of its usual range.",
+            "Effect": "Your Water-Type Pokémon may activate [[feature:Flood!]] as a Shift Action to use a damaging Water-Type Move as if had a range of Line 4 or Close Blast 2 instead of its usual range.",
             "Source": "Core"
           },
           {
@@ -3796,7 +3796,7 @@
             "Name": "Dietician",
             "Prerequisites": "[[feature:Chef]], Expert Intuition",
             "Frequency": "Static",
-            "Effect": "Your Pokemon can benefit from a maximum of 7 [[feature:Vitamins]]."
+            "Effect": "Your Pokémon can benefit from a maximum of 7 [[feature:Vitamins]]."
           },
           {
             "Name": "Dumplings",
@@ -4114,7 +4114,7 @@
             "Name": "Well Read",
             "Prerequisites": "[[feature:Bookworm]], Expert General Education",
             "Frequency": "Static",
-            "Effect": "You may use your General Education Rank to qualify for Books, instead of the Book's usual Skill Prerequisites, provided you have the normal Prerequisite at at least Novice Rank."
+            "Effect": "You may use your General Education Rank to qualify for Books, instead of the Book's usual Skill Prerequisites, provided you have the normal Prerequisite at least Novice Rank."
           },
           {
             "Name": "Echoes of the Future",
@@ -4179,13 +4179,14 @@
             "Prerequisites": "[[feature:Patch Cure]], Expert Medicine Education",
             "Frequency": "1 AP — Free Action",
             "Trigger": "You use a [[item:Antidote]], [[item:Burn Heal]], [[item:Ice Heal]], or [[item:Paralyze Heal]]",
-            "Effect": "If the target successfully cures the target of its linked Status Affliction, the item has additional effects.\n» [[item:Antidote]]: The target gains +1 Special Defense Combat Stage.\n» [[item:Burn Heal]] The target gains +1 Defense Combat Stage.\n» [[item:Ice Heal]]: The target gains +1 Attack or Special Attack Combat Stage\n» [[item:Paralyze Heal]]:The target gains +1 Speed Combat Stage."
+            "Effect": "If the item successfully cures the target of its linked Status Affliction, the item has additional effects.\n» [[item:Antidote]]: The target gains +1 Special Defense Combat Stage.\n» [[item:Burn Heal]]: The target gains +1 Defense Combat Stage.\n» [[item:Ice Heal]]: The target gains +1 Attack or Special Attack Combat Stage\n» [[item:Paralyze Heal]]: The target gains +1 Speed Combat Stage."
           },
           {
             "Name": "Medicinal Blend",
             "Prerequisites": "[[feature:Apothecary]], Master Medicine Education",
             "Frequency": "At-Will — Extended Action",
-            "Effect": "Ingredients: Two Restoratives, or a Restorative and an X-Item\nEffect: You fuse the two Ingredients, creating an Item that has the properties of both. If you choose two Restoratives, they cannot be Restoratives with the same effect (you could not for example, mix a [[item:Potion]] and a [[item:Super Potion]]). If a Restorative Patch is used as an Ingredient, the resulting item can only be used as an Extended Action."
+            "Ingredients": "Two Restoratives, or a Restorative and an X-Item",
+            "Effect": "You fuse the two Ingredients, creating an Item that has the properties of both. If you choose two Restoratives, they cannot be Restoratives with the same effect (you could not for example, mix a [[item:Potion]] and a [[item:Super Potion]]). If a Restorative Patch is used as an Ingredient, the resulting item can only be used as an Extended Action."
           },
           {
             "Name": "Apothecary Recipes",
@@ -4244,7 +4245,8 @@
             "Name": "Medicinal Blend",
             "Prerequisites": "[[feature:Apothecary]], Master Medicine Education",
             "Frequency": "At-Will — Extended Action",
-            "Effect": "Ingredients: Two Restoratives, or a Restorative and an X-Item\nEffect: You fuse the two Ingredients, creating an Item that has the properties of both. If you choose two Restoratives, they cannot be Restoratives with the same effect (you could not for example, mix a [[item:Potion]] and a [[item:Super Potion]]). If a Restorative Patch is used as an Ingredient, the resulting item can only be used as an Extended Action."
+            "Ingredients": "Two Restoratives, or a Restorative and an X-Item",
+            "Effect": "You fuse the two Ingredients, creating an Item that has the properties of both. If you choose two Restoratives, they cannot be Restoratives with the same effect (you could not for example, mix a [[item:Potion]] and a [[item:Super Potion]]). If a Restorative Patch is used as an Ingredient, the resulting item can only be used as an Extended Action."
           },
           {
             "Name": "Apothecary Recipes",
@@ -4364,7 +4366,7 @@
             "Name": "Top Tier Berries",
             "Prerequisites": "Botany Research Field, [[edge:Green Thumb]]",
             "Frequency": "Static",
-            "Effect": "You may grow additional Berries and Herbs, depending on the higher of your General Education or Survival Rank.\n» Novice: You may grow Tier 2 Berries\n» Adept: You may grow Mental Herbs, Power Herbs, White Herbs, and Tiny Mushrooms.\n» Expert: You may grow Revival Herbs, Energy Roots,Big Mushrooms, and Tier 3 Berries\n» Master: Increase the Soil Quality of all your plants by +1."
+            "Effect": "You may grow additional Berries and Herbs, depending on the higher of your General Education or Survival Rank.\n» Novice: You may grow Tier 2 Berries\n» Adept: You may grow Mental Herbs, Power Herbs, White Herbs, and Tiny Mushrooms.\n» Expert: You may grow Revival Herbs, Energy Roots, Big Mushrooms, and Tier 3 Berries\n» Master: Increase the Soil Quality of all your plants by +1."
           },
           {
             "Name": "Herb Lore",
@@ -4576,7 +4578,7 @@
             "Prerequisites": "[[feature:Improvised Gadgets]], Adept Technology Education",
             "Frequency": "At-Will — Special",
             "Trigger": "You must have at least one Equipment Item you created with [[feature:Improvised Gadgets]] equipped to use this Feature.",
-            "Effect": "Choose one of your equipped items you created with [[feature:Improvised Gadgets]]. It is destroyed and cannot be repaired, and that instance of [[feature:Improvised Gadgets]] is immediately Unbound. Use the effect below corresponding to the Capability granted by the chosen item.\n» [[capability:Magnetic]]: You may activate this effect as a Standard Action Interrupt whenever a Steel or Electric-Type attack or an attack with a metal Weapon would hit a target within 5 meters. The attack instead misses all targets within 5 meters.\n» [[capability:Threaded]]: Choose up to 3 targets within 4 meters and perform an AC 4 Status Attack against them as a Standard Action. All hit targets become [[status:Stuck]] and [[status:Trapped]] for one full round.\n[[capability:Zapper]]: You may activate this effect as a Swift Action upon hitting a foe with a [[capability:Zapper]]-modified Struggle Attack. The foe is Paralyzed."
+            "Effect": "Choose one of your equipped items you created with [[feature:Improvised Gadgets]]. It is destroyed and cannot be repaired, and that instance of [[feature:Improvised Gadgets]] is immediately Unbound. Use the effect below corresponding to the Capability granted by the chosen item.\n» [[capability:Magnetic]]: You may activate this effect as a Standard Action Interrupt whenever a Steel or Electric-Type attack or an attack with a metal Weapon would hit a target within 5 meters. The attack instead misses all targets within 5 meters.\n» [[capability:Threaded]]: Choose up to 3 targets within 4 meters and perform an AC 4 Status Attack against them as a Standard Action. All hit targets become [[status:Stuck]] and [[status:Trapped]] for one full round.\n» [[capability:Zapper]]: You may activate this effect as a Swift Action upon hitting a foe with a [[capability:Zapper]]-modified Struggle Attack. The foe is Paralyzed."
           },
           {
             "Name": "Capsule Science",
@@ -4676,7 +4678,7 @@
             "Prerequisites": "[[feature:Jailbreaker]], Adept Technology Education",
             "Frequency": "1 AP — Swift Action",
             "Trigger": "You hit a target with a Poké Ball with a Spray, [[move:Flash]], [[move:Bounce]], or [[item:Zap Case]] applied to it.",
-            "Effect": "The Case has additional effects according to its type(s).\n» [[item:Spray Case]]: After resolving the effects of the Case, the target loses a Tick of Health Points for each Persistent or Volatile Status Affliction they have. This may only affect a target once per Scene.\n» [[item:Flash Case]]: The Case uses the Move [[move:Flash]] as a Burst 2 instead of a Cone 2\n» [[item:Bounce Case]]: The Poké Ball bounces an additional time. This may not cause it to hit a target more than once.\n» [[item:Zap Case]]: The target can only use At-Will actions until the end of their next turn. This may only affect a target once per Scene."
+            "Effect": "The Case has additional effects according to its type(s).\n» [[item:Spray Case]]: After resolving the effects of the Case, the target loses a Tick of Hit Points for each Persistent or Volatile Status Affliction they have. This may only affect a target once per Scene.\n» [[item:Flash Case]]: The Case uses the Move [[move:Flash]] as a Burst 2 instead of a Cone 2\n» [[item:Bounce Case]]: The Poké Ball bounces an additional time. This may not cause it to hit a target more than once.\n» [[item:Zap Case]]: The target can only use At-Will actions until the end of their next turn. This may only affect a target once per Scene."
           },
           {
             "Name": "Jailbreaker Recipes",
@@ -4736,7 +4738,7 @@
               {
                 "Name": "Datajack",
                 "Prerequisites": "[[feature:Upgrader]]",
-                "Effect": "You may build and install the Datajack Augmentaion for ₽250."
+                "Effect": "You may build and install the Datajack Augmentation for ₽250."
               },
               {
                 "Name": "Eye Augments",
@@ -4746,7 +4748,7 @@
               {
                 "Name": "Limb Augments",
                 "Prerequisites": "[[feature:Emergency Reactivation]]",
-                "Effect": "You build and install the Synthetic Muscle Augmentation for ₽1000 and the Embedded Weaponry Augmentation for ₽2000."
+                "Effect": "You may build and install the Synthetic Muscle Augmentation for ₽1000 and the Embedded Weaponry Augmentation for ₽2000."
               },
               {
                 "Name": "Body Augments",
@@ -6688,7 +6690,7 @@
             "Prerequisites": "[[feature:Tumbler]]",
             "Frequency": "1 AP — Free Action",
             "Trigger": "You hit with an Attack; you make a Jump; or you stand up from being [[status:Tripped]]",
-            "Effect": "You may may Shift 2 Meters. You don't count as Flanked or trigger Attacks of Opportunity until the end of your next turn. Additionally, if you activate this Feature, the triggering action does not provoke Attacks of Opportunity."
+            "Effect": "You may Shift 2 Meters. You don't count as Flanked or trigger Attacks of Opportunity until the end of your next turn. Additionally, if you activate this Feature, the triggering action does not provoke Attacks of Opportunity."
           },
           {
             "Name": "Flip Out",
@@ -7516,7 +7518,7 @@
             "Name": "Proper Care",
             "Prerequisites": "[[feature:I'm a Doctor]], [[edge:Field Clinic]], Expert Medicine Education",
             "Frequency": "Static",
-            "Effect": "You gain additional bonuses to using Restoratives and Features while in a Field Clinic, Poke Center, Hospital, or other dedicated healing space that lets you access supplies.\n» When you trigger [[feature:First Aid Expertise]] here, the injury that is Removed does not count towards the total number of Injuries that may be removed each day.\n» When you trigger [[feature:Nurse]] here, [[item:Bandages]] cure 1 Injury after three hours, in addition the injury healed after 6 hours.\n» All Restoratives heal an additional 5 Hit Points. This stacks with the bonus granted by [[edge:Field Clinic]]."
+            "Effect": "You gain additional bonuses to using Restoratives and Features while in a Field Clinic, Poké Center, Hospital, or other dedicated healing space that lets you access supplies.\n» When you trigger [[feature:First Aid Expertise]] here, the injury that is Removed does not count towards the total number of Injuries that may be removed each day.\n» When you trigger [[feature:Nurse]] here, [[item:Bandages]] cure 1 Injury after three hours, in addition to the injury healed after 6 hours.\n» All Restoratives heal an additional 5 Hit Points. This stacks with the bonus granted by [[edge:Field Clinic]]."
           },
           {
             "Name": "Stay With Us!",
@@ -7566,7 +7568,7 @@
             "Tags": "[+HP]",
             "Prerequisites": "[[feature:Berserker]], Adept Combat",
             "Frequency": "Scene x2 – Free Action",
-            "Trigger": "You must currently be Enraged to use this Feature Effect",
+            "Condition": "You must currently be Enraged to use this Feature",
             "Effect": "You may immediately take your turn with [[keyword:Priority]]. If you do, you are instantly cured of [[status:Slowed]] and [[status:Stuck]], and for the rest of this turn gain a +2 Bonus to Critical Hit Range, +2 Bonus to Movement Speed, and +2 Bonus to Acrobatics, Athletics, Combat, and Intimidate Checks."
           },
           {
@@ -7637,7 +7639,7 @@
             "Prerequisites": "[[feature:Rune Master]]",
             "Frequency": "At-Will — Extended Action",
             "Target": "Your Unown that is not part of a Prime Unown",
-            "Effect": "You may set the target Unown against any flat surface, and turn the Unown into a glyph. Glyphs have HP equal to your Level, and no other stats. Glyphs last until they are destroyed or intentionally de-activated, at which time the Unown returns to Unown Space, disappearing forever. You may have a number of active Glyphs equal to your Occult Education Rank. When setting a [[feature:Glyph]], you may have the Glyphs be either visible or invisible, as you prefer. At any time, as a Standard Action, you may Channel any [[feature:Glyph]] youhave set down. This causes the [[feature:Glyph]]'s eye to open and become visible if it was not. While you are channeling a [[feature:Glyph]], you are able to see through the [[feature:Glyph]], listen through it, and project your voice through it."
+            "Effect": "You may set the target Unown against any flat surface, and turn the Unown into a glyph. Glyphs have HP equal to your Level, and no other stats. Glyphs last until they are destroyed or intentionally de-activated, at which time the Unown returns to Unown Space, disappearing forever. You may have a number of active Glyphs equal to your Occult Education Rank. When setting a [[feature:Glyph]], you may have the Glyphs be either visible or invisible, as you prefer. At any time, as a Standard Action, you may Channel any [[feature:Glyph]] you have set down. This causes the [[feature:Glyph]]'s eye to open and become visible if it was not. While you are channeling a [[feature:Glyph]], you are able to see through the [[feature:Glyph]], listen through it, and project your voice through it."
           },
           {
             "Name": "Words of Power",
@@ -7716,8 +7718,8 @@
             "Rank 1 Prerequisites": "[[feature:Metamagic]]",
             "Rank 2 Prerequisites": "[[feature:Authentic Thaumaturgy]]",
             "Frequency": "Static",
-            "Rank 1 Effect": "Select a Rank 1 Power Manipulation. This Manipulation maybe used twice per Scene without spending AP to activate.",
-            "Rank 2 Effect": "Select a Rank 1 Power Manipulation. This Manipulation maybe used twice per Scene without spending AP to activate. OR Select a Rank 2 power Manipulation. This Manipulation may be used once per Scene without activating [[feature:Authentic Thaumaturgy]]'s Frequency."
+            "Rank 1 Effect": "Select a Rank 1 Power Manipulation. This Manipulation may be used twice per Scene without spending AP to activate.",
+            "Rank 2 Effect": "Select a Rank 1 Power Manipulation. This Manipulation may be used twice per Scene without spending AP to activate. OR Select a Rank 2 Power Manipulation. This Manipulation may be used once per Scene without activating [[feature:Authentic Thaumaturgy]]'s Frequency."
           },
           {
             "Name": "Recoup Energy",
@@ -7753,7 +7755,7 @@
                   },
                   {
                     "Name": "Directed Barrier",
-                    "Effect": "You gain Damage Reduction equal to your Tick Value against the targets of the triggering Move for one fullround."
+                    "Effect": "You gain Damage Reduction equal to your Tick Value against the targets of the triggering Move for one full round."
                   },
                   {
                     "Name": "Power Overdrive",
@@ -7907,14 +7909,14 @@
             "Tags": "[+Attack][Weapon]",
             "Prerequisites": "[[feature:Marksman]], Expert Perception or Combat",
             "Frequency": "2 AP — Full Action",
-            "Effect": "Make a Ranged Struggle Attack attack with a -2 penalty to Accuracy. If you hit, the attack deals Damage as if it was resisted one step, but the target becomes [[status:Slowed]], loses 1 Speed Combat Stage, and you initiate a Trip Maneuver against the target. You may use your Perception Skill to resolve the Opposed Check if you wish."
+            "Effect": "Make a Ranged Struggle Attack with a -2 penalty to Accuracy. If you hit, the attack deals Damage as if it was resisted one step, but the target becomes [[status:Slowed]], loses 1 Speed Combat Stage, and you initiate a Trip Maneuver against the target. You may use your Perception Skill to resolve the Opposed Check if you wish."
           },
           {
             "Name": "Dead-Eye Shot",
             "Tags": "[+Attack][Weapon]",
             "Prerequisites": "[[feature:Marksman]], Master Combat or Perception",
-            "Frequency": "Scene x2 — Standard, Priority",
-            "Effect": "Use of [[feature:Dead-Eye Shot]] must be declared at the start of the round. Nothings happens at this time. At the end of the round, the user may use their Shift Action, and then make a Ranged Weapon Attack and roll twice for Accuracy. You may resolve the attack using either result, but if you choose to use the lower result and the attack hits, it is automatically a Critical Hit."
+            "Frequency": "Scene x2 — Standard Action, Priority",
+            "Effect": "Use of [[feature:Dead-Eye Shot]] must be declared at the start of the round. Nothing happens at this time. At the end of the round, the user may use their Shift Action, and then make a Ranged Weapon Attack and roll twice for Accuracy. You may resolve the attack using either result, but if you choose to use the lower result and the attack hits, it is automatically a Critical Hit."
           }
         ]
       }
@@ -8954,7 +8956,7 @@
             "Name": "Druid's Call",
             "Tags": "[+Special Attack]",
             "Prerequisites": "[[feature:Green Path]] ([[feature:Flower Oath]])",
-            "Frequency": "Scene ×2 — Standard Action",
+            "Frequency": "Scene x2 — Standard Action",
             "Effect": "Six flowery bushes suddenly grow within 6 meters of you, occupying 1 square each. This vegetation lasts until the end of the encounter and acts as rough terrain that blocks line of sight for Pokémon and Trainers without the [[capability:Naturewalk]] (Forest) capability. Whenever you use a Move learned through [[feature:Nature's Embrace]], you may have it originate from these Plants as if they were the user. This Feature must be used on soil, or on terrain where only a few inches cover the soil (such as most sidewalks, parking lots, gravel, or woodchip lots)."
           },
           {
@@ -9117,7 +9119,7 @@
             "Name": "Druid's Call",
             "Tags": "[+Special Defense]",
             "Prerequisites": "[[feature:Green Path]] ([[feature:Fungal Oath]])",
-            "Frequency": "Scene ×2 — Standard Action",
+            "Frequency": "Scene x2 — Standard Action",
             "Effect": "Six mushroom patches suddenly grow within 6 meters of you, occupying 1 square each. This vegetation lasts until the end of the encounter and acts as rough terrain that blocks line of sight for Pokémon and Trainers without the [[capability:Naturewalk]] (Forest) capability. Whenever you use a Move learned through [[feature:Nature's Embrace]], you may have it originate from these Plants as if they were the user. This Feature must be used on soil, or on terrain where only a few inches cover the soil (such as most sidewalks, parking lots, gravel, or woodchip lots)."
           },
           {
@@ -9280,7 +9282,7 @@
             "Name": "Druid's Call",
             "Tags": "[+Attack]",
             "Prerequisites": "[[feature:Green Path]] ([[feature:Wood Oath]])",
-            "Frequency": "Scene ×2 — Standard Action",
+            "Frequency": "Scene x2 — Standard Action",
             "Effect": "Six small saplings suddenly grow within 6 meters of you, occupying 1 square each. This vegetation lasts until the end of the encounter and acts as rough terrain that blocks line of sight for Pokémon and Trainers without the [[capability:Naturewalk]] (Forest) capability. Whenever you use a Move learned through [[feature:Nature's Embrace]], you may have it originate from these Plants as if they were the user. This Feature must be used on soil, or on terrain where only a few inches cover the soil (such as most sidewalks, parking lots, gravel, or woodchip lots)."
           },
           {
@@ -10006,7 +10008,7 @@
             "Tags": "[+Special Defense]",
             "Prerequisites": "[[feature:Glitch Bender]], Expert Perception, Occult Education, or Focus",
             "Frequency": "Static",
-            "Effect": "You learn the Moves [[move:Metronome]] and [[move:Topsy-Turvy]]"
+            "Effect": "You learn the Moves [[move:Metronome]] and [[move:Topsy-Turvy]]."
           },
           {
             "Name": "Glitch Burst",

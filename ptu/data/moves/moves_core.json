@@ -39,7 +39,7 @@
     "Class": "Status",
     "Range": "Self, [[keyword:Set-Up]]",
     "Set-Up Effect": "The user becomes Liquefied. While Liquefied, the user is Slowed and cannot take Standard Actions except to Resolve the effect of Acid Armor, and the user's Movement is never obstructed by rough or slow terrain, and they can shift even through the smallest openings. Furthermore, while liquefied, the user is completely immune to all Physical damage, and becomes completely invisible if fully submerged in any liquid.",
-    "Resolution Effect": "The user gains +1 Defense Combat Stage, and then stops being liquified.",
+    "Resolution Effect": "The user gains +1 Defense Combat Stage, and then stops being liquefied.",
     "Contest Type": "Tough",
     "Contest Effect": "Get Ready!"
   },
@@ -340,7 +340,7 @@
     "Effect": "The user's Speed is increased 1 CS.",
     "Contest Type": "Cool",
     "Contest Effect": "Special Attention",
-    "Special": "If the user is in Hangry Mode, Aura Wheel is Dark-Types."
+    "Special": "If the user is in Hangry Mode, Aura Wheel is Dark-Type."
   },
   "Aurora Beam": {
     "Type": "Ice",
@@ -1033,7 +1033,7 @@
     "Damage Base": "11",
     "Class": "Special",
     "Range": "6, 1 Target or Burst 1",
-    "Effect": "The user adds half their Defense Stat to Clanging Scale's Damage Roll. After the Move is resolved, the user's Defense is lowered by 1 CS.",
+    "Effect": "The user adds half their Defense Stat to Clanging Scales' Damage Roll. After the Move is resolved, the user's Defense is lowered by 1 CS.",
     "Contest Type": "Cool",
     "Contest Effect": "Good Show!"
   },
@@ -2693,7 +2693,7 @@
     "Damage Base": "4",
     "Class": "Physical",
     "Range": "Melee, 1 Target",
-    "Effect": "If Fury Cutter is used successfully and consecutively on the same target, the Damage Base is increased by +4 to a maximum of 16. For example, the first hit would have a DB of 4; the second hit a DB of 8; the third hit a DB of 12; the fourth and further hits a DB of 16. If Fury Cuter misses or fails to damage its target, its Damage Base resets.",
+    "Effect": "If Fury Cutter is used successfully and consecutively on the same target, the Damage Base is increased by +4 to a maximum of 16. For example, the first hit would have a DB of 4; the second hit a DB of 8; the third hit a DB of 12; the fourth and further hits a DB of 16. If Fury Cutter misses or fails to damage its target, its Damage Base resets.",
     "Contest Type": "Cool",
     "Contest Effect": "Reliable"
   },
@@ -3747,7 +3747,7 @@
     "Damage Base": "8",
     "Class": "Physical",
     "Range": "Melee, 1 Target",
-    "Effect": "If the user has lost CS from a source other than itself since the end of its last turn, Lash Out is instead DB 15 (4d10 + 20 / 45). Any given foe may be the target of this increased damage only once per Scene.",
+    "Effect": "If the user has lost CS from a source other than itself since the end of its last turn, Lash Out is instead DB 15 (4d10+20 / 45). Any given foe may be the target of this increased damage only once per Scene.",
     "Contest Type": "Smart",
     "Contest Effect": "Reliable"
   },
@@ -3959,7 +3959,7 @@
     "AC": "None",
     "Class": "Status",
     "Range": "Self",
-    "Effect": "The user regains hit points equal to 50% of its Hit Point total, cures all of its Status conditions, and gains +2 Evasion.",
+    "Effect": "The user regains Hit Pointss equal to 50% of its Hit Point total, cures all of its Status conditions, and gains +2 Evasion.",
     "Contest Type": "Beauty",
     "Contest Effect": "Reflective Appeal"
   },
@@ -4110,7 +4110,7 @@
     "AC": "None",
     "Class": "Status",
     "Range": "Self, [[keyword:Interrupt]], [[keyword:Shield]], [[keyword:Trigger]]",
-    "Effect": "If the user or an adjacent ally is hit by a damaging attack, the user may use Mat Block. The attack instead does not hit any targets, and it deals no damage and no has effects. You may only use Mat Block during the first round of an encounter.",
+    "Effect": "If the user or an adjacent ally is hit by a damaging attack, the user may use Mat Block. The attack instead does not hit any targets, and it deals no damage and has no effects. You may only use Mat Block during the first round of an encounter.",
     "Contest Type": "Tough",
     "Contest Effect": "Reflective Appeal"
   },
@@ -4437,7 +4437,7 @@
     "AC": "None",
     "Class": "Status",
     "Range": "Self, [[keyword:Healing]]",
-    "Effect": "The user regains Hit Points equal to half of its full Hit Point value. If it is Sunny, the user gains 2/3 of its full Hit Point value. If it is Rainy, Sand Storming or Hailing the user gains 1/4 of their full Hit Point value.",
+    "Effect": "The user regains Hit Points equal to half of its full Hit Point value. If it is Sunny, the user gains 2/3 of its full Hit Point value. If it is Rainy, Sandstorming or Hailing the user gains 1/4 of their full Hit Point value.",
     "Contest Type": "Beauty",
     "Contest Effect": "Reflective Appeal"
   },
@@ -4447,7 +4447,7 @@
     "AC": "None",
     "Class": "Status",
     "Range": "Self",
-    "Effect": "The user regains Hit Points equal to half of its full Hit Point value. If it is Sunny, the user gains 2/3 of its full Hit Point value. If it is Rainy, Sand Storming or Hailing the user gains 1/4 of their full Hit Point value.",
+    "Effect": "The user regains Hit Points equal to half of its full Hit Point value. If it is Sunny, the user gains 2/3 of its full Hit Point value. If it is Rainy, Sandstorming or Hailing the user gains 1/4 of their full Hit Point value.",
     "Contest Type": "Beauty",
     "Contest Effect": "Reflective Appeal"
   },
@@ -4480,7 +4480,7 @@
     "Damage Base": "6",
     "Class": "Special",
     "Range": "3, 1 Target",
-    "Effect": "The target's Speed is lowed by -1 Combat Stage.",
+    "Effect": "The target's Speed is lowered by -1 Combat Stage.",
     "Contest Type": "Tough",
     "Contest Effect": "Desperation"
   },
@@ -5059,7 +5059,7 @@
     "AC": "None",
     "Class": "Status",
     "Range": "6, 1 Target, [[keyword:Interrupt]], [[keyword:Powder]]",
-    "Effect": "The target is dusted with a Coat of flammable powder. If it uses a damaging Fire-Type attack, the attack is negated and instad creates a Blast 3 centered on itself as the powder explodes, and the Coat is removed. All targets within the Blast take damage equal to what the user of the Fire-Type attack would roll for the damage of their attack. This damage is Typeless or Fire-Type, whichever would be more effective.",
+    "Effect": "The target is dusted with a Coat of flammable powder. If it uses a damaging Fire-Type attack, the attack is negated and instead creates a Blast 3 centered on itself as the powder explodes, and the Coat is removed. All targets within the Blast take damage equal to what the user of the Fire-Type attack would roll for the damage of their attack. This damage is Typeless or Fire-Type, whichever would be more effective.",
     "Contest Type": "Beauty",
     "Contest Effect": "Sabotage"
   },
@@ -5307,7 +5307,7 @@
     "Damage Base": "8",
     "Class": "Special",
     "Range": "4, 1 Target",
-    "Effect": "When calculating damage, the target subtracts their Defense from Psyshock's damage instead of their Special Defense. Psyshock is still otherwise Special ( Special Evasion is used to avoid it, [[move:Mirror Coat]] can reflect it, etc. )",
+    "Effect": "When calculating damage, the target subtracts their Defense from Psyshock's damage instead of their Special Defense. Psyshock is still otherwise Special (Special Evasion is used to avoid it, [[move:Mirror Coat]] can reflect it, etc. )",
     "Contest Type": "Smart",
     "Contest Effect": "Incentives"
   },
@@ -5423,7 +5423,7 @@
     "Damage Base": "2",
     "Class": "Physical",
     "Range": "Melee, 1 Target, [[keyword:Spirit Surge]]",
-    "Effect": "The user becomes [[status:Rage]](Enraged). Until the end of the user's next turn, if the user is [[status:Rage]](Enraged), the user gains +1 Attack Combat Stage whenever they are damaged by an Damaging Move or Attack.",
+    "Effect": "The user becomes [[status:Rage]](Enraged). Until the end of the user's next turn, if the user is [[status:Rage]](Enraged), the user gains +1 Attack Combat Stage whenever they are damaged by a Damaging Move or Attack.",
     "Contest Type": "Cool",
     "Contest Effect": "Get Ready!"
   },
@@ -5874,7 +5874,7 @@
     "Damage Base": "10",
     "Class": "Special",
     "Range": "6, Ranged Blast 3, [[keyword:Smite]]",
-    "Effect": "The target is [[status:Burned]] on a 15+",
+    "Effect": "The target is [[status:Burned]] on a 15+.",
     "Contest Type": "Tough",
     "Contest Effect": "Unsettling"
   },
@@ -5981,7 +5981,7 @@
     "Damage Base": "8",
     "Class": "Special",
     "Range": "Melee, 1 Target",
-    "Effect": "When calculating damage, the target subtracts their Defense from Secret Sword's damage instead of their Special Defense. Secret Sword is still otherwise Special ( Special Evasion is used to avoid it, [[move:Mirror Coat]] can reflect it, etc. ).",
+    "Effect": "When calculating damage, the target subtracts their Defense from Secret Sword's damage instead of their Special Defense. Secret Sword is still otherwise Special (Special Evasion is used to avoid it, [[move:Mirror Coat]] can reflect it, etc. ).",
     "Contest Type": "Cool",
     "Contest Effect": "Steady Performance"
   },
@@ -6123,7 +6123,7 @@
     "Damage Base": "9",
     "Class": "Special",
     "Range": "6, 1 Target",
-    "Effect": "This attack uses the highest of the user's Attack or Special Attack Stat, though this does not change the Class of the Move. In addition, if the target's Defense is lower than its Special Defense, this attack targets Defense, becoming a Physical Move. The target is poisoned on a 17+.",
+    "Effect": "This attack uses the highest of the user's Attack or Special Attack Stat, though this does not change the Class of the Move. In addition, if the target's Defense is lower than its Special Defense, this attack targets Defense, becoming a Physical Move. The target is Poisoned on a 17+.",
     "Contest Type": "Smart",
     "Contest Effect": "Seen Nothing Yet"
   },
@@ -6184,7 +6184,7 @@
     "Frequency": "Daily x2",
     "Class": "Status",
     "Range": "Self",
-    "Effect": "The user regains Hit Points equal to half of its full Hit Point value. If it is Sand Storming, the user gains 2/3 of its full Hit Point value instead. If it is Sunny, Rainy or Hailing the user gains 1/4 of their full Hit Point value instead.",
+    "Effect": "The user regains Hit Points equal to half of its full Hit Point value. If it is Sandstorming, the user gains 2/3 of its full Hit Point value instead. If it is Sunny, Rainy or Hailing the user gains 1/4 of their full Hit Point value instead.",
     "Contest Type": "Tough",
     "Contest Effect": "Reflective Appeal"
   },
@@ -6552,7 +6552,7 @@
     "Damage Base": "Special",
     "Class": "Special",
     "Range": "8, 1 Target",
-    "Effect": "Sonic Boom causes the target to lose 15 Hit Points. Sonic Boom is Special and interacts with other moves and effects as such ( Special Evasion may be applied to avoid it, [[move:Mirror Coat]] can reflect it, etc. )",
+    "Effect": "Sonic Boom causes the target to lose 15 Hit Points. Sonic Boom is Special and interacts with other moves and effects as such (Special Evasion may be applied to avoid it, [[move:Mirror Coat]] can reflect it, etc. )",
     "Contest Type": "Cool",
     "Contest Effect": "Steady Performance"
   },
@@ -6733,7 +6733,7 @@
     "Damage Base": "10",
     "Class": "Special",
     "Range": "6, Ranged Blast 3, [[keyword:Smite]]",
-    "Effect": "If the user is not in Therian Forme, the user has each of its stats raised by +1 CS on a 16+. If the user is in Therian Form, the target has each of its stats lowered by -1 CS on a 16+.",
+    "Effect": "If the user is not in Therian Forme, the user has each of its stats raised by +1 CS on a 16+. If the user is in Therian Forme, the target has each of its stats lowered by -1 CS on a 16+.",
     "Contest Type": "Cute",
     "Contest Effect": "Desperation"
   },
@@ -6875,7 +6875,7 @@
     "Damage Base": "2",
     "Class": "Special",
     "Range": "10, 1 Target",
-    "Effect": "For every Combat Stage the user has above 0, add +2 to Stored Power's Damage Base, up to a maximum of DB20.",
+    "Effect": "For every Combat Stage the user has above 0, add +2 to Stored Power's Damage Base, up to a maximum of DB 20.",
     "Contest Type": "Tough",
     "Contest Effect": "Incentives"
   },
@@ -6897,7 +6897,7 @@
     "Damage Base": "9",
     "Class": "Special",
     "Range": "Burst 1",
-    "Effect": "The target is confused on 17+.",
+    "Effect": "The target is Confused on 17+.",
     "Contest Type": "Beauty",
     "Contest Effect": "Good Show!"
   },
@@ -7107,7 +7107,7 @@
     "AC": "2",
     "Class": "Status",
     "Range": "Burst 2, [[keyword:Friendly]]",
-    "Effect": "Targets hit by Sweet Scent gain a -2 Penalty to Evasion. (Total Evasion may not be lowered to a negative value. )",
+    "Effect": "Targets hit by Sweet Scent gain a -2 Penalty to Evasion. (Total Evasion may not be lowered to a negative value.)",
     "Contest Type": "Cute",
     "Contest Effect": "Excitement",
     "Special": "Grants [[capability:Alluring]]"
@@ -7160,7 +7160,7 @@
     "AC": "None",
     "Class": "Status",
     "Range": "Self, [[keyword:Healing]]",
-    "Effect": "The user regains Hit Points equal to half of its full Hit Point value. If it is Sunny, the user gains 2/3 of its full Hit Point value instead. If it is Rainy, Sand Storming or Hailing the user gains 1/4 of their full Hit Point value instead.",
+    "Effect": "The user regains Hit Points equal to half of its full Hit Point value. If it is Sunny, the user gains 2/3 of its full Hit Point value instead. If it is Rainy, Sandstorming or Hailing the user gains 1/4 of their full Hit Point value instead.",
     "Contest Type": "Smart",
     "Contest Effect": "Reflective Appeal"
   },
@@ -7416,7 +7416,7 @@
     "Damage Base": "7",
     "Class": "Physical",
     "Range": "Melee, 1 Target",
-    "Effect": "Thunder Fang [[status:Paralysis]](Paralyzes) or [[status:Flinch]](Flinches) on 18- 19 during Accuracy Check; flip a coin to determine whether the foe gets [[status:Paralysis]](Paralyzed) or [[status:Flinch]](Flinches). On 20 during Accuracy Check, the foe is [[status:Paralysis]](Paralyzed) and [[status:Flinch]](Flinched).",
+    "Effect": "Thunder Fang [[status:Paralysis]](Paralyzes) or [[status:Flinch]](Flinches) on 18-19 during Accuracy Check; flip a coin to determine whether the foe gets [[status:Paralysis]](Paralyzed) or [[status:Flinch]](Flinches). On 20 during Accuracy Check, the foe is [[status:Paralysis]](Paralyzed) and [[status:Flinch]](Flinched).",
     "Contest Type": "Smart",
     "Contest Effect": "Steady Performance"
   },
