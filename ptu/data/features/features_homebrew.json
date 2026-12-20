@@ -767,7 +767,7 @@
             "Tags": "[+Any]",
             "Prerequisites": "[[feature:Coordinator]], one Coordinator Skill at Adept",
             "Frequency": "Daily — Extended Action",
-            "Target": "You spend at least half an hour training your Pokémon",
+            "Trigger": "You spend at least half an hour training your Pokémon",
             "Effect": "All Pokemon you Train during this time may reallocate up to 2d6 of Poffin Derived Contest Stats from one Contest Stat to another. They may also reallocate up to 10 Stat Points between their Stats and trade one Naturally Learned Move in their movepool for any other move on their Level-Up list that they could learn at their current level or lower. The Pokemon must still adhere to Base Stat Relation. These effects last until the end of the day."
           },
           {
@@ -775,7 +775,6 @@
             "Tags": "[+Any][Gift]",
             "Prerequisites": "[[feature:Decisive Director]], one Coordinator Skill at Expert",
             "Frequency": "Static",
-            "Trigger": "Your Pokémon's Turn to use a Move in a Contest, or your Pokémon gains Initiative",
             "Effect": "You gain the [[feature:Trickster Orders]] Feature and the [[edge:Leader]] Edge, even if you do not meet the prerequisites.",
             "Bonus": "You may roll an additional 2d6 during the Introduction Stage of a Contest"
           },
@@ -838,7 +837,7 @@
     "Name": "Hobbyist",
     "category": "Introductory",
     "Stats": {
-      "Active Pokémon Support": 4,
+      "Active Pokémon Support": 1,
       "Passive Pokémon Support": 1,
       "Crafting": 1,
       "Trainer Combat": 1,
@@ -864,7 +863,7 @@
             "Rank 3 Prerequisites": "[[feature:Hobbyist]]",
             "Rank 4 Prerequisites": "[[feature:Hobbyist]]",
             "Frequency": "Static",
-            "Effect": "Each Rank of [[feature:Dilettante]], you gain both an Edge and a General Feature from the lists below. You may gain the chosen Edge and Feature even if you do not meet the Skill prerequisites. You must meet any other Prerequisites. Whenever you gain a Feature or Edge this way, change any Skill Rank applications or Skill Checks mandated directly by the Edge or Feature into your choice of General Education or Perception Skill Checks or Rank applications instead.\n» Edges: [[edge:Acrobat]], [[edge:Apricorn Balls]], [[edge:Basic Balls]], [[edge:Basic Cooking]], [[edge:Basic Martial Arts]], [[edge:Beast Master]], [[edge:Breeder]], [[edge:Dynamism]], [[edge:Gem Lore]], [[edge:Grace]], [[edge:Green Thumb]], [[edge:Groomer]], [[edge:Instinctive Aptitude]], [[edge:Instruction]], [[edge:Intimidating Presence]], [[edge:Iron Mind]], [[edge:Medic Training]], [[edge:Mounted Prowess]], [[edge:Repel Crafter]], [[edge:Slippery]], [[edge:Swimmer]], [[edge:Train the Reserves]].\n» Features: [[feature:Command Versatility]], [[feature:Commander's Voice]], [[feature:Defender]], [[item:Dive Ball]](Dive), [[feature:First Aid Expertise]], [[feature:Let Me Help You With That]], [[feature:Poké Ball Crafter]], [[feature:PokéManiac]], [[feature:Press]], [[feature:Quick Switch]], [[feature:Skill Monkey]], [[feature:Species Savant]], any [Training] Feature, [[feature:Tutoring]], [[feature:Walk It Off]].\nWhenever you gain a Feature or Edge this way, change any Skill Rank applications or Skill Checks mandated directly by the Edge or Feature into your choice of General Education or Perception Skill Checks or Rank applications instead.",
+            "Effect": "Each Rank of [[feature:Dilettante]], you gain both an Edge and a General Feature from the lists below. You may gain the chosen Edge and Feature even if you do not meet the Skill prerequisites. You must meet any other Prerequisites.\n» Edges: [[edge:Acrobat]], [[edge:Apricorn Balls]], [[edge:Basic Balls]], [[edge:Basic Cooking]], [[edge:Basic Martial Arts]], [[edge:Beast Master]], [[edge:Breeder]], [[edge:Dynamism]], [[edge:Gem Lore]], [[edge:Grace]], [[edge:Green Thumb]], [[edge:Groomer]], [[edge:Instinctive Aptitude]], [[edge:Instruction]], [[edge:Intimidating Presence]], [[edge:Iron Mind]], [[edge:Medic Training]], [[edge:Mounted Prowess]], [[edge:Repel Crafter]], [[edge:Slippery]], [[edge:Swimmer]], [[edge:Train the Reserves]].\n» Features: [[feature:Command Versatility]], [[feature:Commander's Voice]], [[feature:Defender]], [[item:Dive Ball]](Dive), [[feature:First Aid Expertise]], [[feature:Let Me Help You With That]], [[feature:Poké Ball Crafter]], [[feature:PokéManiac]], [[feature:Press]], [[feature:Quick Switch]], [[feature:Skill Monkey]], [[feature:Species Savant]], any [Training] Feature, [[feature:Tutoring]], [[feature:Walk It Off]].\nWhenever you gain a Feature or Edge this way, change any Skill Rank applications or Skill Checks mandated directly by the Edge or Feature into your choice of General Education or Perception Skill Checks or Rank applications instead.",
             "Homebrew": "Add those Edges and Features to the list:\n» Edges: [[edge:Bare Necessities]], [[edge:Hawkeye]], [[edge:Opportunist]], [[edge:You Can Do Better]], [[edge:Through The Pain]]\n» Features: [[feature:Combat Medic]], [[feature:Mixed Power]], [[feature:Ow The Edge]], [[feature:All-Seeing Eyes]]"
           },
           {
@@ -1739,7 +1738,7 @@
           },
           {
             "Name": "Stat Stratagem",
-            "Tags": "[Branch][Order][Strategem]",
+            "Tags": "[Branch][Orders][Stratagem]",
             "Prerequisites": "[[feature:Stat Link]] (Attack), [[feature:Stat Training]] (Attack), Master Focus or Command",
             "Frequency": "2 AP — Standard Action",
             "Target": "Your Pokémon",
@@ -1798,7 +1797,7 @@
           },
           {
             "Name": "Stat Stratagem",
-            "Tags": "[Branch][Order][Strategem]",
+            "Tags": "[Branch][Orders][Stratagem]",
             "Prerequisites": "[[feature:Stat Link]] (Defense), [[feature:Stat Training]] (Defense), Master Focus or Command",
             "Frequency": "2 AP — Standard Action",
             "Target": "Your Pokémon",
@@ -1857,7 +1856,7 @@
           },
           {
             "Name": "Stat Stratagem",
-            "Tags": "[Branch][Order][Strategem]",
+            "Tags": "[Branch][Orders][Stratagem]",
             "Prerequisites": "[[feature:Stat Link]] (Special Attack), [[feature:Stat Training]] (Special Attack), Master Focus or Command",
             "Frequency": "2 AP — Standard Action",
             "Target": "Your Pokémon",
@@ -1916,7 +1915,7 @@
           },
           {
             "Name": "Stat Stratagem",
-            "Tags": "[Branch][Order][Strategem]",
+            "Tags": "[Branch][Orders][Stratagem]",
             "Prerequisites": "[[feature:Stat Link]] (Special Defense), [[feature:Stat Training]] (Special Defense), Master Focus or Command",
             "Frequency": "2 AP — Standard Action",
             "Target": "Your Pokémon",
@@ -1975,7 +1974,7 @@
           },
           {
             "Name": "Stat Stratagem",
-            "Tags": "[Branch][Order][Strategem]",
+            "Tags": "[Branch][Orders][Stratagem]",
             "Prerequisites": "[[feature:Stat Link]] (Speed), [[feature:Stat Training]] (Speed), Master Focus or Command",
             "Frequency": "2 AP — Standard Action",
             "Target": "Your Pokémon",
@@ -3927,13 +3926,13 @@
                 "Name": "Type Booster",
                 "Prerequisites": "[[feature:Crystal Artificer]]",
                 "Ingredients": "x4 [[item:Shards]] of the same Color",
-                "Effects": "You create a [[feature:Type Booster]]. The Type chosen must be one of the Types associated with the color of the shards used."
+                "Effect": "You create a [[feature:Type Booster]]. The Type chosen must be one of the Types associated with the color of the shards used."
               },
               {
                 "Name": "Type Brace",
                 "Prerequisites": "[[feature:Crystal Artificer]]",
                 "Ingredients": "x4 [[item:Shards]] of the same Color",
-                "Effects": "You create a [[item:Type Brace]]. The Type chosen must be one of the Types associated with the color of the shards used."
+                "Effect": "You create a [[item:Type Brace]]. The Type chosen must be one of the Types associated with the color of the shards used."
               },
               {
                 "Name": "Focus Gem",
@@ -3957,7 +3956,7 @@
                 "Name": "Plate Crafter",
                 "Prerequisites": "[[feature:Rainbow Light]], Expert Occult Education",
                 "Ingredients": "A [[feature:Type Booster]] and a [[item:Type Brace]] of the same Type.",
-                "Effects": "You create a [[item:Type Plate]] matching the [[feature:Type Booster]] and Brace used."
+                "Effect": "You create a [[item:Type Plate]] matching the [[feature:Type Booster]] and Brace used."
               }
             ]
           }
@@ -4059,7 +4058,7 @@
             "Effect": "You gain the [[ability:Overcoat]] Ability."
           },
           {
-            "Name": "Weather Control",
+            "Name": "Climate Control",
             "Prerequisites": "[[feature:Climatology]]",
             "Frequency": "1 AP — Free Action",
             "Trigger": "A Move or Ability creates a Weather Effect while non-standard [[keyword:Weather]] is already in effect",
@@ -5109,7 +5108,7 @@
               {
                 "Name": "Heightened Intensity",
                 "Prerequisites": "[[ability:Inner Focus]] Ability",
-                "Frequency": "AP – Shift Action",
+                "Frequency": "2 AP – Shift Action",
                 "Effect": "You may use [[move:Focus Energy]] as a Free Action."
               }
             ]
@@ -5844,7 +5843,7 @@
             },
             "Song of Might": {
               "Name": "Song of Might",
-              "Frequency": "AP – Special",
+              "Frequency": "1 AP – Special",
               "Trigger": "Song",
               "Effect": "All Allies in the Area of Effect gain a +5 Bonus to Damage Rolls until the end of your next turn."
             },
@@ -6284,7 +6283,7 @@
             "Name": "Pain Dampening",
             "Prerequisites": "[[feature:Channeler]], Expert Intuition",
             "Frequency": "Scene x2 — Free Action",
-            "Target": "A Channeled Pokémon would be [[status:Fainted]] by a damaging attack",
+            "Trigger": "A Channeled Pokémon would be [[status:Fainted]] by a damaging attack",
             "Effect": "Choose any number of Channeled Pokémon, which must include the triggering Pokémon. Instead of resolving the attack normally, divide the damage from the attack by the number of chosen Pokémon. Each chosen Pokémon then loses that many Hit Points. For each chosen Pokémon that Resists or is Immune to the Type of the triggering attack, subtract your Intuition Rank from the damage of the attack before all calculations."
           },
           {
@@ -6542,7 +6541,7 @@
           },
           {
             "Name": "Two-Second Preview",
-            "Tags": "[+Special Defense][Gift]",
+            "Tags": "[Ranked 2][+Special Defense][Gift]",
             "Rank 1 Prerequisites": "2 [[feature:Oracle]] Features, Adept Perception",
             "Rank 2 Prerequisites": "[[feature:Prescience]]",
             "Frequency": "Static",
@@ -6596,7 +6595,7 @@
           },
           {
             "Name": "Sage's Benediction",
-            "Tags": "[Class][+HP]",
+            "Tags": "[+HP]",
             "Prerequisites": "[[feature:Sacred Shield]] or [[feature:Mystic Defense]], Adept Occult Education",
             "Frequency": "1 AP — Free Action",
             "Target": "An ally activates one of your Moves with the [[keyword:Blessing]] Keyword.",
@@ -6619,7 +6618,7 @@
           },
           {
             "Name": "Divine Wind",
-            "Tags": "[Class][+HP]",
+            "Tags": "[+HP]",
             "Prerequisites": "[[feature:Sage's Benediction]], Master Occult Education",
             "Frequency": "2 AP — Free Action, Interrupt",
             "Target": "Blessings you generated with a [[feature:Sage]] Move",
@@ -7117,6 +7116,7 @@
           },
           {
             "Name": "Ley Lines",
+            "Tags": "[+Attack or Special Attack]",
             "Prerequisites": "4 [[feature:Rune Master]] Features including [[feature:Glyph]], Master Occult Education",
             "Frequency": "Scene x2 – Standard Action",
             "Trigger": "2 or more squares that contain Glyphs within X meters of you",
@@ -8133,7 +8133,7 @@
           },
           {
             "Name": "Fire Breather",
-            "Tags": "[Class][+Attack or Special Attack]",
+            "Tags": "[Ranked 2][+Attack or Special Attack]",
             "Rank 1 Prerequisites": "[[feature:Fire Bringer]], Expert Focus or Combat",
             "Rank 2 Prerequisites": "Master Focus or Combat",
             "Frequency": "Static",
@@ -9434,7 +9434,7 @@
             "Prerequisites": "[[feature:Glitch Bender]]",
             "Frequency": "2 AP — Free Action",
             "Trigger": "You gain a Status Affliction",
-            "Effect": "Roll 1d10 and change which Status Affliction is gained according to the following chart. If the target already has that Status Affliction, roll again."
+            "Effect": "Roll 1d10 and change which Status Affliction is gained according to the following chart. If the target already has that Status Affliction, roll again.\n1: Sleep; 2: Burn; 3: Frozen; 4: Infatuation - Choose target of Infatuation randomly among foes.; 5: Poison; 6: Confused; 7: Paralysis; 8: Enraged; 9: Disabled - Choose Move at random out of known Moves.; 10: Suppressed"
           },
           {
             "Name": "Null Error",
