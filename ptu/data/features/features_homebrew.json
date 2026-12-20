@@ -44,7 +44,7 @@
           },
           {
             "Name": "Tutoring",
-            "Prerequisites": "Novice Pokémon Education, a move that you or three of your Pokémon know",
+            "Prerequisites": "Novice General Education, Special (See Effect)",
             "Frequency": "One Time Use x 3 — Extended Action",
             "Effect": "When activating this Feature, select a Move known either by yourself or by 3 Pokémon you own. This Move is Mastered. As an Extended Action, you may have Pokémon spend 2 Tutor Points to learn a Move you have Mastered. Pokémon targeted this way can only learn Moves that they could learn by Level Up, TM, Egg Move, or Move Tutor. You may take [[feature:Tutoring]] multiple times, each time gaining 3 uses of the Feature.",
             "Source": "Core",
@@ -276,7 +276,6 @@
             "Tags": "[+Speed]",
             "Prerequisites": "20 Speed Stat, Master Acrobatics",
             "Frequency": "Scene x2 — Swift Action",
-            "Trigger": "You gain Initiative.",
             "Effect": "You may take two Standard Actions instead of one this turn, but both actions must have an At-Will Frequency.",
             "Source": "Core",
             "Category": "Combat"
@@ -2584,7 +2583,7 @@
             "Name": "Fey Trance",
             "Prerequisites": "[[feature:Fairy Lights]], Expert Charm or Guile",
             "Tags": "[Orders][Stratagem]",
-            "Frequency": "Bind 2 AP — Standard Action",
+            "Frequency": "Bind 2 AP — Free Action",
             "Target": "Your Pokémon",
             "Effect": "While this Feature is bound, whenever the target uses a Move with the [[keyword:Social]] Keyword or a Fairy-Type Status Move, one foe hit by the triggering Move becomes Infatuated with your Pokemon, and immediately Shifts towards your Pokemon, forfeiting their next Shift Action. This may aﬀect a specific foe only once per Scene."
           },
@@ -2710,7 +2709,7 @@
             "Prerequisites": "[[feature:Brightest Flame]], Expert Focus or Intimidate",
             "Tags": "[Orders][Stratagem]",
             "Frequency": "Bind 2 AP — Standard Action",
-            "Target": "Your Pokémon",
+            "Target": "Your Fire-Type Pokémon",
             "Effect": "While this Feature is Bound, the target adds both their Attack and Special Attack Stat to all damaging Fire-Type Attacks, instead of one or the other. This does not stack with [[ability:Twisted Power]].",
             "Source": "Core"
           },
@@ -2959,7 +2958,7 @@
             "Name": "Desert Heart",
             "Prerequisites": "[[feature:Mold the Earth]], Adept Perception or Intuition",
             "Tags": "[Orders][Stratagem]",
-            "Frequency": "Bind 2 AP — Standard Action",
+            "Frequency": "Bind 2 AP — Free Action",
             "Target": "Your Pokémon",
             "Effect": "While this Stratagem is bound, your Pokémon may activate Moves and Abilities as if they were in a [[move:Sandstorm]].",
             "Source": "Core"
@@ -4634,7 +4633,7 @@
           {
             "Name": "Dancer",
             "Tags": "[Class][+Speed]",
-            "Prerequisites": "Novice Acrobatics; Novice Athletics or Novice Charm",
+            "Prerequisites": "Novice Acrobatics; Novice Athletics or Charm",
             "Frequency": "Static",
             "Effect": "Choose [[ability:Spinning Dance]] or [[ability:Own Tempo]]. You gain the chosen Ability.",
             "Mechanic – Dance Moves": "Dance Moves you create with the [[feature:Dance Form]] Feature look like the Move on the right. First, name the [[feature:Dance Move]] whatever you like. Secondly, choose two Combat Stage gains for the effect. This may either be +2 Combat Stages to a single Stat, like [[move:Swords Dance]], or +1 Combat Stage to two different Stats, like [[move:Dragon Dance]]. Once chosen, this cannot be changed. [[move:Dragon Dance]], [[move:Quiver Dance]], and [[move:Swords Dance]] count as Dance Moves for the purposes of [[feature:Dancer]] Features as well. A [[feature:Dance Move]]'s Contest Type must be chosen from a Contest Type associated with a Stat that the [[feature:Dance Move]] affects. Cool is associated with Attack, Tough is associated with Defense, Beauty is associated with Special Attack, Smart is associated with Special Defense, and Cute is associated with Speed.",
@@ -5626,7 +5625,7 @@
               {
                 "Name": "Soft Landing",
                 "Prerequisites": "[[ability:Reckless]] Ability",
-                "Frequency": "1 AP – Full Action",
+                "Frequency": "1 AP – Free Action",
                 "Trigger": "You take fall damage, or miss with [[move:Jump Kick]] or [[move:High Jump Kick]]",
                 "Effect": "When taking fall damage, calculate the result as if you had fallen X meters less, where X is half your Combat Rank. If you miss with [[move:Jump Kick]] or [[move:High Jump Kick]], you lose no Hit Points as a result."
               }
@@ -5891,7 +5890,6 @@
           },
           {
             "Name": "Power Chord",
-            "Tags": "[+Special Attack]",
             "Prerequisites": "[[feature:Noise Complaint]], Master Charm or Focus",
             "Frequency": "Scene x2 — Free Action",
             "Trigger": "You play a Song",
@@ -6199,7 +6197,7 @@
             "Tags": "[Ranked 2][+Attack or Special Attack]",
             "Rank 1 Prerequisites": "[[feature:Aura Guardian]]",
             "Rank 2 Prerequisites": "[[feature:Aura Guardian]], Expert Intuition",
-            "Frequency": "2 AP — Swift Action",
+            "Frequency": "Static",
             "Effect": "Each Rank, choose [[ability:Scrappy]] or [[ability:Aura Storm]]. You gain the Chosen Ability."
           },
           {
@@ -6433,7 +6431,6 @@
           },
           {
             "Name": "Ninja's Arsenal",
-            "Tags": "[+Speed]",
             "Prerequisites": "[[feature:Ninja]]",
             "Frequency": "At-Will — Extended Action",
             "Effect": "You may craft an [[item:Antidote]], [[item:Smoke Ball]], Caltrops, or Toxic Caltrops for ₽100. You are treated as if you know the Moves [[move:Smokescreen]], [[move:Spikes]], and [[move:Toxic Spikes]] for any Features or Prerequisites."
