@@ -327,7 +327,7 @@
           },
           {
             "Name": "Poké Ball Crafter",
-            "Prerequisites": "[[edge:Basic Balls]], Poké Ball Repair, Expert Technology",
+            "Prerequisites": "[[edge:Basic Balls]], Poké Ball Repair, Expert Technology Education",
             "Frequency": "Static",
             "Effect": "You may craft [[item:Dusk Ball]](Dusk), [[item:Dive Ball]](Dive), [[item:Heal Ball]](Heal), [[item:Luxury Ball]](Luxury), [[item:Net Ball]](Net), [[item:Nest Ball]](Nest), [[item:Quick Ball]](Quick), [[item:Repeat Ball]](Repeat), or [[item:Timer Ball]](Timer) Balls for ₽700. Requires access to a [[item:Poké Ball Tool Box]].",
             "Source": "Core",
@@ -382,7 +382,7 @@
           },
           {
             "Name": "Type Sync",
-            "Prerequisites": "[[edge:Elemental Connection]]; a Type-Linked Class; Adept Medicine, Occult, or Tech Education",
+            "Prerequisites": "[[edge:Elemental Connection]]; a Type-Linked Class; Adept Medicine Education, Occult Education, or Technology Education",
             "Frequency": "Special — Extended Action",
             "Target": "Your Pokémon",
             "Effect": "The Target gains the Type of your [[edge:Elemental Connection]] as an additional Type, or has one of their Types replaced by that Type. See the Type Changes section (page 436) for more information and suggestions. A Pokémon may be targeted by [[feature:Type Sync]] only once. This Feature may be performed One Time for each Rank above Untrained you have of your highest of Medicine, Occult, or Tech Education, up to a maximum of 4 times at Master Rank.",
@@ -4620,7 +4620,7 @@
           },
           {
             "Name": "Experimental AI",
-            "Prerequisites": "[[feature:Engineer]], Master Tech Education",
+            "Prerequisites": "[[feature:Engineer]], Master Technology Education",
             "Frequency": "Static",
             "Effect": "Increase the maximum complexity of all Pokébots you create by 2, and increase the maximum complexity of Pokébots you can control by 2."
           },
@@ -4708,26 +4708,26 @@
         "features": [
           {
             "Name": "Upgrader",
-            "Prerequisites": "[[feature:Upgrader]] Research Field, Novice Medicine Edu, Novice Technology Edu",
+            "Prerequisites": "[[feature:Upgrader]] Research Field, Novice Medicine Education, Novice Technology Education",
             "Frequency": "At-Will — Extended Action",
             "Effect": "You may craft any Augmentation Recipe for which you qualify and install them on yourself and willing Pokémon and Trainers."
           },
           {
             "Name": "Emergency Reactivation",
-            "Prerequisites": "[[feature:Upgrader]], Adept Technology Edu",
+            "Prerequisites": "[[feature:Upgrader]], Adept Technology Education",
             "Frequency": "1 AP — Free Action",
             "Trigger": "You or your Pokémon suffer Augmentation Shock",
             "Effect": "The triggering user does not suffer Augmentation Shock and their Augmentations are not disabled. This Feature may affect a target only once per Scene."
           },
           {
             "Name": "Efficient Installation",
-            "Prerequisites": "[[feature:Upgrader]], Expert Technology Edu",
+            "Prerequisites": "[[feature:Upgrader]], Expert Technology Education",
             "Frequency": "Static",
             "Effect": "You and your Pokémon gain a +2 boost to their maximum Augmentation Capacity and count their used Capacity as 2 lower for the purposes of Augmentation Shock. You and your Pokémon can install multiple Augmentations in the same Slot."
           },
           {
             "Name": "Experimental Designs",
-            "Prerequisites": "[[feature:Upgrader]], Master Technology Edu",
+            "Prerequisites": "[[feature:Upgrader]], Master Technology Education",
             "Frequency": "At-Will — Extended Action",
             "Target": "You or your Pokémon with Augmentations",
             "Effect": "Choose an Augmentation the target has and apply the upgrade below. [[feature:Experimental Designs]] may affect a target twice.\n» Enhanced Sight: The user gains the [[capability:X-Ray Vision]] Capability.\n» Smart Vision: The user learns the Move [[move:Feint]] without taking a Move Slot.\n» Synthetic Muscle: The user recovers from Injuries twice as fast and heals one more Injury per day.\n» Embedded Weaponry: The weapon is Fine and gains Deadly Strike as a Master Move.\n» Wired Reflexes: The user gains one more Reflex Point per Scene and may also spend Reflex Points to gain +2 Critical Hit Range for one full round.\n» Medical Nanobots: Once a Scene, the user may cure themselves of all Persistent Status Afflictions as a Standard Action.\n» Dermal Plating: The user may also activate Dermal Plating to resist Special Damage.\n» Thermal-Optic Camo: While active, the user is invisible to Aura Reading and [[feature:Thought Detection]]."
