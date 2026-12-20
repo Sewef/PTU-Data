@@ -8098,42 +8098,42 @@
         "features": [
           {
             "Name": "Fire Bringer",
-            "Tags": "[Class][+Attack and Special Attack]",
+            "Tags": "[Class][+Attack or Special Attack]",
             "Prerequisites": "[[edge:Elemental Connection]] (Fire), Novice Combat",
             "Frequency": "Static",
             "Effect": "Choose two of [[move:Flame Burst]], [[move:Flame Wheel]], [[move:Flame Charge]], or [[move:Will-O-Wisp]]. You learn the chosen Moves."
           },
           {
             "Name": "Fiery Soul",
-            "Tags": "[+Attack and Special Attack]",
+            "Tags": "[+Attack or Special Attack]",
             "Prerequisites": "[[feature:Fire Bringer]]",
             "Frequency": "Static",
             "Effect": "You gain the [[capability:Heater]] Capability, and are immune to the Burn condition."
           },
           {
             "Name": "Firebrand",
-            "Tags": "[+Attack and Special Attack]",
+            "Tags": "[+Attack or Special Attack]",
             "Prerequisites": "[[feature:Fire Bringer]], Adept Focus or Combat",
             "Frequency": "Static",
             "Effect": "Your Fire-Type Moves Burn Targets on a roll of 19+. If a move already has a chance of Burning foes, [[feature:Firebrand]] increases the effect range by +2."
           },
           {
             "Name": "Burning Passion",
-            "Tags": "[+Attack and Special Attack]",
+            "Tags": "[+Attack or Special Attack]",
             "Prerequisites": "[[feature:Fire Bringer]], Expert Focus or Combat",
             "Frequency": "Static",
             "Effect": "Choose [[ability:Flash Fire]] or [[ability:Flame Body]]. You gain the chosen Ability."
           },
           {
             "Name": "Blazing Inferno",
-            "Tags": "[+Attack and Special Attack]",
+            "Tags": "[+Attack or Special Attack]",
             "Prerequisites": "[[feature:Fire Breather]] Rank 2, Master Focus or Combat",
             "Frequency": "2 AP — Swift Action",
             "Effect": "You becoming Blazing. While you are Blazing, whenever your Fire-Type Moves Inflict Burn, the [[status:Burned]] target immediately loses a Tick of Hit Points, and loses an additional Combat Stage in Defense. While Blazing, when you hit a foe with a damaging Fire-Type Move, you may choose to automatically burn one target of the Move. If you do, you lose the Blazing Condition after the Move's effects are resolved."
           },
           {
             "Name": "Fire Breather",
-            "Tags": "[Class][+Attack and Special Attack]",
+            "Tags": "[Class][+Attack or Special Attack]",
             "Rank 1 Prerequisites": "[[feature:Fire Bringer]], Expert Focus or Combat",
             "Rank 2 Prerequisites": "Master Focus or Combat",
             "Frequency": "Static",
@@ -9283,6 +9283,7 @@
             "talents": [
               {
                 "Name": "Call to Arms",
+                "Target": "A Metal Weapon",
                 "Frequency": "At-Will – Extended Action",
                 "Effect": "You create a Steelheart Bond with the target Weapon. You may only have one Steelheart Bond at a time; if you create a new Bond, all old Bonds are lost. As a Shift Action, you may beckon your Steelheart Bonded Weapon to your hands if it is within 10 meters. If it is being held by someone else who does not want to let go of the weapon, make an Athletics or Focus vs Athletics Opposed Check. If you win, they their lose grip on your Weapon and it flies to your hand as normal."
               },
