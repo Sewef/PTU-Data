@@ -509,9 +509,7 @@ function collectTypes(rows) {
 }
 
 function pokemonHabitats(p) {
-  const raw = p?.["Other Information"]?.Habitat;
-  if (typeof raw !== "string") return [];
-  return raw.split(",").map(habitat => habitat.trim()).filter(Boolean);
+  return p?.["Other Information"]?.Habitat || [];
 }
 
 function collectHabitats(rows) {
@@ -1135,6 +1133,11 @@ function renderObject(obj, depth = 0) {
     for (const [k, v] of Object.entries(obj)) {
       if (Array.isArray(v) && v.length === 0) continue;
       if (v && typeof v === "object" && !Array.isArray(v) && Object.keys(v).length === 0) continue;
+      if (Array.isArray(v) && ["Diet", "Habitat", "Egg Groups"].includes(k)) {
+        const content = v.map(escapeHtml).join(k === "Egg Groups" ? " / " : ", ");
+        html += `<div class="row border-bottom py-1"><div class="col-4 fw-semibold">${k}</div><div class="col-8">${content}</div></div>`;
+        continue;
+      }
       if (typeof v === "object" && v !== null) {
         const inner = renderObject(v, depth + 1);
         if (!inner.trim()) continue;

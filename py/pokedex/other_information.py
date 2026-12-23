@@ -1,4 +1,5 @@
 import json
+from migrate_information_lists import as_information_list
 
 INPUT_FILE = "../../ptu/data/pokedex/fandex/pokedex_slimerancher.json"
 OUTPUT_FILE = INPUT_FILE
@@ -24,9 +25,9 @@ for pokemon in pokedex:
         "Genders": normalize_gender(
             breeding.get("Gender Ratio", "")
         ),
-        "Diet": pokemon.get("Diet", ""),
-        "Habitat": pokemon.get("Habitat", ""),
-        "Egg Groups": breeding.get("Egg Group", "")
+        "Diet": as_information_list(pokemon.get("Diet")),
+        "Habitat": as_information_list(pokemon.get("Habitat")),
+        "Egg Groups": as_information_list(breeding.get("Egg Group"))
     }
 
     # Evolution

@@ -1,6 +1,7 @@
 
 import json, sys, re
 from collections import OrderedDict
+from migrate_information_lists import as_information_list
 
 def as_list(val):
     if val is None:
@@ -61,18 +62,14 @@ def make_other_info(record):
 
     # Diet / Habitat
     if record.get("Diet"):
-        other["Diet"] = f'{record.get("Diet")}'.strip()
+        other["Diet"] = as_information_list(record["Diet"])
     if record.get("Habitat"):
-        other["Habitat"] = f'{record.get("Habitat")}'.strip()
+        other["Habitat"] = as_information_list(record["Habitat"])
 
     # Egg Groups
     egg = br.get("Egg Groups") or br.get("Egg Group")
     if egg:
-        if isinstance(egg, list):
-            egg_text = ", ".join(f"{e}".strip() for e in egg if e)
-        else:
-            egg_text = f"{egg}".strip()
-        other["Egg Groups"] = egg_text
+        other["Egg Groups"] = as_information_list(egg)
 
     return other
 

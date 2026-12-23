@@ -122,13 +122,6 @@ def extract_size_weight(other_info: Dict[str, Any]) -> Tuple[Optional[str], Opti
             w = m.group(1)
     return size, w
 
-def split_csv_like(s: Optional[str]) -> List[str]:
-    """Split 'Forest, Grassland, Rainforest' → ['Forest','Grassland','Rainforest']"""
-    if not s:
-        return []
-    parts = re.split(r"\s*,\s*|\s*/\s*", s.strip())
-    return [p for p in parts if p]
-
 def base_stats_to_pokesheets(bs: Dict[str, Any]) -> Dict[str, int]:
     def _num(v):
         try:
@@ -570,9 +563,9 @@ def transform_entry(src: Dict[str, Any], abilities_db: Dict[str, Dict[str, Any]]
             log(f"[fix] {species_src}: female% computed as 100 - male% = {femalePct:.1f}")
 
     size, weight = extract_size_weight(other_info)
-    egg_groups = split_csv_like(to_str(other_info.get("Egg Groups")))
-    habitats = split_csv_like(to_str(other_info.get("Habitat")))
-    diets = split_csv_like(to_str(other_info.get("Diet")))
+    egg_groups = list(other_info.get("Egg Groups") or [])
+    habitats = list(other_info.get("Habitat") or [])
+    diets = list(other_info.get("Diet") or [])
 
     # Abilities (avec lookup enrichi + logs si non trouvé)
     basic_abl_objs, adv_abl_objs, high_abl_objs, basic_names, adv_names, high_names = map_abilities(basic_info, abilities_db, species_src)
