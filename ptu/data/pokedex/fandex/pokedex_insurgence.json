@@ -16,11 +16,19 @@
         "Fairy",
         "Psychic"
       ],
-      "Basic Ability 1": "Synchronize",
-      "Basic Ability 2": "Mind Mold",
-      "Adv Ability 1": "Confidence",
-      "Adv Ability 2": "Discipline",
-      "High Ability": "Regenerator"
+      "Abilities": {
+        "Basic": [
+          "Synchronize",
+          "Mind Mold"
+        ],
+        "Advanced": [
+          "Confidence",
+          "Discipline"
+        ],
+        "High": [
+          "Regenerator"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -556,11 +564,19 @@
         "Fairy",
         "Psychic"
       ],
-      "Basic Ability 1": "Synchronize",
-      "Basic Ability 2": "Mind Mold",
-      "Adv Ability 1": "Confidence",
-      "Adv Ability 2": "Discipline",
-      "High Ability": "Regenerator"
+      "Abilities": {
+        "Basic": [
+          "Synchronize",
+          "Mind Mold"
+        ],
+        "Advanced": [
+          "Confidence",
+          "Discipline"
+        ],
+        "High": [
+          "Regenerator"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -1093,11 +1109,19 @@
         "Fairy",
         "Psychic"
       ],
-      "Basic Ability 1": "Synchronize",
-      "Basic Ability 2": "Mind Mold",
-      "Adv Ability 1": "Confidence",
-      "Adv Ability 2": "Discipline",
-      "High Ability": "Regenerator"
+      "Abilities": {
+        "Basic": [
+          "Synchronize",
+          "Mind Mold"
+        ],
+        "Advanced": [
+          "Confidence",
+          "Discipline"
+        ],
+        "High": [
+          "Regenerator"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -1727,11 +1751,19 @@
         "Ghost",
         "Dragon"
       ],
-      "Basic Ability 1": "Insomnia",
-      "Basic Ability 2": "Haunt",
-      "Adv Ability 1": "Cursed Body",
-      "Adv Ability 2": "Frighten",
-      "High Ability": "Type Aura (Dark)"
+      "Abilities": {
+        "Basic": [
+          "Insomnia",
+          "Haunt"
+        ],
+        "Advanced": [
+          "Cursed Body",
+          "Frighten"
+        ],
+        "High": [
+          "Type Aura (Dark)"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -2288,11 +2320,19 @@
         "Ghost",
         "Dragon"
       ],
-      "Basic Ability 1": "Insomnia",
-      "Basic Ability 2": "Haunt",
-      "Adv Ability 1": "Cursed Body",
-      "Adv Ability 2": "Frighten",
-      "High Ability": "Type Aura (Dark)"
+      "Abilities": {
+        "Basic": [
+          "Insomnia",
+          "Haunt"
+        ],
+        "Advanced": [
+          "Cursed Body",
+          "Frighten"
+        ],
+        "High": [
+          "Type Aura (Dark)"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -2851,11 +2891,19 @@
         "Ghost",
         "Dragon"
       ],
-      "Basic Ability 1": "Insomnia",
-      "Basic Ability 2": "Haunt",
-      "Adv Ability 1": "Cursed Body",
-      "Adv Ability 2": "Frighten",
-      "High Ability": "Type Aura (Dark)"
+      "Abilities": {
+        "Basic": [
+          "Insomnia",
+          "Haunt"
+        ],
+        "Advanced": [
+          "Cursed Body",
+          "Frighten"
+        ],
+        "High": [
+          "Type Aura (Dark)"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -3517,11 +3565,19 @@
         "Dark",
         "Fighting"
       ],
-      "Basic Ability 1": "Inner Focus",
-      "Basic Ability 2": "Dark Art",
-      "Adv Ability 1": "Shell Armor",
-      "Adv Ability 2": "Shadow Dance *",
-      "High Ability": "Overcoat"
+      "Abilities": {
+        "Basic": [
+          "Inner Focus",
+          "Dark Art"
+        ],
+        "Advanced": [
+          "Shell Armor",
+          "Shadow Dance *"
+        ],
+        "High": [
+          "Overcoat"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -4172,11 +4228,19 @@
         "Dark",
         "Fighting"
       ],
-      "Basic Ability 1": "Inner Focus",
-      "Basic Ability 2": "Dark Art",
-      "Adv Ability 1": "Shell Armor",
-      "Adv Ability 2": "Shadow Dance*",
-      "High Ability": "Overcoat"
+      "Abilities": {
+        "Basic": [
+          "Inner Focus",
+          "Dark Art"
+        ],
+        "Advanced": [
+          "Shell Armor",
+          "Shadow Dance*"
+        ],
+        "High": [
+          "Overcoat"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -4834,11 +4898,19 @@
         "Dark",
         "Fighting"
       ],
-      "Basic Ability 1": "Inner Focus",
-      "Basic Ability 2": "Dark Art",
-      "Adv Ability 1": "Shell Armor",
-      "Adv Ability 2": "Shadow Dance*",
-      "High Ability": "Overcoat"
+      "Abilities": {
+        "Basic": [
+          "Inner Focus",
+          "Dark Art"
+        ],
+        "Advanced": [
+          "Shell Armor",
+          "Shadow Dance*"
+        ],
+        "High": [
+          "Overcoat"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -5532,11 +5604,19 @@
         "Flying",
         "Fighting"
       ],
-      "Basic Ability 1": "Defiant",
-      "Basic Ability 2": "Inner Focus",
-      "Adv Ability 1": "Frisk",
-      "Adv Ability 2": "Teamwork",
-      "High Ability": "Wind Force*"
+      "Abilities": {
+        "Basic": [
+          "Defiant",
+          "Inner Focus"
+        ],
+        "Advanced": [
+          "Frisk",
+          "Teamwork"
+        ],
+        "High": [
+          "Wind Force*"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -6119,11 +6199,19 @@
         "Flying",
         "Fighting"
       ],
-      "Basic Ability 1": "Defiant",
-      "Basic Ability 2": "Inner Focus",
-      "Adv Ability 1": "Frisk",
-      "Adv Ability 2": "Teamwork",
-      "High Ability": "Wind Force*"
+      "Abilities": {
+        "Basic": [
+          "Defiant",
+          "Inner Focus"
+        ],
+        "Advanced": [
+          "Frisk",
+          "Teamwork"
+        ],
+        "High": [
+          "Wind Force*"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -6747,11 +6835,19 @@
         "Electric",
         "Ice"
       ],
-      "Basic Ability 1": "Clear Body",
-      "Adv Ability 1": "Snow Cloak",
-      "Adv Ability 2": "Lightning Rod",
-      "Adv Ability 3": "Steadfast",
-      "High Ability": "Snow Warning"
+      "Abilities": {
+        "Basic": [
+          "Clear Body"
+        ],
+        "Advanced": [
+          "Snow Cloak",
+          "Lightning Rod",
+          "Steadfast"
+        ],
+        "High": [
+          "Snow Warning"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -7234,11 +7330,19 @@
         "Electric",
         "Ice"
       ],
-      "Basic Ability 1": "Clear Body",
-      "Adv Ability 1": "Snow Cloak",
-      "Adv Ability 2": "Lightning Rod",
-      "Adv Ability 3": "Steadfast",
-      "High Ability": "Snow Warning"
+      "Abilities": {
+        "Basic": [
+          "Clear Body"
+        ],
+        "Advanced": [
+          "Snow Cloak",
+          "Lightning Rod",
+          "Steadfast"
+        ],
+        "High": [
+          "Snow Warning"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -7721,11 +7825,19 @@
         "Electric",
         "Ice"
       ],
-      "Basic Ability 1": "Clear Body",
-      "Adv Ability 1": "Snow Cloak",
-      "Adv Ability 2": "Lightning Rod",
-      "Adv Ability 3": "Steadfast",
-      "High Ability": "Snow Warning"
+      "Abilities": {
+        "Basic": [
+          "Clear Body"
+        ],
+        "Advanced": [
+          "Snow Cloak",
+          "Lightning Rod",
+          "Steadfast"
+        ],
+        "High": [
+          "Snow Warning"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -8336,11 +8448,19 @@
         "Electric",
         "Ice"
       ],
-      "Basic Ability 1": "Clear Body",
-      "Adv Ability 1": "Ice Body",
-      "Adv Ability 2": "Volt Absorb",
-      "Adv Ability 3": "Steadfast",
-      "High Ability": "Snow Warning"
+      "Abilities": {
+        "Basic": [
+          "Clear Body"
+        ],
+        "Advanced": [
+          "Ice Body",
+          "Volt Absorb",
+          "Steadfast"
+        ],
+        "High": [
+          "Snow Warning"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -8957,11 +9077,19 @@
         "Fire",
         "Poison"
       ],
-      "Basic Ability 1": "Flame Body",
-      "Basic Ability 2": "Liquid Ooze",
-      "Adv Ability 1": "Analytic",
-      "Adv Ability 2": "Poison Point",
-      "High Ability": "Brimstone"
+      "Abilities": {
+        "Basic": [
+          "Flame Body",
+          "Liquid Ooze"
+        ],
+        "Advanced": [
+          "Analytic",
+          "Poison Point"
+        ],
+        "High": [
+          "Brimstone"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -9479,11 +9607,19 @@
         "Fire",
         "Poison"
       ],
-      "Basic Ability 1": "Flame Body",
-      "Basic Ability 2": "Liquid Ooze",
-      "Adv Ability 1": "Analytic",
-      "Adv Ability 2": "Poison Point",
-      "High Ability": "Brimstone"
+      "Abilities": {
+        "Basic": [
+          "Flame Body",
+          "Liquid Ooze"
+        ],
+        "Advanced": [
+          "Analytic",
+          "Poison Point"
+        ],
+        "High": [
+          "Brimstone"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -10062,11 +10198,19 @@
       "Type": [
         "Rock"
       ],
-      "Basic Ability 1": "Battle Armor",
-      "Basic Ability 2": "Sand Force",
-      "Adv Ability 1": "Solid Rock",
-      "Adv Ability 2": "Sturdy",
-      "High Ability": "Sand Stream"
+      "Abilities": {
+        "Basic": [
+          "Battle Armor",
+          "Sand Force"
+        ],
+        "Advanced": [
+          "Solid Rock",
+          "Sturdy"
+        ],
+        "High": [
+          "Sand Stream"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -10553,11 +10697,19 @@
         "Rock",
         "Dragon"
       ],
-      "Basic Ability 1": "Battle Armor",
-      "Basic Ability 2": "Sand Force",
-      "Adv Ability 1": "Solid Rock",
-      "Adv Ability 2": "Sturdy",
-      "High Ability": "Sand Stream"
+      "Abilities": {
+        "Basic": [
+          "Battle Armor",
+          "Sand Force"
+        ],
+        "Advanced": [
+          "Solid Rock",
+          "Sturdy"
+        ],
+        "High": [
+          "Sand Stream"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -11112,11 +11264,19 @@
         "Ice",
         "Fighting"
       ],
-      "Basic Ability 1": "Hustle",
-      "Basic Ability 2": "Scrappy",
-      "Adv Ability 1": "Slush Rush",
-      "Adv Ability 2": "Super Luck",
-      "High Ability": "Vicious"
+      "Abilities": {
+        "Basic": [
+          "Hustle",
+          "Scrappy"
+        ],
+        "Advanced": [
+          "Slush Rush",
+          "Super Luck"
+        ],
+        "High": [
+          "Vicious"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -11681,11 +11841,19 @@
         "Ice",
         "Fighting"
       ],
-      "Basic Ability 1": "Hustle",
-      "Basic Ability 2": "Scrappy",
-      "Adv Ability 1": "Slush Rush",
-      "Adv Ability 2": "Super Luck",
-      "High Ability": "Vicious"
+      "Abilities": {
+        "Basic": [
+          "Hustle",
+          "Scrappy"
+        ],
+        "Advanced": [
+          "Slush Rush",
+          "Super Luck"
+        ],
+        "High": [
+          "Vicious"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -12273,11 +12441,19 @@
       "Type": [
         "Grass"
       ],
-      "Basic Ability 1": "Shed Skin",
-      "Basic Ability 2": "Rivalry",
-      "Adv Ability 1": "Rough Skin",
-      "Adv Ability 2": "Anger Point",
-      "High Ability": "Moxie"
+      "Abilities": {
+        "Basic": [
+          "Shed Skin",
+          "Rivalry"
+        ],
+        "Advanced": [
+          "Rough Skin",
+          "Anger Point"
+        ],
+        "High": [
+          "Moxie"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -12823,11 +12999,19 @@
       "Type": [
         "Grass"
       ],
-      "Basic Ability 1": "Shed Skin",
-      "Basic Ability 2": "Rivalry",
-      "Adv Ability 1": "Rough Skin",
-      "Adv Ability 2": "Anger Point",
-      "High Ability": "Moxie"
+      "Abilities": {
+        "Basic": [
+          "Shed Skin",
+          "Rivalry"
+        ],
+        "Advanced": [
+          "Rough Skin",
+          "Anger Point"
+        ],
+        "High": [
+          "Moxie"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -13397,11 +13581,19 @@
         "Steel",
         "Fire"
       ],
-      "Basic Ability 1": "Levitate",
-      "Adv Ability 1": "Pack Hunt",
-      "Adv Ability 2": "Speed Boost",
-      "Adv Ability 3": "Flash Fire",
-      "High Ability": "Aftermath"
+      "Abilities": {
+        "Basic": [
+          "Levitate"
+        ],
+        "Advanced": [
+          "Pack Hunt",
+          "Speed Boost",
+          "Flash Fire"
+        ],
+        "High": [
+          "Aftermath"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -13541,11 +13733,19 @@
         "Steel",
         "Fire"
       ],
-      "Basic Ability 1": "Levitate",
-      "Adv Ability 1": "Unnerve",
-      "Adv Ability 2": "Speed Boost",
-      "Adv Ability 3": "Flash Fire",
-      "High Ability": "Rocket"
+      "Abilities": {
+        "Basic": [
+          "Levitate"
+        ],
+        "Advanced": [
+          "Unnerve",
+          "Speed Boost",
+          "Flash Fire"
+        ],
+        "High": [
+          "Rocket"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -14215,11 +14415,19 @@
         "Electric",
         "Flying"
       ],
-      "Basic Ability 1": "Static",
-      "Basic Ability 2": "Soundproof",
-      "Adv Ability 1": "Amplifier",
-      "Adv Ability 2": "Volt Absorb",
-      "High Ability": "Cloud N ine"
+      "Abilities": {
+        "Basic": [
+          "Static",
+          "Soundproof"
+        ],
+        "Advanced": [
+          "Amplifier",
+          "Volt Absorb"
+        ],
+        "High": [
+          "Cloud N ine"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -14799,11 +15007,19 @@
         "Electric",
         "Flying"
       ],
-      "Basic Ability 1": "Static",
-      "Basic Ability 2": "Soundproof",
-      "Adv Ability 1": "Amplifier",
-      "Adv Ability 2": "Volt Absorb",
-      "High Ability": "Cloud Nine"
+      "Abilities": {
+        "Basic": [
+          "Static",
+          "Soundproof"
+        ],
+        "Advanced": [
+          "Amplifier",
+          "Volt Absorb"
+        ],
+        "High": [
+          "Cloud Nine"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -15392,11 +15608,19 @@
         "Ghost",
         "Fairy"
       ],
-      "Basic Ability 1": "Illusion",
-      "Basic A bility 2": "Unnerve",
-      "Adv Ability 1": "Cruelty",
-      "Adv Ability 2": "Prankster",
-      "High Ability": "Lightning Rod"
+      "Abilities": {
+        "Basic": [
+          "Illusion"
+        ],
+        "Advanced": [
+          "Cruelty",
+          "Prankster"
+        ],
+        "High": [
+          "Lightning Rod"
+        ]
+      },
+      "Basic A bility 2": "Unnerve"
     },
     "Evolution": [
       {
@@ -16051,11 +16275,19 @@
         "Ghost",
         "Fairy"
       ],
-      "Basic Ability 1": "Illusion",
-      "Basic Ability 2": "Unnerve",
-      "Adv Ability 1": "Cruelty",
-      "Adv Ability 2": "Prankster",
-      "High Ability": "Bulletproof"
+      "Abilities": {
+        "Basic": [
+          "Illusion",
+          "Unnerve"
+        ],
+        "Advanced": [
+          "Cruelty",
+          "Prankster"
+        ],
+        "High": [
+          "Bulletproof"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -16720,11 +16952,19 @@
       "Type": [
         "Fairy"
       ],
-      "Basic Ability 1": "Overcoat",
-      "Basic Ability 2": "Frisk",
-      "Adv Ability 1": "Snow Cloak",
-      "Adv Ability 2": "Flower Veil",
-      "High Ability": "Snow Warning"
+      "Abilities": {
+        "Basic": [
+          "Overcoat",
+          "Frisk"
+        ],
+        "Advanced": [
+          "Snow Cloak",
+          "Flower Veil"
+        ],
+        "High": [
+          "Snow Warning"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -17239,11 +17479,19 @@
         "Fairy",
         "Fighting"
       ],
-      "Basic Ability 1": "Overcoat",
-      "Basic Ability 2": "Bodyguard",
-      "Adv Ability 1": "Snow Cloak",
-      "Adv Ability 2": "Flower Veil",
-      "High Ability": "Snow Warning"
+      "Abilities": {
+        "Basic": [
+          "Overcoat",
+          "Bodyguard"
+        ],
+        "Advanced": [
+          "Snow Cloak",
+          "Flower Veil"
+        ],
+        "High": [
+          "Snow Warning"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -17837,11 +18085,19 @@
       "Type": [
         "Fire"
       ],
-      "Basic Ability 1": "White Smoke",
-      "Adv Ability 1": "Hustle",
-      "Adv Ability 2": "Flash Fire",
-      "Adv Ability 3": "Moody",
-      "High Ability": "Heat Mirage"
+      "Abilities": {
+        "Basic": [
+          "White Smoke"
+        ],
+        "Advanced": [
+          "Hustle",
+          "Flash Fire",
+          "Moody"
+        ],
+        "High": [
+          "Heat Mirage"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -18270,11 +18526,19 @@
         "Fire",
         "Rock"
       ],
-      "Basic Ability 1": "Rock Head",
-      "Adv Ability 1": "Magma Armor",
-      "Adv Ability 2": "Flash Fire",
-      "Adv Ability 3": "Moody",
-      "High Ability": "Heat Mirage"
+      "Abilities": {
+        "Basic": [
+          "Rock Head"
+        ],
+        "Advanced": [
+          "Magma Armor",
+          "Flash Fire",
+          "Moody"
+        ],
+        "High": [
+          "Heat Mirage"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -18794,11 +19058,19 @@
       "Type": [
         "Fire"
       ],
-      "Basic Ability 1": "Competitive",
-      "Adv Ability 1": "Flame Body",
-      "Adv Ability 2": "Flash Fire",
-      "Adv Ability 3": "Moody",
-      "High Ability": "Heat Mirage"
+      "Abilities": {
+        "Basic": [
+          "Competitive"
+        ],
+        "Advanced": [
+          "Flame Body",
+          "Flash Fire",
+          "Moody"
+        ],
+        "High": [
+          "Heat Mirage"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -19316,11 +19588,19 @@
         "Steel",
         "Poison"
       ],
-      "Basic Ability 1": "Poison Touch",
-      "Basic Ability 2": "Rivalry",
-      "Adv Ability 1": "Sniper",
-      "Adv Ability 2": "Intimidate",
-      "High Ability": "Deadly Poison"
+      "Abilities": {
+        "Basic": [
+          "Poison Touch",
+          "Rivalry"
+        ],
+        "Advanced": [
+          "Sniper",
+          "Intimidate"
+        ],
+        "High": [
+          "Deadly Poison"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -19831,11 +20111,19 @@
         "Steel",
         "Poison"
       ],
-      "Basic Ability 1": "Poison Touch",
-      "Basic Ability 2": "Rivalry",
-      "Adv Ability 1": "Sniper",
-      "Adv Ability 2": "Intimidate",
-      "High Ability": "Deadly Poison"
+      "Abilities": {
+        "Basic": [
+          "Poison Touch",
+          "Rivalry"
+        ],
+        "Advanced": [
+          "Sniper",
+          "Intimidate"
+        ],
+        "High": [
+          "Deadly Poison"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -20348,11 +20636,19 @@
         "Steel",
         "Poison"
       ],
-      "Basic Ability 1": "Poison Touch",
-      "Basic Ability 2": "Rivalry",
-      "Adv Ability 1": "Sniper",
-      "Adv Ability 2": "Intimidate",
-      "High Ability": "Deadly Poison"
+      "Abilities": {
+        "Basic": [
+          "Poison Touch",
+          "Rivalry"
+        ],
+        "Advanced": [
+          "Sniper",
+          "Intimidate"
+        ],
+        "High": [
+          "Deadly Poison"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -20907,11 +21203,19 @@
         "Grass",
         "Steel"
       ],
-      "Basic Ability 1": "Chlorophyll",
-      "Basic Ability 2": "Battle Armor",
-      "Adv Ability 1": "Solar Power",
-      "Adv Ability 2": "Grass Pelt",
-      "High Ability": "Flower Gift"
+      "Abilities": {
+        "Basic": [
+          "Chlorophyll",
+          "Battle Armor"
+        ],
+        "Advanced": [
+          "Solar Power",
+          "Grass Pelt"
+        ],
+        "High": [
+          "Flower Gift"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -21514,11 +21818,19 @@
         "Grass",
         "Steel"
       ],
-      "Basic Ability 1": "Chlorophyll",
-      "Basic Ability 2": "Battle Armor",
-      "Adv Ability 1": "Solar Power",
-      "Adv Ability 2": "Grass Pelt",
-      "High Ability": "Flower Gift"
+      "Abilities": {
+        "Basic": [
+          "Chlorophyll",
+          "Battle Armor"
+        ],
+        "Advanced": [
+          "Solar Power",
+          "Grass Pelt"
+        ],
+        "High": [
+          "Flower Gift"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -22191,11 +22503,19 @@
         "Dark",
         "Fairy"
       ],
-      "Basic Ability 1": "Frisk",
-      "Adv Ability 1": "Inner Focus",
-      "Adv Ability 2": "Heliophobia *",
-      "Adv Ability 3": "Shadow Dance *",
-      "High Ability": "Starlight"
+      "Abilities": {
+        "Basic": [
+          "Frisk"
+        ],
+        "Advanced": [
+          "Inner Focus",
+          "Heliophobia *",
+          "Shadow Dance *"
+        ],
+        "High": [
+          "Starlight"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -22673,11 +22993,19 @@
         "Dark",
         "Fairy"
       ],
-      "Basic Ability 1": "Dancer",
-      "Adv Ability 1": "Limber",
-      "Adv Ability 2": "Heliophobia*",
-      "Adv Ability 3": "Shadow Dance*",
-      "High Ability": "Starlight"
+      "Abilities": {
+        "Basic": [
+          "Dancer"
+        ],
+        "Advanced": [
+          "Limber",
+          "Heliophobia*",
+          "Shadow Dance*"
+        ],
+        "High": [
+          "Starlight"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -23299,11 +23627,19 @@
         "Dark",
         "Fairy"
       ],
-      "Basic Ability 1": "Dancer",
-      "Adv Ability 1": "Limber",
-      "Adv Ability 2": "Heliophobia*",
-      "Adv Ability 3": "Shadow Dance*",
-      "High Ability": "Starlight"
+      "Abilities": {
+        "Basic": [
+          "Dancer"
+        ],
+        "Advanced": [
+          "Limber",
+          "Heliophobia*",
+          "Shadow Dance*"
+        ],
+        "High": [
+          "Starlight"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -23965,11 +24301,19 @@
         "Fire",
         "Flying"
       ],
-      "Basic Ability 1": "Unburden",
-      "Basic Ability 2": "Vital Spirit",
-      "Adv Ability 1": "Flash Fire",
-      "Adv Ability 2": "Aftermath",
-      "High Ability": "No Guard"
+      "Abilities": {
+        "Basic": [
+          "Unburden",
+          "Vital Spirit"
+        ],
+        "Advanced": [
+          "Flash Fire",
+          "Aftermath"
+        ],
+        "High": [
+          "No Guard"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -24513,11 +24857,19 @@
         "Fire",
         "Flying"
       ],
-      "Basic Ability 1": "Unburden",
-      "Basic Ability 2": "Vital Spirit",
-      "Adv Ability 1": "Flash Fire",
-      "Adv Ability 2": "Aftermath",
-      "High Ability": "No Guard"
+      "Abilities": {
+        "Basic": [
+          "Unburden",
+          "Vital Spirit"
+        ],
+        "Advanced": [
+          "Flash Fire",
+          "Aftermath"
+        ],
+        "High": [
+          "No Guard"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -25085,11 +25437,19 @@
       "Type": [
         "Ground"
       ],
-      "Basic Ability 1": "Lunchbox",
-      "Adv Ability 1": "Sap Sipper",
-      "Adv Ability 2": "Water Absorb",
-      "Adv Ability 3": "Defy Death",
-      "High Ability": "Big Swallow"
+      "Abilities": {
+        "Basic": [
+          "Lunchbox"
+        ],
+        "Advanced": [
+          "Sap Sipper",
+          "Water Absorb",
+          "Defy Death"
+        ],
+        "High": [
+          "Big Swallow"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -25637,11 +25997,19 @@
       "Type": [
         "Ground"
       ],
-      "Basic Ability 1": "Regurgitation*",
-      "Adv Ability 1": "Sap Sipper",
-      "Adv Ability 2": "Water Absorb",
-      "Adv Ability 3": "Defy Death",
-      "High Ability": "Big Swallow"
+      "Abilities": {
+        "Basic": [
+          "Regurgitation*"
+        ],
+        "Advanced": [
+          "Sap Sipper",
+          "Water Absorb",
+          "Defy Death"
+        ],
+        "High": [
+          "Big Swallow"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -26204,11 +26572,19 @@
         "Grass",
         "Fire"
       ],
-      "Basic Ability 1": "Frisk",
-      "Basic Ability 2": "Gluttony",
-      "Adv Ability 1": "Flash Fire",
-      "Adv Ability 2": "Pickpocket",
-      "High Ability": "Harvest"
+      "Abilities": {
+        "Basic": [
+          "Frisk",
+          "Gluttony"
+        ],
+        "Advanced": [
+          "Flash Fire",
+          "Pickpocket"
+        ],
+        "High": [
+          "Harvest"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -26764,11 +27140,19 @@
         "Grass",
         "Fire"
       ],
-      "Basic Ability 1": "Frisk",
-      "Basic Ability 2": "Gluttony",
-      "Adv Ability 1": "Flash Fire",
-      "Adv Ability 2": "Pickpocket",
-      "High Ability": "Harvest"
+      "Abilities": {
+        "Basic": [
+          "Frisk",
+          "Gluttony"
+        ],
+        "Advanced": [
+          "Flash Fire",
+          "Pickpocket"
+        ],
+        "High": [
+          "Harvest"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -27355,11 +27739,19 @@
       "Type": [
         "Grass"
       ],
-      "Basic Ability 1": "Overcoat",
-      "Adv Ability 1": "Grass Pelt",
-      "Adv Ability 2": "Adaptability",
-      "Adv Ability 3": "Root Down",
-      "High Ability": "Thick Fat"
+      "Abilities": {
+        "Basic": [
+          "Overcoat"
+        ],
+        "Advanced": [
+          "Grass Pelt",
+          "Adaptability",
+          "Root Down"
+        ],
+        "High": [
+          "Thick Fat"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -27808,11 +28200,19 @@
       "Type": [
         "Grass"
       ],
-      "Basic Ability 1": "Overcoat",
-      "Adv Ability 1": "Grass Pelt",
-      "Adv Ability 2": "Adaptability",
-      "Adv Ability 3": "Root Down",
-      "High Ability": "Thick Fat"
+      "Abilities": {
+        "Basic": [
+          "Overcoat"
+        ],
+        "Advanced": [
+          "Grass Pelt",
+          "Adaptability",
+          "Root Down"
+        ],
+        "High": [
+          "Thick Fat"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -28362,11 +28762,19 @@
         "Ice",
         "Fairy"
       ],
-      "Basic Ability 1": "Winter Joy *",
-      "Adv Ability 1": "Magic Guard",
-      "Adv Ability 2": "Snow Cloak",
-      "Adv Ability 3": "Frisk",
-      "High Ability": "Giver"
+      "Abilities": {
+        "Basic": [
+          "Winter Joy *"
+        ],
+        "Advanced": [
+          "Magic Guard",
+          "Snow Cloak",
+          "Frisk"
+        ],
+        "High": [
+          "Giver"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -28897,11 +29305,19 @@
         "Ice",
         "Fairy"
       ],
-      "Basic Ability 1": "Winter Joy*",
-      "Adv Ability 1": "Magic Guard",
-      "Adv Ability 2": "Snow Cloak",
-      "Adv Ability 3": "Frisk",
-      "High Ability": "Giver"
+      "Abilities": {
+        "Basic": [
+          "Winter Joy*"
+        ],
+        "Advanced": [
+          "Magic Guard",
+          "Snow Cloak",
+          "Frisk"
+        ],
+        "High": [
+          "Giver"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -29477,11 +29893,19 @@
       "Type": [
         "Electric"
       ],
-      "Basic Ability 1": "Static",
-      "Basic Ability 2": "Overcharge",
-      "Adv Ability 1": "Run Away",
-      "Adv Ability 2": "Lightning Rod",
-      "High Ability": "Sequence"
+      "Abilities": {
+        "Basic": [
+          "Static",
+          "Overcharge"
+        ],
+        "Advanced": [
+          "Run Away",
+          "Lightning Rod"
+        ],
+        "High": [
+          "Sequence"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -29953,11 +30377,19 @@
         "Electric",
         "Steel"
       ],
-      "Basic Ability 1": "Static",
-      "Basic Ability 2": "Overcharge",
-      "Adv Ability 1": "Run Away",
-      "Adv Ability 2": "Lightning Rod",
-      "High Ability": "Sequence"
+      "Abilities": {
+        "Basic": [
+          "Static",
+          "Overcharge"
+        ],
+        "Advanced": [
+          "Run Away",
+          "Lightning Rod"
+        ],
+        "High": [
+          "Sequence"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -30497,11 +30929,19 @@
         "Electric",
         "Steel"
       ],
-      "Basic Ability 1": "Static",
-      "Basic Ability 2": "Overcharge",
-      "Adv Ability 1": "Bulletproof",
-      "Adv Ability 2": "Lightning Rod",
-      "High Ability": "Sequence"
+      "Abilities": {
+        "Basic": [
+          "Static",
+          "Overcharge"
+        ],
+        "Advanced": [
+          "Bulletproof",
+          "Lightning Rod"
+        ],
+        "High": [
+          "Sequence"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -31113,11 +31553,19 @@
         "Normal",
         "Fighting"
       ],
-      "Basic Ability 1": "Inner Focus",
-      "Basic Ability 2": "Focus",
-      "Adv Ability 1": "Scrappy",
-      "Adv Ability 2": "Iron Fist",
-      "High Ability": "Justified"
+      "Abilities": {
+        "Basic": [
+          "Inner Focus",
+          "Focus"
+        ],
+        "Advanced": [
+          "Scrappy",
+          "Iron Fist"
+        ],
+        "High": [
+          "Justified"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -31655,11 +32103,19 @@
         "Normal",
         "Fighting"
       ],
-      "Basic Ability 1": "Inner Focus",
-      "Basic Ability 2": "Focus",
-      "Adv Ability 1": "Scrappy",
-      "Adv Ability 2": "Iron Fist",
-      "High Ability": "Justified"
+      "Abilities": {
+        "Basic": [
+          "Inner Focus",
+          "Focus"
+        ],
+        "Advanced": [
+          "Scrappy",
+          "Iron Fist"
+        ],
+        "High": [
+          "Justified"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -32231,11 +32687,19 @@
         "Dragon",
         "Fighting"
       ],
-      "Basic Ability 1": "Inner Focus",
-      "Basic Ability 2": "Focus",
-      "Adv Ability 1": "Scrappy",
-      "Adv Ability 2": "Iron Fist",
-      "High Ability": "Justified"
+      "Abilities": {
+        "Basic": [
+          "Inner Focus",
+          "Focus"
+        ],
+        "Advanced": [
+          "Scrappy",
+          "Iron Fist"
+        ],
+        "High": [
+          "Justified"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -32865,11 +33329,19 @@
       "Type": [
         "Psychic"
       ],
-      "Basic Ability 1": "Keen Eye",
-      "Basic Ability 2": "Mind Mold",
-      "Adv Ability 1": "Rivalry",
-      "Adv Ability 2": "Hypnotic",
-      "High Ability": "Regal Challenge"
+      "Abilities": {
+        "Basic": [
+          "Keen Eye",
+          "Mind Mold"
+        ],
+        "Advanced": [
+          "Rivalry",
+          "Hypnotic"
+        ],
+        "High": [
+          "Regal Challenge"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -33397,11 +33869,19 @@
       "Type": [
         "Psychic"
       ],
-      "Basic Ability 1": "Keen Eye",
-      "Basic Ability 2": "Mind Mold",
-      "Adv Ability 1": "Rivalry",
-      "Adv Ability 2": "Hypnotic",
-      "High Ability": "Regal Challenge"
+      "Abilities": {
+        "Basic": [
+          "Keen Eye",
+          "Mind Mold"
+        ],
+        "Advanced": [
+          "Rivalry",
+          "Hypnotic"
+        ],
+        "High": [
+          "Regal Challenge"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -33960,11 +34440,19 @@
         "Psychic",
         "Flying"
       ],
-      "Basic Ability 1": "Keen Eye",
-      "Basic Ability 2": "Mind Mold",
-      "Adv Ability 1": "Accelerate",
-      "Adv Ability 2": "Sunglow",
-      "High Ability": "Regal Challenge"
+      "Abilities": {
+        "Basic": [
+          "Keen Eye",
+          "Mind Mold"
+        ],
+        "Advanced": [
+          "Accelerate",
+          "Sunglow"
+        ],
+        "High": [
+          "Regal Challenge"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -34698,11 +35186,19 @@
         "Water",
         "Ground"
       ],
-      "Basic Ability 1": "Shell Armor",
-      "Basic Ability 2": "Torrent",
-      "Adv Ability 1": "Swift Swim",
-      "Adv Ability 2": "Sturdy",
-      "High Ability": "Water Absorb"
+      "Abilities": {
+        "Basic": [
+          "Shell Armor",
+          "Torrent"
+        ],
+        "Advanced": [
+          "Swift Swim",
+          "Sturdy"
+        ],
+        "High": [
+          "Water Absorb"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -35166,11 +35662,19 @@
         "Water",
         "Ground"
       ],
-      "Basic Ability 1": "Shell Armor",
-      "Basic Ability 2": "Torrent",
-      "Adv Ability 1": "Swift Swim",
-      "Adv Ability 2": "Sturdy",
-      "High Ability": "Water Absorb"
+      "Abilities": {
+        "Basic": [
+          "Shell Armor",
+          "Torrent"
+        ],
+        "Advanced": [
+          "Swift Swim",
+          "Sturdy"
+        ],
+        "High": [
+          "Water Absorb"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -35641,11 +36145,19 @@
         "Water",
         "Ground"
       ],
-      "Basic Ability 1": "Shell Armor",
-      "Basic Ability 2": "Torrent",
-      "Adv Ability 1": "Swift Swim",
-      "Adv Ability 2": "Sturdy",
-      "High Ability": "Water Absorb"
+      "Abilities": {
+        "Basic": [
+          "Shell Armor",
+          "Torrent"
+        ],
+        "Advanced": [
+          "Swift Swim",
+          "Sturdy"
+        ],
+        "High": [
+          "Water Absorb"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -36182,11 +36694,19 @@
       "Type": [
         "Water"
       ],
-      "Basic Ability 1": "Hydration",
-      "Basic Ability 2": "Torrent",
-      "Adv Ability 1": "Multiscale",
-      "Adv Ability 2": "Accelerate",
-      "High Ability": "Drizzle"
+      "Abilities": {
+        "Basic": [
+          "Hydration",
+          "Torrent"
+        ],
+        "Advanced": [
+          "Multiscale",
+          "Accelerate"
+        ],
+        "High": [
+          "Drizzle"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -36646,11 +37166,19 @@
       "Type": [
         "Water"
       ],
-      "Basic Ability 1": "Hydration",
-      "Basic Ability 2": "Torrent",
-      "Adv Ability 1": "Multiscale",
-      "Adv Ability 2": "Accelerate",
-      "High Ability": "Drizzle"
+      "Abilities": {
+        "Basic": [
+          "Hydration",
+          "Torrent"
+        ],
+        "Advanced": [
+          "Multiscale",
+          "Accelerate"
+        ],
+        "High": [
+          "Drizzle"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -37131,11 +37659,19 @@
         "Water",
         "Dragon"
       ],
-      "Basic Ability 1": "Hydration",
-      "Basic Ability 2": "Torrent",
-      "Adv Ability 1": "Multiscale",
-      "Adv Ability 2": "Accelerate",
-      "High Ability": "Drizzle"
+      "Abilities": {
+        "Basic": [
+          "Hydration",
+          "Torrent"
+        ],
+        "Advanced": [
+          "Multiscale",
+          "Accelerate"
+        ],
+        "High": [
+          "Drizzle"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -37701,11 +38237,19 @@
       "Type": [
         "Grass"
       ],
-      "Basic Ability 1": "Steadfast",
-      "Basic Ability 2": "Overgrow",
-      "Adv Ability 1": "Hustle",
-      "Adv Ability 2": "Sol Veil",
-      "High Ability": "Prankster"
+      "Abilities": {
+        "Basic": [
+          "Steadfast",
+          "Overgrow"
+        ],
+        "Advanced": [
+          "Hustle",
+          "Sol Veil"
+        ],
+        "High": [
+          "Prankster"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -38200,11 +38744,19 @@
       "Type": [
         "Grass"
       ],
-      "Basic Ability 1": "Steadfast",
-      "Basic Ability 2": "Overgrow",
-      "Adv Ability 1": "Hustle",
-      "Adv Ability 2": "Sol Veil",
-      "High Ability": "Prankster"
+      "Abilities": {
+        "Basic": [
+          "Steadfast",
+          "Overgrow"
+        ],
+        "Advanced": [
+          "Hustle",
+          "Sol Veil"
+        ],
+        "High": [
+          "Prankster"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -38716,11 +39268,19 @@
         "Grass",
         "Fire"
       ],
-      "Basic Ability 1": "Steadfast",
-      "Basic Ability 2": "Overgrow",
-      "Adv Ability 1": "Flame Tongue",
-      "Adv Ability 2": "Battle Armor",
-      "High Ability": "Prankster"
+      "Abilities": {
+        "Basic": [
+          "Steadfast",
+          "Overgrow"
+        ],
+        "Advanced": [
+          "Flame Tongue",
+          "Battle Armor"
+        ],
+        "High": [
+          "Prankster"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -39376,11 +39936,19 @@
         "Dark",
         "Dragon"
       ],
-      "Basic Ability 1": "Keen Eye",
-      "Basic Ability 2": "Early Bird",
-      "Adv Ability 1": "Intimidate",
-      "Adv Ability 2": "Marvel Scale",
-      "High Ability": "Run Away"
+      "Abilities": {
+        "Basic": [
+          "Keen Eye",
+          "Early Bird"
+        ],
+        "Advanced": [
+          "Intimidate",
+          "Marvel Scale"
+        ],
+        "High": [
+          "Run Away"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -40045,11 +40613,19 @@
         "Dark",
         "Dragon"
       ],
-      "Basic Ability 1": "Keen Eye",
-      "Basic Ability 2": "Early Bird",
-      "Adv Ability 1": "Intimidate",
-      "Adv Ability 2": "Marvel Scale",
-      "High Ability": "Competitive"
+      "Abilities": {
+        "Basic": [
+          "Keen Eye",
+          "Early Bird"
+        ],
+        "Advanced": [
+          "Intimidate",
+          "Marvel Scale"
+        ],
+        "High": [
+          "Competitive"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -40706,11 +41282,19 @@
         "Dark",
         "Dragon"
       ],
-      "Basic Ability 1": "Keen Eye",
-      "Basic Ability 2": "Early Bird",
-      "Adv Ability 1": "Intimidate",
-      "Adv Ability 2": "Marvel Scale",
-      "High Ability": "Competitive"
+      "Abilities": {
+        "Basic": [
+          "Keen Eye",
+          "Early Bird"
+        ],
+        "Advanced": [
+          "Intimidate",
+          "Marvel Scale"
+        ],
+        "High": [
+          "Competitive"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -41421,11 +42005,19 @@
         "Ice",
         "Normal"
       ],
-      "Basic Ability 1": "Snow Cloak",
-      "Basic Ability 2": "Gluttony",
-      "Adv Ability 1": "Slush Rush",
-      "Adv Ability 2": "Celebrate",
-      "High Ability": "Fur Coat"
+      "Abilities": {
+        "Basic": [
+          "Snow Cloak",
+          "Gluttony"
+        ],
+        "Advanced": [
+          "Slush Rush",
+          "Celebrate"
+        ],
+        "High": [
+          "Fur Coat"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -41900,11 +42492,19 @@
         "Ice",
         "Normal"
       ],
-      "Basic Ability 1": "Snow Cloak",
-      "Basic Ability 2": "Gluttony",
-      "Adv Ability 1": "Slush Rush",
-      "Adv Ability 2": "Polycephaly",
-      "High Ability": "Fur Coat"
+      "Abilities": {
+        "Basic": [
+          "Snow Cloak",
+          "Gluttony"
+        ],
+        "Advanced": [
+          "Slush Rush",
+          "Polycephaly"
+        ],
+        "High": [
+          "Fur Coat"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -42416,11 +43016,19 @@
         "Normal",
         "Dragon"
       ],
-      "Basic Ability 1": "Intimidate",
-      "Basic Ability 2": "Inner Focus",
-      "Adv Ability 1": "Multiscale",
-      "Adv Ability 2": "Bodyguard",
-      "High Ability": "Conqueror"
+      "Abilities": {
+        "Basic": [
+          "Intimidate",
+          "Inner Focus"
+        ],
+        "Advanced": [
+          "Multiscale",
+          "Bodyguard"
+        ],
+        "High": [
+          "Conqueror"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -43031,11 +43639,19 @@
         "Normal",
         "Dragon"
       ],
-      "Basic Ability 1": "Intimidate",
-      "Basic Ability 2": "Inner Focus",
-      "Adv Ability 1": "Multiscale",
-      "Adv Ability 2": "Bodyguard",
-      "High Ability": "Conqueror"
+      "Abilities": {
+        "Basic": [
+          "Intimidate",
+          "Inner Focus"
+        ],
+        "Advanced": [
+          "Multiscale",
+          "Bodyguard"
+        ],
+        "High": [
+          "Conqueror"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -43715,11 +44331,19 @@
         "Psychic",
         "Rock"
       ],
-      "Basic Ability 1": "Levitate",
-      "Adv Ability 1": "Sap Sipper",
-      "Adv Ability 2": "Sturdy",
-      "Adv Ability 3": "Regenerator",
-      "High Ability": "Magic Bounce"
+      "Abilities": {
+        "Basic": [
+          "Levitate"
+        ],
+        "Advanced": [
+          "Sap Sipper",
+          "Sturdy",
+          "Regenerator"
+        ],
+        "High": [
+          "Magic Bounce"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -44373,11 +44997,19 @@
         "Psychic",
         "Rock"
       ],
-      "Basic Ability 1": "Levitate",
-      "Adv Ability 1": "Sap Sipper",
-      "Adv Ability 2": "Sturdy",
-      "Adv Ability 3": "Regenerator",
-      "High Ability": "Magic Bounce"
+      "Abilities": {
+        "Basic": [
+          "Levitate"
+        ],
+        "Advanced": [
+          "Sap Sipper",
+          "Sturdy",
+          "Regenerator"
+        ],
+        "High": [
+          "Magic Bounce"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -45024,11 +45656,19 @@
         "Psychic",
         "Rock"
       ],
-      "Basic Ability 1": "Sumo Stance",
-      "Adv Ability 1": "Sap Sipper",
-      "Adv Ability 2": "Sturdy",
-      "Adv Ability 3": "Regenerator",
-      "High Ability": "Magic Bounce"
+      "Abilities": {
+        "Basic": [
+          "Sumo Stance"
+        ],
+        "Advanced": [
+          "Sap Sipper",
+          "Sturdy",
+          "Regenerator"
+        ],
+        "High": [
+          "Magic Bounce"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -45709,11 +46349,19 @@
         "Grass",
         "Poison"
       ],
-      "Basic Ability 1": "Overgrow",
-      "Basic Ability 2": "Liquid Ooze",
-      "Adv Ability 1": "Tingle",
-      "Adv Ability 2": "Poison Touch",
-      "High Ability": "Regenerator"
+      "Abilities": {
+        "Basic": [
+          "Overgrow",
+          "Liquid Ooze"
+        ],
+        "Advanced": [
+          "Tingle",
+          "Poison Touch"
+        ],
+        "High": [
+          "Regenerator"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -46197,11 +46845,19 @@
         "Grass",
         "Poison"
       ],
-      "Basic Ability 1": "Overgrow",
-      "Basic Ability 2": "Liquid Ooze",
-      "Adv Ability 1": "Tingle",
-      "Adv Ability 2": "Poison Touch",
-      "High Ability": "Regenerator"
+      "Abilities": {
+        "Basic": [
+          "Overgrow",
+          "Liquid Ooze"
+        ],
+        "Advanced": [
+          "Tingle",
+          "Poison Touch"
+        ],
+        "High": [
+          "Regenerator"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -46703,11 +47359,19 @@
       "Type": [
         "Psychic"
       ],
-      "Basic Ability 1": "Mind Mold",
-      "Basic Ability 2": "Early Bird",
-      "Adv Ability 1": "Compound Eyes",
-      "Adv Ability 2": "Hypnotic",
-      "High Ability": "Trace"
+      "Abilities": {
+        "Basic": [
+          "Mind Mold",
+          "Early Bird"
+        ],
+        "Advanced": [
+          "Compound Eyes",
+          "Hypnotic"
+        ],
+        "High": [
+          "Trace"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -47191,11 +47855,19 @@
       "Type": [
         "Psychic"
       ],
-      "Basic Ability 1": "Mind Mold",
-      "Basic Ability 2": "Early Bird",
-      "Adv Ability 1": "Compound Eyes",
-      "Adv Ability 2": "Hypnotic",
-      "High Ability": "Trace"
+      "Abilities": {
+        "Basic": [
+          "Mind Mold",
+          "Early Bird"
+        ],
+        "Advanced": [
+          "Compound Eyes",
+          "Hypnotic"
+        ],
+        "High": [
+          "Trace"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -47696,11 +48368,19 @@
       "Type": [
         "Ground"
       ],
-      "Basic Ability 1": "Dry Skin",
-      "Basic Ability 2": "Rough Skin",
-      "Adv Ability 1": "Sand Force",
-      "Adv Ability 2": "Arena Trap",
-      "High Ability": "Flutter"
+      "Abilities": {
+        "Basic": [
+          "Dry Skin",
+          "Rough Skin"
+        ],
+        "Advanced": [
+          "Sand Force",
+          "Arena Trap"
+        ],
+        "High": [
+          "Flutter"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -48166,11 +48846,19 @@
         "Ground",
         "Fighting"
       ],
-      "Basic Ability 1": "Dry Skin",
-      "Basic Ability 2": "Rough Skin",
-      "Adv Ability 1": "Sand Force",
-      "Adv Ability 2": "Arena Trap",
-      "High Ability": "Sand Stream"
+      "Abilities": {
+        "Basic": [
+          "Dry Skin",
+          "Rough Skin"
+        ],
+        "Advanced": [
+          "Sand Force",
+          "Arena Trap"
+        ],
+        "High": [
+          "Sand Stream"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -48715,11 +49403,19 @@
       "Type": [
         "Normal"
       ],
-      "Basic Ability 1": "Protean",
-      "Basic Ability 2": "Colour Change",
-      "Adv Ability 1": "Discipline",
-      "Adv Ability 2": "Trace",
-      "High Ability": "Sturdy"
+      "Abilities": {
+        "Basic": [
+          "Protean",
+          "Colour Change"
+        ],
+        "Advanced": [
+          "Discipline",
+          "Trace"
+        ],
+        "High": [
+          "Sturdy"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -48806,11 +49502,19 @@
         "Bug",
         "Dark"
       ],
-      "Basic Ability 1": "Battle Armor",
-      "Basic Ability 2": "Swarm",
-      "Adv Ability 1": "Flutter",
-      "Adv Ability 2": "Unnerve",
-      "High Ability": "Tough Claws"
+      "Abilities": {
+        "Basic": [
+          "Battle Armor",
+          "Swarm"
+        ],
+        "Advanced": [
+          "Flutter",
+          "Unnerve"
+        ],
+        "High": [
+          "Tough Claws"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -49233,11 +49937,19 @@
         "Bug",
         "Dark"
       ],
-      "Basic Ability 1": "Battle Armor",
-      "Basic Ability 2": "Swarm",
-      "Adv Ability 1": "Flutter",
-      "Adv Ability 2": "Unnerve",
-      "High Ability": "Tough Claws"
+      "Abilities": {
+        "Basic": [
+          "Battle Armor",
+          "Swarm"
+        ],
+        "Advanced": [
+          "Flutter",
+          "Unnerve"
+        ],
+        "High": [
+          "Tough Claws"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -49757,11 +50469,19 @@
         "Electric",
         "Water"
       ],
-      "Basic Ability 1": "Swift Swim",
-      "Basic Ability 2": "Static",
-      "Adv Ability 1": "Volt Absorb",
-      "Adv Ability 2": "Marvel Scale",
-      "High Ability": "Type Aura (Electric)"
+      "Abilities": {
+        "Basic": [
+          "Swift Swim",
+          "Static"
+        ],
+        "Advanced": [
+          "Volt Absorb",
+          "Marvel Scale"
+        ],
+        "High": [
+          "Type Aura (Electric)"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -50268,11 +50988,19 @@
         "Electric",
         "Water"
       ],
-      "Basic Ability 1": "Swift Swim",
-      "Basic Ability 2": "Static",
-      "Adv Ability 1": "Volt Absorb",
-      "Adv Ability 2": "Marvel Scale",
-      "High Ability": "Type Aura (Electric)"
+      "Abilities": {
+        "Basic": [
+          "Swift Swim",
+          "Static"
+        ],
+        "Advanced": [
+          "Volt Absorb",
+          "Marvel Scale"
+        ],
+        "High": [
+          "Type Aura (Electric)"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -50781,11 +51509,19 @@
         "Electric",
         "Water"
       ],
-      "Basic Ability 1": "Swift Swim",
-      "Basic Ability 2": "Static",
-      "Adv Ability 1": "Volt Absorb",
-      "Adv Ability 2": "Multiscale",
-      "High Ability": "Type Aura (Electric)"
+      "Abilities": {
+        "Basic": [
+          "Swift Swim",
+          "Static"
+        ],
+        "Advanced": [
+          "Volt Absorb",
+          "Multiscale"
+        ],
+        "High": [
+          "Type Aura (Electric)"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -51471,11 +52207,19 @@
         "Ice",
         "Flying"
       ],
-      "Basic Ability 1": "Insomnia",
-      "Basic Ability 2": "Keen Eye",
-      "Adv Ability 1": "Tinted Lens",
-      "Adv Ability 2": "Snow Cloak",
-      "High Ability": "No Guard"
+      "Abilities": {
+        "Basic": [
+          "Insomnia",
+          "Keen Eye"
+        ],
+        "Advanced": [
+          "Tinted Lens",
+          "Snow Cloak"
+        ],
+        "High": [
+          "No Guard"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -51933,11 +52677,19 @@
         "Ice",
         "Flying"
       ],
-      "Basic Ability 1": "Insomnia",
-      "Basic Ability 2": "Keen Eye",
-      "Adv Ability 1": "Tinted Lens",
-      "Adv Ability 2": "Snow Cloak",
-      "High Ability": "No Guard"
+      "Abilities": {
+        "Basic": [
+          "Insomnia",
+          "Keen Eye"
+        ],
+        "Advanced": [
+          "Tinted Lens",
+          "Snow Cloak"
+        ],
+        "High": [
+          "No Guard"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -52393,11 +53145,19 @@
         "Ghost",
         "Fire"
       ],
-      "Basic Ability 1": "Levitate",
-      "Adv Ability 1": "Flash Fire",
-      "Adv Ability 2": "Cursed Body",
-      "Adv Ability 3": "Illuminate",
-      "High Ability": "Fade Away"
+      "Abilities": {
+        "Basic": [
+          "Levitate"
+        ],
+        "Advanced": [
+          "Flash Fire",
+          "Cursed Body",
+          "Illuminate"
+        ],
+        "High": [
+          "Fade Away"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -52860,11 +53620,19 @@
         "Ghost",
         "Fire"
       ],
-      "Basic Ability 1": "Levitate",
-      "Adv Ability 1": "Flash Fire",
-      "Adv Ability 2": "Cursed Body",
-      "Adv Ability 3": "Illuminate",
-      "High Ability": "Fade Away"
+      "Abilities": {
+        "Basic": [
+          "Levitate"
+        ],
+        "Advanced": [
+          "Flash Fire",
+          "Cursed Body",
+          "Illuminate"
+        ],
+        "High": [
+          "Fade Away"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -53358,11 +54126,19 @@
         "Flying",
         "Fairy"
       ],
-      "Basic Ability 1": "Cute Charm",
-      "Basic Ability 2": "Run Away",
-      "Adv Ability 1": "Accelerate",
-      "Adv Ability 2": "Windveiled",
-      "High Ability": "Cloud Nine"
+      "Abilities": {
+        "Basic": [
+          "Cute Charm",
+          "Run Away"
+        ],
+        "Advanced": [
+          "Accelerate",
+          "Windveiled"
+        ],
+        "High": [
+          "Cloud Nine"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -53820,11 +54596,19 @@
         "Flying",
         "Fairy"
       ],
-      "Basic Ability 1": "Cute Charm",
-      "Basic Ability 2": "Overcoat",
-      "Adv Ability 1": "Accelerate",
-      "Adv Ability 2": "Windveiled",
-      "High Ability": "Cloud Nine"
+      "Abilities": {
+        "Basic": [
+          "Cute Charm",
+          "Overcoat"
+        ],
+        "Advanced": [
+          "Accelerate",
+          "Windveiled"
+        ],
+        "High": [
+          "Cloud Nine"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -54424,11 +55208,19 @@
         "Flying",
         "Fairy"
       ],
-      "Basic Ability 1": "Cute Charm",
-      "Basic Ability 2": "Overcoat",
-      "Adv Ability 1": "Accelerate",
-      "Adv Ability 2": "Windveiled",
-      "High Ability": "Cloud Nine"
+      "Abilities": {
+        "Basic": [
+          "Cute Charm",
+          "Overcoat"
+        ],
+        "Advanced": [
+          "Accelerate",
+          "Windveiled"
+        ],
+        "High": [
+          "Cloud Nine"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -55049,11 +55841,19 @@
         "Ghost",
         "Normal"
       ],
-      "Basic Ability 1": "Rattled",
-      "Basic Ability 2": "Run Away",
-      "Adv Ability 1": "Cursed Body",
-      "Adv Ability 2": "Frisk",
-      "High Ability": "Technician"
+      "Abilities": {
+        "Basic": [
+          "Rattled",
+          "Run Away"
+        ],
+        "Advanced": [
+          "Cursed Body",
+          "Frisk"
+        ],
+        "High": [
+          "Technician"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -55619,11 +56419,19 @@
         "Ghost",
         "Normal"
       ],
-      "Basic Ability 1": "Rattled",
-      "Basic Ability 2": "Run Away",
-      "Adv Ability 1": "Cursed Body",
-      "Adv Ability 2": "Frisk",
-      "High Ability": "Technician"
+      "Abilities": {
+        "Basic": [
+          "Rattled",
+          "Run Away"
+        ],
+        "Advanced": [
+          "Cursed Body",
+          "Frisk"
+        ],
+        "High": [
+          "Technician"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -56212,11 +57020,19 @@
         "Grass",
         "Flying"
       ],
-      "Basic Ability 1": "Speed Boost",
-      "Basic Ability 2": "Natural Cure",
-      "Adv Ability 1": "Infiltrator",
-      "Adv Ability 2": "Leaf Guard",
-      "High Ability": "Adaptability"
+      "Abilities": {
+        "Basic": [
+          "Speed Boost",
+          "Natural Cure"
+        ],
+        "Advanced": [
+          "Infiltrator",
+          "Leaf Guard"
+        ],
+        "High": [
+          "Adaptability"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -56652,11 +57468,19 @@
         "Grass",
         "Flying"
       ],
-      "Basic Ability 1": "Speed Boost",
-      "Basic Ability 2": "Natural Cure",
-      "Adv Ability 1": "Infiltrator",
-      "Adv Ability 2": "Leaf Guard",
-      "High Ability": "Adaptability"
+      "Abilities": {
+        "Basic": [
+          "Speed Boost",
+          "Natural Cure"
+        ],
+        "Advanced": [
+          "Infiltrator",
+          "Leaf Guard"
+        ],
+        "High": [
+          "Adaptability"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -57133,11 +57957,19 @@
         "Steel",
         "Poison"
       ],
-      "Basic Ability 1": "Stench",
-      "Basic Ability 2": "Intimidate",
-      "Adv Ability 1": "Sturdy",
-      "Adv Ability 2": "Ragelope",
-      "High Ability": "Anger Point"
+      "Abilities": {
+        "Basic": [
+          "Stench",
+          "Intimidate"
+        ],
+        "Advanced": [
+          "Sturdy",
+          "Ragelope"
+        ],
+        "High": [
+          "Anger Point"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -57741,11 +58573,19 @@
         "Bug",
         "Water"
       ],
-      "Basic Ability 1": "Hyper Cutter",
-      "Basic Ability 2": "Run Away",
-      "Adv Ability 1": "Rattled",
-      "Adv Ability 2": "Swift Swim",
-      "High Ability": "Skill Link"
+      "Abilities": {
+        "Basic": [
+          "Hyper Cutter",
+          "Run Away"
+        ],
+        "Advanced": [
+          "Rattled",
+          "Swift Swim"
+        ],
+        "High": [
+          "Skill Link"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -58336,11 +59176,19 @@
         "Fighting",
         "Steel"
       ],
-      "Basic Ability 1": "Weeble",
-      "Adv Ability 1": "Sturdy",
-      "Adv Ability 2": "Iron Barbs",
-      "Adv Ability 3": "Iron Fist",
-      "High Ability": "No Guard"
+      "Abilities": {
+        "Basic": [
+          "Weeble"
+        ],
+        "Advanced": [
+          "Sturdy",
+          "Iron Barbs",
+          "Iron Fist"
+        ],
+        "High": [
+          "No Guard"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -58882,11 +59730,19 @@
       "Type": [
         "Fire"
       ],
-      "Basic Ability 1": "Heatproof",
-      "Basic Ability 2": "Hustle",
-      "Adv Ability 1": "White Smoke",
-      "Adv Ability 2": "Flame Body",
-      "High Ability": "Contrary"
+      "Abilities": {
+        "Basic": [
+          "Heatproof",
+          "Hustle"
+        ],
+        "Advanced": [
+          "White Smoke",
+          "Flame Body"
+        ],
+        "High": [
+          "Contrary"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -59290,11 +60146,19 @@
       "Type": [
         "Fire"
       ],
-      "Basic Ability 1": "Heatproof",
-      "Basic Ability 2": "Suction Cups",
-      "Adv Ability 1": "White Smoke",
-      "Adv Ability 2": "Flame Body",
-      "High Ability": "Contrary"
+      "Abilities": {
+        "Basic": [
+          "Heatproof",
+          "Suction Cups"
+        ],
+        "Advanced": [
+          "White Smoke",
+          "Flame Body"
+        ],
+        "High": [
+          "Contrary"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -59747,11 +60611,19 @@
       "Type": [
         "Rock"
       ],
-      "Basic Ability 1": "Sturdy",
-      "Basic Ability 2": "Inner Focus",
-      "Adv Ability 1": "Shadow Dance*",
-      "Adv Ability 2": "Battle Armor",
-      "High Ability": "Solid Rock"
+      "Abilities": {
+        "Basic": [
+          "Sturdy",
+          "Inner Focus"
+        ],
+        "Advanced": [
+          "Shadow Dance*",
+          "Battle Armor"
+        ],
+        "High": [
+          "Solid Rock"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -60252,11 +61124,19 @@
       "Type": [
         "Rock"
       ],
-      "Basic Ability 1": "Sturdy",
-      "Basic Ability 2": "Inner Focus",
-      "Adv Ability 1": "Shadow Dance*",
-      "Adv Ability 2": "Battle Armor",
-      "High Ability": "Solid Rock"
+      "Abilities": {
+        "Basic": [
+          "Sturdy",
+          "Inner Focus"
+        ],
+        "Advanced": [
+          "Shadow Dance*",
+          "Battle Armor"
+        ],
+        "High": [
+          "Solid Rock"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -60771,11 +61651,19 @@
         "Rock",
         "Dragon"
       ],
-      "Basic Ability 1": "Sturdy",
-      "Basic Ability 2": "Inner Focus",
-      "Adv Ability 1": "Shadow Dance*",
-      "Adv Ability 2": "Battle Armor",
-      "High Ability": "Solid Rock"
+      "Abilities": {
+        "Basic": [
+          "Sturdy",
+          "Inner Focus"
+        ],
+        "Advanced": [
+          "Shadow Dance*",
+          "Battle Armor"
+        ],
+        "High": [
+          "Solid Rock"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -61408,11 +62296,19 @@
       "Type": [
         "Water"
       ],
-      "Basic Ability 1": "Swift Swim",
-      "Adv Ability 1": "Vital Spirit",
-      "Adv Ability 2": "Rain Dish",
-      "Adv Ability 3": "Storm Drain",
-      "High Ability": "Drizzle"
+      "Abilities": {
+        "Basic": [
+          "Swift Swim"
+        ],
+        "Advanced": [
+          "Vital Spirit",
+          "Rain Dish",
+          "Storm Drain"
+        ],
+        "High": [
+          "Drizzle"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -61870,11 +62766,19 @@
       "Type": [
         "Water"
       ],
-      "Basic Ability 1": "Swift Swim",
-      "Adv Ability 1": "Vital Spirit",
-      "Adv Ability 2": "Rain Dish",
-      "Adv Ability 3": "Storm Drain",
-      "High Ability": "Drizzle"
+      "Abilities": {
+        "Basic": [
+          "Swift Swim"
+        ],
+        "Advanced": [
+          "Vital Spirit",
+          "Rain Dish",
+          "Storm Drain"
+        ],
+        "High": [
+          "Drizzle"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -62354,11 +63258,19 @@
         "Water",
         "Steel"
       ],
-      "Basic Ability 1": "Mega Launcher",
-      "Adv Ability 1": "Battle Armor",
-      "Adv Ability 2": "Rain Dish",
-      "Adv Ability 3": "Storm Drain",
-      "High Ability": "Filter"
+      "Abilities": {
+        "Basic": [
+          "Mega Launcher"
+        ],
+        "Advanced": [
+          "Battle Armor",
+          "Rain Dish",
+          "Storm Drain"
+        ],
+        "High": [
+          "Filter"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -62923,11 +63835,19 @@
         "Psychic",
         "Water"
       ],
-      "Basic Ability 1": "Synchronize",
-      "Basic Ability 2": "Unaware",
-      "Adv Ability 1": "Magician",
-      "Adv Ability 2": "Own Tempo",
-      "High Ability": "Magic Bounce"
+      "Abilities": {
+        "Basic": [
+          "Synchronize",
+          "Unaware"
+        ],
+        "Advanced": [
+          "Magician",
+          "Own Tempo"
+        ],
+        "High": [
+          "Magic Bounce"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -63405,11 +64325,19 @@
         "Psychic",
         "Water"
       ],
-      "Basic Ability 1": "Synchronize",
-      "Basic Ability 2": "Unaware",
-      "Adv Ability 1": "Magician",
-      "Adv Ability 2": "Own Tempo",
-      "High Ability": "Magic Bounce"
+      "Abilities": {
+        "Basic": [
+          "Synchronize",
+          "Unaware"
+        ],
+        "Advanced": [
+          "Magician",
+          "Own Tempo"
+        ],
+        "High": [
+          "Magic Bounce"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -63964,11 +64892,19 @@
         "Psychic",
         "Water"
       ],
-      "Basic Ability 1": "Synchronize",
-      "Basic Ability 2": "Unaware",
-      "Adv Ability 1": "Magician",
-      "Adv Ability 2": "Own Tempo",
-      "High Ability": "Magic Bounce"
+      "Abilities": {
+        "Basic": [
+          "Synchronize",
+          "Unaware"
+        ],
+        "Advanced": [
+          "Magician",
+          "Own Tempo"
+        ],
+        "High": [
+          "Magic Bounce"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -64559,11 +65495,19 @@
       "Type": [
         "Electric"
       ],
-      "Basic Ability 1": "Minus",
-      "Basic Ability 2": "Early Bird",
-      "Adv Ability 1": "Competitive",
-      "Adv Ability 2": "Volt Absorb",
-      "High Ability": "Illuminate"
+      "Abilities": {
+        "Basic": [
+          "Minus",
+          "Early Bird"
+        ],
+        "Advanced": [
+          "Competitive",
+          "Volt Absorb"
+        ],
+        "High": [
+          "Illuminate"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -64941,11 +65885,19 @@
       "Type": [
         "Electric"
       ],
-      "Basic Ability 1": "Minus",
-      "Basic Ability 2": "Early Bird",
-      "Adv Ability 1": "Competitive",
-      "Adv Ability 2": "Volt Absorb",
-      "High Ability": "Fluffy Charge"
+      "Abilities": {
+        "Basic": [
+          "Minus",
+          "Early Bird"
+        ],
+        "Advanced": [
+          "Competitive",
+          "Volt Absorb"
+        ],
+        "High": [
+          "Fluffy Charge"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -65431,11 +66383,19 @@
       "Type": [
         "Electric"
       ],
-      "Basic Ability 1": "Minus",
-      "Basic Ability 2": "Early Bird",
-      "Adv Ability 1": "Competitive",
-      "Adv Ability 2": "Volt Absorb",
-      "High Ability": "Tingle"
+      "Abilities": {
+        "Basic": [
+          "Minus",
+          "Early Bird"
+        ],
+        "Advanced": [
+          "Competitive",
+          "Volt Absorb"
+        ],
+        "High": [
+          "Tingle"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -65972,11 +66932,19 @@
         "Fire",
         "Rock"
       ],
-      "Basic Ability 1": "Flame Body",
-      "Basic Ability 2": "Weak Armor",
-      "Adv Ability 1": "Unburden",
-      "Adv Ability 2": "Cave Crasher",
-      "High Ability": "Solid Rock"
+      "Abilities": {
+        "Basic": [
+          "Flame Body",
+          "Weak Armor"
+        ],
+        "Advanced": [
+          "Unburden",
+          "Cave Crasher"
+        ],
+        "High": [
+          "Solid Rock"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -66622,11 +67590,19 @@
         "Grass",
         "Dark"
       ],
-      "Basic Ability 1": "Immunity",
-      "Basic Ability 2": "Hyper Cutter",
-      "Adv Ability 1": "Aroma Veil",
-      "Adv Ability 2": "Serene Grace",
-      "High Ability": "Strong Jaw"
+      "Abilities": {
+        "Basic": [
+          "Immunity",
+          "Hyper Cutter"
+        ],
+        "Advanced": [
+          "Aroma Veil",
+          "Serene Grace"
+        ],
+        "High": [
+          "Strong Jaw"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -67242,11 +68218,19 @@
         "Fire",
         "Steel"
       ],
-      "Basic Ability 1": "Flame Body",
-      "Basic Ability 2": "Sturdy",
-      "Adv Ability 1": "Heavy Metal",
-      "Adv Ability 2": "Magma Armor",
-      "High Ability": "Drought"
+      "Abilities": {
+        "Basic": [
+          "Flame Body",
+          "Sturdy"
+        ],
+        "Advanced": [
+          "Heavy Metal",
+          "Magma Armor"
+        ],
+        "High": [
+          "Drought"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -67736,11 +68720,19 @@
         "Fire",
         "Steel"
       ],
-      "Basic Ability 1": "Flame Body",
-      "Basic Ability 2": "Sturdy",
-      "Adv Ability 1": "Heavy Metal",
-      "Adv Ability 2": "Magma Armor",
-      "High Ability": "Drought"
+      "Abilities": {
+        "Basic": [
+          "Flame Body",
+          "Sturdy"
+        ],
+        "Advanced": [
+          "Heavy Metal",
+          "Magma Armor"
+        ],
+        "High": [
+          "Drought"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -68219,11 +69211,19 @@
         "Fire",
         "Steel"
       ],
-      "Basic Ability 1": "Flame Body",
-      "Basic Ability 2": "Sturdy",
-      "Adv Ability 1": "Heavy Metal",
-      "Adv Ability 2": "Magma Armor",
-      "High Ability": "Drought"
+      "Abilities": {
+        "Basic": [
+          "Flame Body",
+          "Sturdy"
+        ],
+        "Advanced": [
+          "Heavy Metal",
+          "Magma Armor"
+        ],
+        "High": [
+          "Drought"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -68841,11 +69841,19 @@
       "Type": [
         "Fairy"
       ],
-      "Basic Ability 1": "Sorcery",
-      "Adv Ability 1": "Sap Sipper",
-      "Adv Ability 2": "Spinning Dance",
-      "Adv Ability 3": "Celebrate",
-      "High Ability": "Dancer"
+      "Abilities": {
+        "Basic": [
+          "Sorcery"
+        ],
+        "Advanced": [
+          "Sap Sipper",
+          "Spinning Dance",
+          "Celebrate"
+        ],
+        "High": [
+          "Dancer"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -69363,11 +70371,19 @@
         "Fairy",
         "Ground"
       ],
-      "Basic Ability 1": "Sorcery",
-      "Adv Ability 1": "Sap Sipper",
-      "Adv Ability 2": "Spinning Dance",
-      "Adv Ability 3": "Celebrate",
-      "High Ability": "Dancer"
+      "Abilities": {
+        "Basic": [
+          "Sorcery"
+        ],
+        "Advanced": [
+          "Sap Sipper",
+          "Spinning Dance",
+          "Celebrate"
+        ],
+        "High": [
+          "Dancer"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -69952,11 +70968,19 @@
       "Type": [
         "Poison"
       ],
-      "Basic Ability 1": "Poison Point",
-      "Basic Ability 2": "Liquid Ooze",
-      "Adv Ability 1": "Delayed Reaction",
-      "Adv Ability 2": "Deadly Poison",
-      "High Ability": "Aftermath"
+      "Abilities": {
+        "Basic": [
+          "Poison Point",
+          "Liquid Ooze"
+        ],
+        "Advanced": [
+          "Delayed Reaction",
+          "Deadly Poison"
+        ],
+        "High": [
+          "Aftermath"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -70376,11 +71400,19 @@
       "Type": [
         "Poison"
       ],
-      "Basic Ability 1": "Poison Point",
-      "Basic Ability 2": "Liquid Ooze",
-      "Adv Ability 1": "Anger Point",
-      "Adv Ability 2": "Deadly Poison",
-      "High Ability": "Aftermath"
+      "Abilities": {
+        "Basic": [
+          "Poison Point",
+          "Liquid Ooze"
+        ],
+        "Advanced": [
+          "Anger Point",
+          "Deadly Poison"
+        ],
+        "High": [
+          "Aftermath"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -70847,11 +71879,19 @@
         "Fire",
         "Fairy"
       ],
-      "Basic Ability 1": "Cute Charm",
-      "Adv Ability 1": "Helper",
-      "Adv Ability 2": "Celebrate",
-      "Adv Ability 3": "Sunglow",
-      "High Ability": "Pixilate"
+      "Abilities": {
+        "Basic": [
+          "Cute Charm"
+        ],
+        "Advanced": [
+          "Helper",
+          "Celebrate",
+          "Sunglow"
+        ],
+        "High": [
+          "Pixilate"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -71358,11 +72398,19 @@
         "Ice",
         "Fairy"
       ],
-      "Basic Ability 1": "Cute Charm",
-      "Adv Ability 1": "Helper",
-      "Adv Ability 2": "Celebrate",
-      "Adv Ability 3": "Starlight",
-      "High Ability": "Pixilate"
+      "Abilities": {
+        "Basic": [
+          "Cute Charm"
+        ],
+        "Advanced": [
+          "Helper",
+          "Celebrate",
+          "Starlight"
+        ],
+        "High": [
+          "Pixilate"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -71853,11 +72901,19 @@
         "Ice",
         "Flying"
       ],
-      "Basic Ability 1": "Snow Cloak",
-      "Basic Ability 2": "Thick Fat",
-      "Adv Ability 1": "Wonder Skin",
-      "Adv Ability 2": "Refrigerate",
-      "High Ability": "Snow Warning"
+      "Abilities": {
+        "Basic": [
+          "Snow Cloak",
+          "Thick Fat"
+        ],
+        "Advanced": [
+          "Wonder Skin",
+          "Refrigerate"
+        ],
+        "High": [
+          "Snow Warning"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -72264,11 +73320,19 @@
         "Ice",
         "Flying"
       ],
-      "Basic Ability 1": "Snow Cloak",
-      "Basic Ability 2": "Thick Fat",
-      "Adv Ability 1": "Wonder Skin",
-      "Adv Ability 2": "Refrigerate",
-      "High Ability": "Snow Warning"
+      "Abilities": {
+        "Basic": [
+          "Snow Cloak",
+          "Thick Fat"
+        ],
+        "Advanced": [
+          "Wonder Skin",
+          "Refrigerate"
+        ],
+        "High": [
+          "Snow Warning"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -72716,11 +73780,19 @@
       "Type": [
         "Ghost"
       ],
-      "Basic Ability 1": "Rattled",
-      "Basic Ability 2": "Frighten",
-      "Adv Ability 1": "Haunt",
-      "Adv Ability 2": "Run Away",
-      "High Ability": "Ambush"
+      "Abilities": {
+        "Basic": [
+          "Rattled",
+          "Frighten"
+        ],
+        "Advanced": [
+          "Haunt",
+          "Run Away"
+        ],
+        "High": [
+          "Ambush"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -73034,11 +74106,19 @@
       "Type": [
         "Ghost"
       ],
-      "Basic Ability 1": "Defiant",
-      "Basic Ability 2": "Shackle",
-      "Adv Ability 1": "Cursed Body",
-      "Adv Ability 2": "Bodyguard",
-      "High Ability": "Regenerator"
+      "Abilities": {
+        "Basic": [
+          "Defiant",
+          "Shackle"
+        ],
+        "Advanced": [
+          "Cursed Body",
+          "Bodyguard"
+        ],
+        "High": [
+          "Regenerator"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -73602,11 +74682,19 @@
       "Type": [
         "Dragon"
       ],
-      "Basic Ability 1": "Battle Armor",
-      "Basic Ability 2": "Pressure",
-      "Adv Ability 1": "Overcoat",
-      "Adv Ability 2": "Sturdy",
-      "High Ability": "Ambush"
+      "Abilities": {
+        "Basic": [
+          "Battle Armor",
+          "Pressure"
+        ],
+        "Advanced": [
+          "Overcoat",
+          "Sturdy"
+        ],
+        "High": [
+          "Ambush"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -73908,11 +74996,19 @@
         "Dragon",
         "Dark"
       ],
-      "Basic Ability 1": "Sheer Force",
-      "Basic Ability 2": "Pressure",
-      "Adv Ability 1": "Multiscale",
-      "Adv Ability 2": "Swift Swim",
-      "High Ability": "Strong Jaw"
+      "Abilities": {
+        "Basic": [
+          "Sheer Force",
+          "Pressure"
+        ],
+        "Advanced": [
+          "Multiscale",
+          "Swift Swim"
+        ],
+        "High": [
+          "Strong Jaw"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -74400,11 +75496,19 @@
         "Dragon",
         "Fairy"
       ],
-      "Basic Ability 1": "Spray Down",
-      "Basic Ability 2": "Pressure",
-      "Adv Ability 1": "Multiscale",
-      "Adv Ability 2": "Swift Swim",
-      "High Ability": "Marvel Scale"
+      "Abilities": {
+        "Basic": [
+          "Spray Down",
+          "Pressure"
+        ],
+        "Advanced": [
+          "Multiscale",
+          "Swift Swim"
+        ],
+        "High": [
+          "Marvel Scale"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -74889,11 +75993,19 @@
         "Ground",
         "Bug"
       ],
-      "Basic Ability 1": "Immunity",
-      "Basic Ability 2": "Poison Heal",
-      "Adv Ability 1": "Perception",
-      "Adv Ability 2": "Poison Touch",
-      "High Ability": "Toxic Boost"
+      "Abilities": {
+        "Basic": [
+          "Immunity",
+          "Poison Heal"
+        ],
+        "Advanced": [
+          "Perception",
+          "Poison Touch"
+        ],
+        "High": [
+          "Toxic Boost"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -75031,11 +76143,19 @@
         "Ground",
         "Bug"
       ],
-      "Basic Ability 1": "Immunity",
-      "Basic Ability 2": "Poison Heal",
-      "Adv Ability 1": "Perception",
-      "Adv Ability 2": "Poison Touch",
-      "High Ability": "Toxic Boost"
+      "Abilities": {
+        "Basic": [
+          "Immunity",
+          "Poison Heal"
+        ],
+        "Advanced": [
+          "Perception",
+          "Poison Touch"
+        ],
+        "High": [
+          "Toxic Boost"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -75577,11 +76697,19 @@
         "Ground",
         "Bug"
       ],
-      "Basic Ability 1": "Immunity",
-      "Basic Ability 2": "Poison Heal",
-      "Adv A bility 1": "Perception",
-      "Adv Ability 2": "Poison Touch",
-      "High Ability": "Toxic Boost"
+      "Abilities": {
+        "Basic": [
+          "Immunity",
+          "Poison Heal"
+        ],
+        "Advanced": [
+          "Poison Touch"
+        ],
+        "High": [
+          "Toxic Boost"
+        ]
+      },
+      "Adv A bility 1": "Perception"
     },
     "Evolution": [
       {
@@ -76145,11 +77273,19 @@
         "Rock",
         "Grass"
       ],
-      "Basic Ability 1": "Sturdy",
-      "Adv Ability 1": "Solid Rock",
-      "Adv Ability 2": "Keen Eye",
-      "Adv Ability 3": "Klutz",
-      "High Ability": "Rock Head"
+      "Abilities": {
+        "Basic": [
+          "Sturdy"
+        ],
+        "Advanced": [
+          "Solid Rock",
+          "Keen Eye",
+          "Klutz"
+        ],
+        "High": [
+          "Rock Head"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -76251,11 +77387,19 @@
         "Rock",
         "Grass"
       ],
-      "Basic Ability 1": "Sturdy",
-      "Adv Ability 1": "Solid Rock",
-      "Adv Ability 2": "Keen Eye",
-      "Adv Ability 3": "Perception",
-      "High Ability": "Rock Head"
+      "Abilities": {
+        "Basic": [
+          "Sturdy"
+        ],
+        "Advanced": [
+          "Solid Rock",
+          "Keen Eye",
+          "Perception"
+        ],
+        "High": [
+          "Rock Head"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -76798,11 +77942,19 @@
         "Rock",
         "Grass"
       ],
-      "Basic Ability 1": "Sturdy",
-      "Adv Ability 1": "Solid Rock",
-      "Adv Ability 2": "Keen Eye",
-      "Adv Ability 3": "Perception",
-      "High Ability": "Rock Head"
+      "Abilities": {
+        "Basic": [
+          "Sturdy"
+        ],
+        "Advanced": [
+          "Solid Rock",
+          "Keen Eye",
+          "Perception"
+        ],
+        "High": [
+          "Rock Head"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -77388,11 +78540,19 @@
       "Type": [
         "Fighting"
       ],
-      "Basic Ability 1": "Frisk",
-      "Basic Ability 2": "Limber",
-      "Adv Ability 1": "Cruelty",
-      "Adv Ability 2": "Pickpocket",
-      "High Ability": "Vanguard"
+      "Abilities": {
+        "Basic": [
+          "Frisk",
+          "Limber"
+        ],
+        "Advanced": [
+          "Cruelty",
+          "Pickpocket"
+        ],
+        "High": [
+          "Vanguard"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -77930,11 +79090,19 @@
       "Type": [
         "Fighting"
       ],
-      "Basic Ability 1": "Inner Focus",
-      "Basic Ability 2": "Limber",
-      "Adv Ability 1": "Bodyguard",
-      "Adv Ability 2": "Unburden",
-      "High Ability": "Vanguard"
+      "Abilities": {
+        "Basic": [
+          "Inner Focus",
+          "Limber"
+        ],
+        "Advanced": [
+          "Bodyguard",
+          "Unburden"
+        ],
+        "High": [
+          "Vanguard"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -78525,11 +79693,19 @@
       "Type": [
         "Dark"
       ],
-      "Basic Ability 1": "Justified",
-      "Basic Ability 2": "Pressure",
-      "Adv Ability 1": "Mummy",
-      "Adv Ability 2": "Immunity",
-      "High Ability": "Blessed Touch"
+      "Abilities": {
+        "Basic": [
+          "Justified",
+          "Pressure"
+        ],
+        "Advanced": [
+          "Mummy",
+          "Immunity"
+        ],
+        "High": [
+          "Blessed Touch"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -79027,11 +80203,19 @@
         "Dark",
         "Ground"
       ],
-      "Basic Ability 1": "Justified",
-      "Basic Ability 2": "Pressure",
-      "Adv Ability 1": "Mummy",
-      "Adv Ability 2": "Immunity",
-      "High Ability": "Blessed Touch"
+      "Abilities": {
+        "Basic": [
+          "Justified",
+          "Pressure"
+        ],
+        "Advanced": [
+          "Mummy",
+          "Immunity"
+        ],
+        "High": [
+          "Blessed Touch"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -79677,11 +80861,19 @@
       "Type": [
         "Fire"
       ],
-      "Basic Ability 1": "Blaze",
-      "Basic Ability 2": "Flame Body",
-      "Adv Ability 1": "Magma Armor",
-      "Adv Ability 2": "Toxic Boost",
-      "High Ability": "Hustle"
+      "Abilities": {
+        "Basic": [
+          "Blaze",
+          "Flame Body"
+        ],
+        "Advanced": [
+          "Magma Armor",
+          "Toxic Boost"
+        ],
+        "High": [
+          "Hustle"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -80245,11 +81437,19 @@
       "Type": [
         "Fire"
       ],
-      "Basic Ability 1": "Blaze",
-      "Basic Ability 2": "Flame Body",
-      "Adv Ability 1": "Magma Armor",
-      "Adv Ability 2": "Toxic Boost",
-      "High Ability": "Hustle"
+      "Abilities": {
+        "Basic": [
+          "Blaze",
+          "Flame Body"
+        ],
+        "Advanced": [
+          "Magma Armor",
+          "Toxic Boost"
+        ],
+        "High": [
+          "Hustle"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -80820,11 +82020,19 @@
         "Rock",
         "Fire"
       ],
-      "Basic Ability 1": "Weak Armor",
-      "Basic Ability 2": "Magma Armor",
-      "Adv Ability 1": "Mold Breaker",
-      "Adv Ability 2": "Fiery Crash",
-      "High Ability": "Rock Head"
+      "Abilities": {
+        "Basic": [
+          "Weak Armor",
+          "Magma Armor"
+        ],
+        "Advanced": [
+          "Mold Breaker",
+          "Fiery Crash"
+        ],
+        "High": [
+          "Rock Head"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -81241,11 +82449,19 @@
         "Rock",
         "Fire"
       ],
-      "Basic Ability 1": "Weak Armor",
-      "Basic Ability 2": "Magma Armor",
-      "Adv Ability 1": "Mold Breaker",
-      "Adv Ability 2": "Fiery Crash",
-      "High Ability": "Rock Head"
+      "Abilities": {
+        "Basic": [
+          "Weak Armor",
+          "Magma Armor"
+        ],
+        "Advanced": [
+          "Mold Breaker",
+          "Fiery Crash"
+        ],
+        "High": [
+          "Rock Head"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -81656,11 +82872,19 @@
         "Rock",
         "Fire"
       ],
-      "Basic Ability 1": "Weak Armor",
-      "Basic Ability 2": "Magma Armor",
-      "Adv Ability 1": "Mold Breaker",
-      "Adv Ability 2": "Fiery Crash",
-      "High Ability": "Rock Head"
+      "Abilities": {
+        "Basic": [
+          "Weak Armor",
+          "Magma Armor"
+        ],
+        "Advanced": [
+          "Mold Breaker",
+          "Fiery Crash"
+        ],
+        "High": [
+          "Rock Head"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -82049,11 +83273,19 @@
         "Water",
         "Fire"
       ],
-      "Basic Ability 1": "Own Tempo",
-      "Basic Ability 2": "Swift Swim",
-      "Adv Ability 1": "Storm Drain",
-      "Adv Ability 2": "Flash Fire",
-      "High Ability": "Regenerator"
+      "Abilities": {
+        "Basic": [
+          "Own Tempo",
+          "Swift Swim"
+        ],
+        "Advanced": [
+          "Storm Drain",
+          "Flash Fire"
+        ],
+        "High": [
+          "Regenerator"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -82444,11 +83676,19 @@
         "Water",
         "Fire"
       ],
-      "Basic Ability 1": "Own Tempo",
-      "Basic Ability 2": "Swift Swim",
-      "Adv Ability 1": "Storm Drain",
-      "Adv Ability 2": "Flash Fire",
-      "High Ability": "Regenerator"
+      "Abilities": {
+        "Basic": [
+          "Own Tempo",
+          "Swift Swim"
+        ],
+        "Advanced": [
+          "Storm Drain",
+          "Flash Fire"
+        ],
+        "High": [
+          "Regenerator"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -82909,11 +84149,19 @@
         "Fairy",
         "Flying"
       ],
-      "Basic Ability 1": "Synchronize",
-      "Basic Ability 2": "Healer",
-      "Adv Ability 1": "Serene Grace",
-      "Adv Ability 2": "Glisten",
-      "High Ability": "Blessed Touch"
+      "Abilities": {
+        "Basic": [
+          "Synchronize",
+          "Healer"
+        ],
+        "Advanced": [
+          "Serene Grace",
+          "Glisten"
+        ],
+        "High": [
+          "Blessed Touch"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -83322,11 +84570,19 @@
         "Fairy",
         "Flying"
       ],
-      "Basic Ability 1": "Synchronize",
-      "Basic Ability 2": "Healer",
-      "Adv Ability 1": "Serene Grace",
-      "Adv Ability 2": "Glisten",
-      "High Ability": "Blessed Touch"
+      "Abilities": {
+        "Basic": [
+          "Synchronize",
+          "Healer"
+        ],
+        "Advanced": [
+          "Serene Grace",
+          "Glisten"
+        ],
+        "High": [
+          "Blessed Touch"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -83818,11 +85074,19 @@
         "Ghost",
         "Rock"
       ],
-      "Basic Ability 1": "Levitate",
-      "Adv Ability 1": "Intimidate",
-      "Adv Ability 2": "Cursed Body",
-      "Adv Ability 3": "Sturdy",
-      "High Ability": "Defy Death"
+      "Abilities": {
+        "Basic": [
+          "Levitate"
+        ],
+        "Advanced": [
+          "Intimidate",
+          "Cursed Body",
+          "Sturdy"
+        ],
+        "High": [
+          "Defy Death"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -84331,11 +85595,19 @@
         "Ghost",
         "Rock"
       ],
-      "Basic Ability 1": "Levitate",
-      "Adv Ability 1": "Intimidate",
-      "Adv Ability 2": "Cursed Body",
-      "Adv Ability 3": "Sturdy",
-      "High Ability": "Defy Death"
+      "Abilities": {
+        "Basic": [
+          "Levitate"
+        ],
+        "Advanced": [
+          "Intimidate",
+          "Cursed Body",
+          "Sturdy"
+        ],
+        "High": [
+          "Defy Death"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -84836,11 +86108,19 @@
         "Ghost",
         "Rock"
       ],
-      "Basic Ability 1": "Levitate",
-      "Adv Ability 1": "Intimidate",
-      "Adv Ability 2": "Cursed Body",
-      "Adv Ability 3": "Sturdy",
-      "High Ability": "Defy Death"
+      "Abilities": {
+        "Basic": [
+          "Levitate"
+        ],
+        "Advanced": [
+          "Intimidate",
+          "Cursed Body",
+          "Sturdy"
+        ],
+        "High": [
+          "Defy Death"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -85420,11 +86700,19 @@
         "Dark",
         "Ghost"
       ],
-      "Basic Ability 1": "Hustle",
-      "Basic Ability 2": "Unnerve",
-      "Adv Ability 1": "Wonder Skin",
-      "Adv Ability 2": "Prankster",
-      "High Ability": "Soulstealer"
+      "Abilities": {
+        "Basic": [
+          "Hustle",
+          "Unnerve"
+        ],
+        "Advanced": [
+          "Wonder Skin",
+          "Prankster"
+        ],
+        "High": [
+          "Soulstealer"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -85923,11 +87211,19 @@
         "Dark",
         "Ghost"
       ],
-      "Basic Ability 1": "Cruelty",
-      "Basic Ability 2": "Unnerve",
-      "Adv Ability 1": "Wonder Skin",
-      "Adv Ability 2": "Prankster",
-      "High Ability": "Soulstealer"
+      "Abilities": {
+        "Basic": [
+          "Cruelty",
+          "Unnerve"
+        ],
+        "Advanced": [
+          "Wonder Skin",
+          "Prankster"
+        ],
+        "High": [
+          "Soulstealer"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -86443,11 +87739,19 @@
       "Type": [
         "Steel"
       ],
-      "Basic Ability 1": "Clear Body",
-      "Adv Ability 1": "Motor Drive",
-      "Adv Ability 2": "Analytic",
-      "Adv Ability 3": "Trace",
-      "High Ability": "Download"
+      "Abilities": {
+        "Basic": [
+          "Clear Body"
+        ],
+        "Advanced": [
+          "Motor Drive",
+          "Analytic",
+          "Trace"
+        ],
+        "High": [
+          "Download"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -86967,11 +88271,19 @@
         "Grass",
         "Poison"
       ],
-      "Basic Ability 1": "Liquid Ooze",
-      "Basic Ability 2": "Chlorophyll",
-      "Adv Ability 1": "Leaf Guard",
-      "Adv Ability 2": "Harvest",
-      "High Ability": "Rattled"
+      "Abilities": {
+        "Basic": [
+          "Liquid Ooze",
+          "Chlorophyll"
+        ],
+        "Advanced": [
+          "Leaf Guard",
+          "Harvest"
+        ],
+        "High": [
+          "Rattled"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -87437,11 +88749,19 @@
         "Grass",
         "Poison"
       ],
-      "Basic Ability 1": "Liquid Ooze",
-      "Basic Ability 2": "Chlorophyll",
-      "Adv Ability 1": "Leaf Guard",
-      "Adv Ability 2": "Harvest",
-      "High Ability": "Rattled"
+      "Abilities": {
+        "Basic": [
+          "Liquid Ooze",
+          "Chlorophyll"
+        ],
+        "Advanced": [
+          "Leaf Guard",
+          "Harvest"
+        ],
+        "High": [
+          "Rattled"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -87924,11 +89244,19 @@
         "Fairy",
         "Normal"
       ],
-      "Basic Ability 1": "Own Tempo",
-      "Basic Ability 2": "Scrappy",
-      "Adv Ability 1": "Danger Syrup",
-      "Adv Ability 2": "Celebrate",
-      "High Ability": "Simple"
+      "Abilities": {
+        "Basic": [
+          "Own Tempo",
+          "Scrappy"
+        ],
+        "Advanced": [
+          "Danger Syrup",
+          "Celebrate"
+        ],
+        "High": [
+          "Simple"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -88369,11 +89697,19 @@
         "Fairy",
         "Normal"
       ],
-      "Basic Ability 1": "Own Tempo",
-      "Basic Ability 2": "Scrappy",
-      "Adv Ability 1": "Danger Syrup",
-      "Adv Ability 2": "Celebrate",
-      "High Ability": "Simple"
+      "Abilities": {
+        "Basic": [
+          "Own Tempo",
+          "Scrappy"
+        ],
+        "Advanced": [
+          "Danger Syrup",
+          "Celebrate"
+        ],
+        "High": [
+          "Simple"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -88813,11 +90149,19 @@
         "Steel",
         "Poison"
       ],
-      "Basic Ability 1": "Corrosion",
-      "Adv Ability 1": "Poison Touch",
-      "Adv Ability 2": "Wonder Skin",
-      "Adv Ability 3": "Infiltrator",
-      "High Ability": "Aftermath"
+      "Abilities": {
+        "Basic": [
+          "Corrosion"
+        ],
+        "Advanced": [
+          "Poison Touch",
+          "Wonder Skin",
+          "Infiltrator"
+        ],
+        "High": [
+          "Aftermath"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -89287,11 +90631,19 @@
         "Steel",
         "Poison"
       ],
-      "Basic Ability 1": "Corrosion",
-      "Adv Ability 1": "Poison Touch",
-      "Adv Ability 2": "Wonder Skin",
-      "Adv Ability 3": "Infiltrator",
-      "High Ability": "Aftermath"
+      "Abilities": {
+        "Basic": [
+          "Corrosion"
+        ],
+        "Advanced": [
+          "Poison Touch",
+          "Wonder Skin",
+          "Infiltrator"
+        ],
+        "High": [
+          "Aftermath"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -89762,11 +91114,19 @@
         "Fire",
         "Dark"
       ],
-      "Basic Ability 1": "Flame Body",
-      "Basic Ability 2": "Cute Charm",
-      "Adv Ability 1": "Flash Fire",
-      "Adv Ability 2": "Run Away",
-      "High Ability": "Blaze Boost*"
+      "Abilities": {
+        "Basic": [
+          "Flame Body",
+          "Cute Charm"
+        ],
+        "Advanced": [
+          "Flash Fire",
+          "Run Away"
+        ],
+        "High": [
+          "Blaze Boost*"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -90196,11 +91556,19 @@
       "Type": [
         "Fairy"
       ],
-      "Basic Ability 1": "Cute Charm",
-      "Adv Ability 1": "Snuggle",
-      "Adv Ability 2": "Gluttony",
-      "Adv Ability 3": "Sweet Veil",
-      "High Ability": "Simple"
+      "Abilities": {
+        "Basic": [
+          "Cute Charm"
+        ],
+        "Advanced": [
+          "Snuggle",
+          "Gluttony",
+          "Sweet Veil"
+        ],
+        "High": [
+          "Simple"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -90620,11 +91988,19 @@
       "Type": [
         "Fairy"
       ],
-      "Basic Ability 1": "Cute Charm",
-      "Adv Ability 1": "Lancer",
-      "Adv Ability 2": "Gluttony",
-      "Adv Ability 3": "Sweet Veil",
-      "High Ability": "Simple"
+      "Abilities": {
+        "Basic": [
+          "Cute Charm"
+        ],
+        "Advanced": [
+          "Lancer",
+          "Gluttony",
+          "Sweet Veil"
+        ],
+        "High": [
+          "Simple"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -91073,11 +92449,19 @@
         "Ghost",
         "Dark"
       ],
-      "Basic Ability 1": "Intimidate",
-      "Basic Ability 2": "Overcoat",
-      "Adv Ability 1": "Prankster",
-      "Adv Ability 2": "Rain Dish",
-      "High Ability": "Drizzle"
+      "Abilities": {
+        "Basic": [
+          "Intimidate",
+          "Overcoat"
+        ],
+        "Advanced": [
+          "Prankster",
+          "Rain Dish"
+        ],
+        "High": [
+          "Drizzle"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -91470,11 +92854,19 @@
         "Ghost",
         "Dark"
       ],
-      "Basic Ability 1": "Intimidate",
-      "Basic Ability 2": "Overcoat",
-      "Adv Ability 1": "Prankster",
-      "Adv Ability 2": "Rain Dish",
-      "High Ability": "Drizzle"
+      "Abilities": {
+        "Basic": [
+          "Intimidate",
+          "Overcoat"
+        ],
+        "Advanced": [
+          "Prankster",
+          "Rain Dish"
+        ],
+        "High": [
+          "Drizzle"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -91870,11 +93262,19 @@
         "Fairy",
         "Fire"
       ],
-      "Basic Ability 1": "Flash Fire",
-      "Basic Ability 2": "Gentle Vibe",
-      "Adv Ability 1": "Illuminate",
-      "Adv Ability 2": "Weak Armor",
-      "High Ability": "Type Aura (Fairy)"
+      "Abilities": {
+        "Basic": [
+          "Flash Fire",
+          "Gentle Vibe"
+        ],
+        "Advanced": [
+          "Illuminate",
+          "Weak Armor"
+        ],
+        "High": [
+          "Type Aura (Fairy)"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -92341,11 +93741,19 @@
         "Fairy",
         "Fire"
       ],
-      "Basic Ability 1": "Flash Fire",
-      "Basic Ability 2": "Gentle Vibe",
-      "Adv Ability 1": "Illuminate",
-      "Adv Ability 2": "Weak Armor",
-      "High Ability": "Type Aura (Fairy)"
+      "Abilities": {
+        "Basic": [
+          "Flash Fire",
+          "Gentle Vibe"
+        ],
+        "Advanced": [
+          "Illuminate",
+          "Weak Armor"
+        ],
+        "High": [
+          "Type Aura (Fairy)"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -92796,11 +94204,19 @@
         "Fairy",
         "Fire"
       ],
-      "Basic Ability 1": "Flash Fire",
-      "Basic Ability 2": "Gentle Vibe",
-      "Adv Ability 1": "Illuminate",
-      "Adv Ability 2": "Weak Armor",
-      "High Ability": "Type Aura (Fairy)"
+      "Abilities": {
+        "Basic": [
+          "Flash Fire",
+          "Gentle Vibe"
+        ],
+        "Advanced": [
+          "Illuminate",
+          "Weak Armor"
+        ],
+        "High": [
+          "Type Aura (Fairy)"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -93288,11 +94704,19 @@
       "Type": [
         "Water"
       ],
-      "Basic Ability 1": "Rivalry",
-      "Basic Ability 2": "Rough Skin",
-      "Adv Ability 1": "Water Veil",
-      "Adv Ability 2": "Heavy Metal",
-      "High Ability": "Strong Jaw"
+      "Abilities": {
+        "Basic": [
+          "Rivalry",
+          "Rough Skin"
+        ],
+        "Advanced": [
+          "Water Veil",
+          "Heavy Metal"
+        ],
+        "High": [
+          "Strong Jaw"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -93757,11 +95181,19 @@
       "Type": [
         "Water"
       ],
-      "Basic Ability 1": "Rivalry",
-      "Basic Ability 2": "Rough Skin",
-      "Adv Ability 1": "Water Veil",
-      "Adv Ability 2": "Heavy Metal",
-      "High Ability": "Strong Jaw"
+      "Abilities": {
+        "Basic": [
+          "Rivalry",
+          "Rough Skin"
+        ],
+        "Advanced": [
+          "Water Veil",
+          "Heavy Metal"
+        ],
+        "High": [
+          "Strong Jaw"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -94222,11 +95654,19 @@
         "Water",
         "Steel"
       ],
-      "Basic Ability 1": "Rivalry",
-      "Basic Ability 2": "Rough Skin",
-      "Adv Ability 1": "Water Veil",
-      "Adv Ability 2": "Heavy Metal",
-      "High Ability": "Strong Jaw"
+      "Abilities": {
+        "Basic": [
+          "Rivalry",
+          "Rough Skin"
+        ],
+        "Advanced": [
+          "Water Veil",
+          "Heavy Metal"
+        ],
+        "High": [
+          "Strong Jaw"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -94728,11 +96168,19 @@
         "Fighting",
         "Steel"
       ],
-      "Basic Ability 1": "Guts",
-      "Basic Ability 2": "Battle Armor",
-      "Adv Ability 1": "Iron Fist",
-      "Adv Ability 2": "Parry",
-      "High Ability": "Bulletproof"
+      "Abilities": {
+        "Basic": [
+          "Guts",
+          "Battle Armor"
+        ],
+        "Advanced": [
+          "Iron Fist",
+          "Parry"
+        ],
+        "High": [
+          "Bulletproof"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -95245,11 +96693,19 @@
         "Fighting",
         "Steel"
       ],
-      "Basic Ability 1": "Guts",
-      "Basic Ability 2": "Battle Armor",
-      "Adv Ability 1": "Iron Fist",
-      "Adv Ability 2": "Parry",
-      "High Ability": "Bulletproof"
+      "Abilities": {
+        "Basic": [
+          "Guts",
+          "Battle Armor"
+        ],
+        "Advanced": [
+          "Iron Fist",
+          "Parry"
+        ],
+        "High": [
+          "Bulletproof"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -95778,11 +97234,19 @@
         "Poison",
         "Steel"
       ],
-      "Basic Ability 1": "Liquid Ooze",
-      "Basic Ability 2": "Gluttony",
-      "Adv Ability 1": "Sheer Force",
-      "Adv Ability 2": "Exploit",
-      "High Ability": "Mega Launcher"
+      "Abilities": {
+        "Basic": [
+          "Liquid Ooze",
+          "Gluttony"
+        ],
+        "Advanced": [
+          "Sheer Force",
+          "Exploit"
+        ],
+        "High": [
+          "Mega Launcher"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -96274,13 +97738,25 @@
         "Ground",
         "Poison"
       ],
-      "Basic Ability 1": "Hustle",
-      "Adv Ability 1 (M)": "Sand Force",
-      "Adv Ability 1 (F)": "Sand Rush",
-      "Adv Ability 2": "Deadly Poison",
-      "Adv Ability 3 (M)": "Bully",
-      "Ad Ability 3 (F)": "Run Away",
-      "High Ability": "Sand Stream"
+      "Abilities": {
+        "Basic": [
+          "Hustle"
+        ],
+        "Advanced": [
+          [
+            "Sand Force (M)",
+            "Sand Rush (F)"
+          ],
+          "Deadly Poison",
+          [
+            "Bully (M)",
+            "Run Away (F)"
+          ]
+        ],
+        "High": [
+          "Sand Stream"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -96718,13 +98194,25 @@
         "Ground",
         "Poison"
       ],
-      "Basic Ability 1": "Hustle",
-      "Adv Ability 1 (M)": "Sand Force",
-      "Adv Ability 1 (F)": "Sand Rush",
-      "Adv Ability 2": "Deadly Poison",
-      "Adv Ability 3 (M)": "Bully",
-      "Ad Ability 3 (F)": "Run Away",
-      "High Ability": "Sand Stream"
+      "Abilities": {
+        "Basic": [
+          "Hustle"
+        ],
+        "Advanced": [
+          [
+            "Sand Force (M)",
+            "Sand Rush (F)"
+          ],
+          "Deadly Poison",
+          [
+            "Bully (M)",
+            "Run Away (F)"
+          ]
+        ],
+        "High": [
+          "Sand Stream"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -97155,13 +98643,25 @@
         "Ground",
         "Poison"
       ],
-      "Basic Ability 1": "Intoxicate*",
-      "Adv Ability 1 (M)": "Sand Force",
-      "Adv Ability 1 (F)": "Sand Rush",
-      "Adv Ability 2": "Deadly Poison",
-      "Adv Ability 3 (M)": "Bully",
-      "Ad Ability 3 (F)": "Run Away",
-      "High Ability": "Sand Stream"
+      "Abilities": {
+        "Basic": [
+          "Intoxicate*"
+        ],
+        "Advanced": [
+          [
+            "Sand Force (M)",
+            "Sand Rush (F)"
+          ],
+          "Deadly Poison",
+          [
+            "Bully (M)",
+            "Run Away (F)"
+          ]
+        ],
+        "High": [
+          "Sand Stream"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -97663,11 +99163,19 @@
         "Dark",
         "Poison"
       ],
-      "Basic Ability 1": "Defiant",
-      "Adv Ability 1": "Probability Control",
-      "Adv Ability 2": "Prime Fury",
-      "Adv Ability 3": "Transporter",
-      "High Ability": "Absolution*"
+      "Abilities": {
+        "Basic": [
+          "Defiant"
+        ],
+        "Advanced": [
+          "Probability Control",
+          "Prime Fury",
+          "Transporter"
+        ],
+        "High": [
+          "Absolution*"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -98132,11 +99640,19 @@
         "Dark",
         "Poison"
       ],
-      "Basic Ability 1": "Levitate",
-      "Adv Ability 1": "Probability Control",
-      "Adv Ability 2": "Prime Fury",
-      "Adv Ability 3": "Transporter",
-      "High Ability": "Absolution*"
+      "Abilities": {
+        "Basic": [
+          "Levitate"
+        ],
+        "Advanced": [
+          "Probability Control",
+          "Prime Fury",
+          "Transporter"
+        ],
+        "High": [
+          "Absolution*"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -98737,11 +100253,19 @@
         "Grass",
         "Water"
       ],
-      "Basic Ability 1": "Friend Guard",
-      "Basic Ability 2": "Natural Cure",
-      "Adv Ability 1": "Phototroph*",
-      "Adv Ability 2": "Celebrate",
-      "High Ability": "Drought"
+      "Abilities": {
+        "Basic": [
+          "Friend Guard",
+          "Natural Cure"
+        ],
+        "Advanced": [
+          "Phototroph*",
+          "Celebrate"
+        ],
+        "High": [
+          "Drought"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -99266,11 +100790,19 @@
         "Grass",
         "Water"
       ],
-      "Basic Ability 1": "Friend Guard",
-      "Basic Ability 2": "Natural Cure",
-      "Adv Ability 1": "Phototroph*",
-      "Adv Ability 2": "Celebrate",
-      "High Ability": "Drought"
+      "Abilities": {
+        "Basic": [
+          "Friend Guard",
+          "Natural Cure"
+        ],
+        "Advanced": [
+          "Phototroph*",
+          "Celebrate"
+        ],
+        "High": [
+          "Drought"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -99815,11 +101347,19 @@
         "Ground",
         "Water"
       ],
-      "Basic Ability 1": "Overcoat",
-      "Adv Ability 1": "Water Absorb",
-      "Adv Ability 2": "Water Compaction",
-      "Adv Ability 3": "Gooey",
-      "High Ability": "Absorb Force"
+      "Abilities": {
+        "Basic": [
+          "Overcoat"
+        ],
+        "Advanced": [
+          "Water Absorb",
+          "Water Compaction",
+          "Gooey"
+        ],
+        "High": [
+          "Absorb Force"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -100154,11 +101694,19 @@
         "Ground",
         "Water"
       ],
-      "Basic Ability 1": "Overcoat",
-      "Adv Ability 1": "Water Absorb",
-      "Adv Ability 2": "Water Compaction",
-      "Adv Ability 3": "Gooey",
-      "High Ability": "Absorb Force"
+      "Abilities": {
+        "Basic": [
+          "Overcoat"
+        ],
+        "Advanced": [
+          "Water Absorb",
+          "Water Compaction",
+          "Gooey"
+        ],
+        "High": [
+          "Absorb Force"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -100468,11 +102016,19 @@
         "Ground",
         "Water"
       ],
-      "Basic Ability 1": "Overcoat",
-      "Adv Ability 1": "Water Absorb",
-      "Adv Ability 2": "Water Compaction",
-      "Adv Ability 3": "Gooey",
-      "High Ability": "Absorb Force"
+      "Abilities": {
+        "Basic": [
+          "Overcoat"
+        ],
+        "Advanced": [
+          "Water Absorb",
+          "Water Compaction",
+          "Gooey"
+        ],
+        "High": [
+          "Absorb Force"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -100864,11 +102420,19 @@
       "Type": [
         "Ground"
       ],
-      "Basic Ability 1": "Sand Veil",
-      "Adv Ability 1": "Dry Skin",
-      "Adv Ability 2": "Absorb Force",
-      "Adv Ability 3": "Landslide",
-      "High Ability": "Sand Stream"
+      "Abilities": {
+        "Basic": [
+          "Sand Veil"
+        ],
+        "Advanced": [
+          "Dry Skin",
+          "Absorb Force",
+          "Landslide"
+        ],
+        "High": [
+          "Sand Stream"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -101382,11 +102946,19 @@
       "Type": [
         "Water"
       ],
-      "Basic Ability 1": "Water Veil",
-      "Adv Ability 1": "Storm Drain",
-      "Adv Ability 2": "Absorb Force",
-      "Adv Ability 3": "Torrent",
-      "High Ability": "Drizzle"
+      "Abilities": {
+        "Basic": [
+          "Water Veil"
+        ],
+        "Advanced": [
+          "Storm Drain",
+          "Absorb Force",
+          "Torrent"
+        ],
+        "High": [
+          "Drizzle"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -101915,11 +103487,19 @@
       "Type": [
         "Fire"
       ],
-      "Basic Ability 1": "Flame Body",
-      "Adv Ability 1": "Foundry",
-      "Adv Ability 2": "Absorb Force",
-      "Adv Ability 3": "Blaze",
-      "High Ability": "Drought"
+      "Abilities": {
+        "Basic": [
+          "Flame Body"
+        ],
+        "Advanced": [
+          "Foundry",
+          "Absorb Force",
+          "Blaze"
+        ],
+        "High": [
+          "Drought"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -102456,11 +104036,19 @@
         "Dark",
         "Fairy"
       ],
-      "Basic Ability 1": "Filter",
-      "Adv Ability 1": "Soundproof",
-      "Adv Ability 2": "Wallmaster",
-      "Adv Ability 3": "Own Tempo",
-      "High Ability": "Mimitree"
+      "Abilities": {
+        "Basic": [
+          "Filter"
+        ],
+        "Advanced": [
+          "Soundproof",
+          "Wallmaster",
+          "Own Tempo"
+        ],
+        "High": [
+          "Mimitree"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -103076,11 +104664,19 @@
         "Dark",
         "Fighting"
       ],
-      "Basic Ability 1": "Filter",
-      "Adv Ability 1": "Soundproof",
-      "Adv Ability 2": "Hypnotic",
-      "Adv Ability 3": "Own Tempo",
-      "High Ability": "Magician"
+      "Abilities": {
+        "Basic": [
+          "Filter"
+        ],
+        "Advanced": [
+          "Soundproof",
+          "Hypnotic",
+          "Own Tempo"
+        ],
+        "High": [
+          "Magician"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -103705,11 +105301,19 @@
       "Type": [
         "Flying"
       ],
-      "Basic Ability 1": "Cloud Nine",
-      "Adv Ability 1": "Prankster",
-      "Adv Ability 2": "Run Away",
-      "Adv Ability 3": "Windveiled",
-      "High Ability": "Rocket"
+      "Abilities": {
+        "Basic": [
+          "Cloud Nine"
+        ],
+        "Advanced": [
+          "Prankster",
+          "Run Away",
+          "Windveiled"
+        ],
+        "High": [
+          "Rocket"
+        ]
+      }
     },
     "Evolution": [
       {
@@ -104288,11 +105892,19 @@
         "Flying",
         "Electric"
       ],
-      "Basic Ability 1": "Drizzle",
-      "Adv Ability 1": "Enduring Rage",
-      "Adv Ability 2": "Cruelty",
-      "Adv Ability 3": "Volt Absorb",
-      "High Ability": "Galvanize"
+      "Abilities": {
+        "Basic": [
+          "Drizzle"
+        ],
+        "Advanced": [
+          "Enduring Rage",
+          "Cruelty",
+          "Volt Absorb"
+        ],
+        "High": [
+          "Galvanize"
+        ]
+      }
     },
     "Evolution": [
       {

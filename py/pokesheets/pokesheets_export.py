@@ -341,37 +341,28 @@ def load_abilities_db(path: Optional[Path]) -> Dict[str, Dict[str, Any]]:
     return db
 
 def map_abilities(basic_info: Dict[str, Any], abilities_db: Dict[str, Dict[str, Any]], species_name: Optional[str]=None):
-    # Source: Basic Ability 1/2, Adv Ability 1/2, High Ability
+    # Source: Abilities.Basic / Advanced / High (including alternatives per slot).
     basics, advs, highs = [], [], []
 
     # Accept strings or arrays for abilities
-    def extend_from_key(key: str, dest: List[str]):
-        v = basic_info.get(key)
+    def extend_value(v: Any, dest: List[str]):
         if isinstance(v, list):
             for it in v:
-                s = to_str(it)
-                if s:
-                    dest.append(s)
+                extend_value(it, dest)
         else:
             s = to_str(v)
             if s:
                 dest.append(s)
 
-    for k in ("Basic Ability 1","Basic Ability 2"):
-        extend_from_key(k, basics)
-    for k in ("Adv Ability 1","Adv Ability 2"):
-        extend_from_key(k, advs)
-        
-    if "Basic Ability" in basic_info and not (
-        "Basic Ability 1" in basic_info or "Basic Ability 2" in basic_info
-    ):
-        extend_from_key("Basic Ability", basics)
-
-    if "Adv Ability" in basic_info and not (
-        "Adv Ability 1" in basic_info or "Adv Ability 2" in basic_info
-    ):
-        extend_from_key("Adv Ability", advs)
-    extend_from_key("High Ability", highs)
+    if "Abilities" in basic_info:
+        for tier, dest in (("Basic", basics), ("Advanced", advs), ("High", highs)):
+            extend_value(basic_info["Abilities"].get(tier, []), dest)
+    else:
+        # Older inputs remain readable during the transition.
+        for key, value in basic_info.items():
+            match = re.fullmatch(r"(Basic|Adv|High) Ability(?: \d+)?", key)
+            if match:
+                extend_value(value, {"Basic": basics, "Adv": advs, "High": highs}[match[1]])
 
     def _norm_name_for_lookup_local(name: Optional[str]) -> Optional[str]:
         if not isinstance(name, str):

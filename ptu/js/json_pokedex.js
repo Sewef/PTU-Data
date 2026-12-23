@@ -778,7 +778,19 @@ function transformBasicInformation(v) {
     }
   }
 
-  // NEW: Ability(s) -> string OU tableau -> liens cliquables
+  // Expand stored categories into display labels; arrays within a slot are alternatives.
+  if (v.Abilities) {
+    for (const [tier, label] of [["Basic", "Basic Ability"], ["Advanced", "Adv Ability"], ["High", "High Ability"]]) {
+      const slots = v.Abilities[tier] || [];
+      slots.forEach((value, index) => {
+        const suffix = slots.length > 1 ? " " + (index + 1) : "";
+        v[label + suffix] = value;
+      });
+    }
+    delete v.Abilities;
+  }
+
+  // Ability(s) -> string OU tableau -> liens cliquables
   for (const [bk, bv] of Object.entries(v)) {
     if (/ability/i.test(bk) && !/capabilit/i.test(bk)) {
       if (Array.isArray(bv)) {
@@ -1438,6 +1450,7 @@ function pokemonHasAbility(p, queryRaw) {
   if (!p) return matcher("");
 
   const candidates = [
+    p["Basic Information"]?.Abilities,
     p.abilityLearnset,
     p.basicAbilities,
     p.advancedAbilities,
